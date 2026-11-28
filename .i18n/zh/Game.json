@@ -32,7 +32,7 @@
  "§0 是一个 §1 矩阵（取值于 §2），在 §4 位置是 §3，其余地方全是 0。\n\n这是更一般的 §5 的一个特例；后者也可以不是方阵，并且可以取自任意环的任意值 §6。\n这里我们只是把 §7 当作缩写来用。",
  "§0 is what is looked for": "**司南**：§0 就是你要找的。",
  "§0 is useful. §1 says that each strictly monotone mapping\nis injective. To show that a mapping is monotone one can use e.g. §2 or §3,\nwhich says that for uneven §4, §5 is monotone.":
- "**你**：嗯，这个有点更难了……\n\n**司南**：我现在也没什么好主意。\n\n这时你们听到人群里有人小声嘀咕：§0……\n\n**司南**：啊，对。这里有个引理 §1：每个严格单调的映射都是单射。还有一大堆引理可以用来证明映射是单调的。比如：\n\n§2 – 两个严格单调映射的和仍然严格单调\n\n§3 – 对于奇数 §4，§5 是严格单调的\n\n要不要用这个试试看？",
+ "**你**：嗯，这个有点更难了……\n\n**司南**：我现在也没什么好主意。\n\n这时你们听到人群里有人小声嘀咕：§0……\n\n**司南**：啊，对。这里有个引理 §1：每个严格单调的映射都是单射。还有一大堆引理可以用来证明映射是单调的。比如：\n\n- §2 – 两个严格单调映射的和仍然严格单调\n- §3 – 对于奇数 §4，§5 是严格单调的\n\n我建议你先从 §1 入手！",
  "§0 is useful here": "**司南**：这里 §0 肯定能派上用场。",
  "§0 is trivial": "**你**：§0。这不是显然的吗？等等！",
  "§0 is the “subset” consisting of *all* elements of type §1.\n\nWith §2, you convert an equation of the form §3 into the\nstatement §4.":

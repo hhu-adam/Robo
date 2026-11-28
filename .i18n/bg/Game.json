@@ -1,0 +1,1191 @@
+{"§0 would be a good option": "§0 би бил добър вариант",
+ "§0 will divide sum as wished: a sum over §1 and an additional summand for §2.\nTry §3":
+ "§0 ще раздели сумата както е нужно: сума по §1 и допълнителен събираем за §2.\nОпитай §3",
+ "§0 was tried but simply §1 works as well. §2 was applied to goal §3 and now\n§4 has to be proven.":
+ "§0 беше пробвано, но просто §1 работи също толкова добре. §2 беше приложено към целта §3 и сега\nтрябва да се докаже §4.",
+ "§0 was replaced by §1. It is probably necessary to rewrite the second\nappearnace of §2 in the goal. Try §3":
+ "§0 беше заменено с §1. Вероятно е нужно да пренапишеш второто\nпоявяване на §2 в целта. Опитай §3",
+ "§0 us nonsensical. You want to use the product of\nall those numbers. Write the product sign as §1":
+ "§0 е безсмислено. Искаш да използваш произведението на\nвсички тези числа. Запиши знака за произведение като §1",
+ "§0 stroy": "§0 история",
+ "§0 should help": "§0 би трябвало да помогне",
+ "§0 might suffice": "§0 може да е достатъчно",
+ "§0 might help here": "§0 може да помогне тук",
+ "§0 means, that §1 has a right inverse.\n\n§2 means, that §3 has left inverse.":
+ "§0 означава, че §1 има дясна обратна функция.\n\n§2 означава, че §3 има лява обратна функция.",
+ "§0 means §1, or more exactly:\n§2, as can be seen with §3.":
+ "§0 означава §1, или по-точно:\n§2, както се вижда с §3.",
+ "§0 means that §1, §2 and §3 are subsets of §4. Therefore, §5\ncan be interpreted as 'subset'. Use §6 to replace a set equation §7 with §8":
+ "§0 означава, че §1, §2 и §3 са подмножества на §4. Следователно, §5\nможе да се тълкува като „подмножество“. Използвай §6, за да замениш равенство на множества §7 с §8",
+ "§0 means that §1 is a subset of §2\n(or, more precisely, that §3 is a set consisting of elements of type §4).":
+ "§0 означава, че §1 е подмножество на §2\n(или, по-точно, че §3 е множество, съставено от елементи от тип §4).",
+ "§0 means that §1 is a polynomial in §2 indeterminates\n§3, …, §4 with coefficients in §5.":
+ "§0 означава, че §1 е многочлен по §2 неопределени\n§3, …, §4 с коефициенти в §5.",
+ "§0 means that statements §1 and §2 are logically equivalent (“if and only if”).\n\n## §3 as proof target\n\nTo show §4, you can, for example, call §5\nand then prove §6 and §7 separately.\n\n## §8 as an assumption\n\nYou can break down an assumption of the form §9 using §10 into its two components\n§11 and §12.\nHowever, you can also refer directly to these components with §13 and §14.\n(The abbreviation §15 stands for “modus ponens”.)":
+ "§0 означава, че твърденията §1 и §2 са логически еквивалентни („тогава и само тогава“).\n\n## §3 като цел на доказателство\n\nЗа да покажеш §4, можеш например да извикаш §5\nи после да докажеш §6 и §7 поотделно.\n\n## §8 като предположение\n\nМожеш да разложиш предположение от вида §9 с §10 на двете му части\n§11 и §12.\nНо можеш и да се позовеш директно на тези части с §13 и §14.\n(Съкращението §15 означава „modus ponens“.)",
+ "§0 means 'is fixed point'. §1 equates to §2":
+ "§0 означава „е неподвижна точка“. §1 е еквивалентно на §2",
+ "§0 looks like a §1 matrix. Reminder for §2: §3 is\nthe set §4. Indeces start here at §5 and not §6. §7 is the matrix which\nhas at position §8 the entry §9 and else zero. §10s are abbreviations for case §11.\n§12 is entry of matrix §13 at position §14. Goal can be seen as scalar multiplication akin to\n\n§15\n\nBegin with §16.\n":
+ "§0 изглежда като §1 матрица. Напомняне за §2: §3 е\nмножеството §4. Индексите тук започват от §5, а не от §6. §7 е матрицата, която\nима на позиция §8 елемента §9, а навсякъде другаде нула. §10s са съкращения за случая §11.\n§12 е елементът на матрицата §13 на позиция §14. Целта може да се види като скаларно умножение, подобно на\n\n§15\n\nЗапочни с §16.\n",
+ "§0 ist die §1-Matrix (mit Werten in §2) mit einer §3 an\nStelle §4 und Null überall sonst.\n\nDies ist eine spezialisierte Form der generellen §5,\nwelche auch nicht-quadratisch sein kann und einen beliebigen Wert §6 aus einem beliebigen\nRing annehmen kann. Wir benutzen hier §7 einfach als Abkürzung.":
+ "§0 е §1-матрицата (със стойности в §2) с една §3 на\nмясто §4 и нула навсякъде другаде.\n\nТова е специализиран вариант на общата §5,\nкоято може да е и неквадратна и да приема произволна стойност §6 от произволен\nпръстен. Тук използваме §7 просто като съкращение.",
+ "§0 is what is looked for": "§0 е това, което се търси",
+ "§0 is useful. §1 says that each strictly monotone mapping\nis injective. To show that a mapping is monotone one can use e.g. §2 or §3,\nwhich says that for uneven §4, §5 is monotone.":
+ "§0 е полезно. §1 казва, че всяко строго монотонно отображение\nе инективно. За да покажеш, че едно отображение е монотонно, можеш да ползваш напр. §2 или §3,\nкоето казва, че за нечетно §4, §5 е монотонно.",
+ "§0 is useful here": "§0 е полезно тук",
+ "§0 is trivial": "§0 е тривиално",
+ "§0 is the “subset” consisting of *all* elements of type §1.\n\nWith §2, you convert an equation of the form §3 into the\nstatement §4.":
+ "§0 е „подмножеството“, съставено от *всички* елементи от тип §1.\n\nС §2 превръщаш равенство от вида §3 в\nтвърдението §4.",
+ "§0 is the statement that §1 is odd:\n§2\nYou can easily check this with §3.":
+ "§0 е твърдението, че §1 е нечетно:\n§2\nМожеш лесно да провериш това с §3.",
+ "§0 is the statement that §1 is even:\n§2\nYou can easily check this with §3.":
+ "§0 е твърдението, че §1 е четно:\n§2\nМожеш лесно да провериш това с §3.",
+ "§0 is the mapping §1.\nIt therefore maps a natural number to its successor.":
+ "§0 е отображението §1.\nСледователно то съпоставя на естествено число неговия наследник.",
+ "§0 is the logical negation of §1.\nIt is implemented internally as §2.  You can see this with §3.\n\nUseful tactics are: §4, §5, §6.\nYou can also apply an assumption of the form §7 using §8 to the proof target §9.":
+ "§0 е логическото отрицание на §1.\nВътрешно е реализирано като §2.  Можеш да видиш това с §3.\n\nПолезни тактики са: §4, §5, §6.\nМожеш също да приложиш предположение от вида §7 с §8 към целта на доказателството §9.",
+ "§0 is the empty subset.\nIn the Formaloverse §1 is something different than §2\n– one is a subset of ℕ, the other is a subset of ℝ!\n\nWith §3 you translate the equation §4 into the\nstatement §5.\n\n§6 is written as §7.":
+ "§0 е празното подмножество.\nВъв Формаловселената §1 е нещо различно от §2\n– едното е подмножество на ℕ, другото е подмножество на ℝ!\n\nС §3 превеждаш уравнението §4 в\nтвърдението §5.\n\n§6 се пише като §7.",
+ "§0 is the closed interval §1.": "§0 е затвореният интервал §1.",
+ "§0 is the assumption that §1 is prime. Use §2":
+ "§0 е допускането, че §1 е просто. Използвай §2",
+ "§0 is the absolute value of the real number §1. The meaning of §2\ncan be found out by using §3.":
+ "§0 е абсолютната стойност на реалното число §1. Значението на §2\nможе да се разбере, като използваш §3.",
+ "§0 is notation for 'there exists exactly one §1 for which §2 holds'.\nIt is defined as 'There exists a §3 , s.t., §4 holds, and each other element §5, for which\n§6 holds, is equal to §7'. Try finding an appropriate §8 and apply §9":
+ "§0 е нотация за „съществува точно едно §1, за което е вярно §2“.\nДефинира се като „Съществува §3, т.ч. §4 е вярно, и всеки друг елемент §5, за който\n§6 е вярно, е равен на §7“. Опитай да намериш подходящо §8 и приложи §9",
+ "§0 is like §1 'backwards'. §2 takes the premisse out of §3\nand makes it into an assumption. §4 takes an assumption and sets it as the implication premisse\nin front of the goal.":
+ "§0 е като §1 „наобратно“. §2 изважда предпоставката от §3\nи я превръща в допускане. §4 взема допускане и го поставя като предпоставка на импликацията\nпред целта.",
+ "§0 is in 'type', whcih can be interpreted as §1 being a set which is by assumption §2\nnot empty. The goal is to show that there is an element in §3. Use §4 to disect assumption.\nTry §5.":
+ "§0 е в „type“, което може да се тълкува като това, че §1 е множество, което по предположение §2\nне е празно. Целта е да се покаже, че има елемент в §3. Използвай §4, за да разчлениш предположението.\nПробвай §5.",
+ "§0 is helpful here": "§0 е полезно тук",
+ "§0 is equivalent to §1: the tactic replaces an assumption\n§2 with the special case §3.\n\nIf you want to specialize multiple times, instead of §4 you should use §5,\nsince §6 overwrites the old assumption §7.\nFrom the above assumption §8, you can obtain the following three assumptions with\n§9\n:\n§10":
+ "§0 е еквивалентно на §1: тактиката заменя допускане\n§2 със специалния случай §3.\n\nАко искаш да специализираш многократно, вместо §4 трябва да използваш §5,\nзащото §6 презаписва старото допускане §7.\nОт горното допускане §8 можеш да получиш следните три допускания с\n§9\n:\n§10",
+ "§0 is defined as §1. You can check this with §2":
+ "§0 е дефинирано като §1. Можеш да провериш това с §2",
+ "§0 is defined as §1. State is explicitly with\n§2\n":
+ "§0 е дефинирано като §1. Заяви го изрично с\n§2\n",
+ "§0 is defined as §1.\nIn other words: §2.\n\nYou have to write §3  instead of §4,\nas §5 is ambigous in Leanic.":
+ "§0 е дефинирано като §1.\nС други думи: §2.\n\nТрябва да пишеш §3 вместо §4,\nтъй като §5 е двусмислено в Lean.",
+ "§0 is any statement, without further specification as to whether it is true, false, or\nunprovable.\n\nSee also §1 and §2 for the unconditionally true and false\nstatements, respectively.":
+ "§0 е произволно твърдение, без допълнително уточнение дали е вярно, невярно или\nнедоказуемо.\n\nВиж също §1 и §2 за безусловно вярното и невярното\nтвърдение, съответно.",
+ "§0 is an implicid embedding of  §1 in §2.  Try §3":
+ "§0 е имплицитно влагане на §1 в §2. Пробвай §3",
+ "§0 is always available": "§0 е винаги налично",
+ "§0 is akin to the power set of §1, more precisely, it is the type of all subsets of §2.":
+ "§0 е като степенното множество на §1, по-точно, това е типът на всички подмножества на §2.",
+ "§0 is a natural number because division over §1 in Lean is always rounded down.\nFor §2 that means\n§3\nwhich is  §4.\n":
+ "§0 е естествено число, защото делението над §1 в Lean винаги се закръгля надолу.\nЗа §2 това означава\n§3\nкоето е §4.\n",
+ "§0 is a bad idea here. Try §1.": "§0 е лоша идея тук. Опитай §1.",
+ "§0 is Leanic for §1. §2 consists of two parts. It is defined as §3.\nIt is a similar defintion to §4. Start with §5":
+ "§0 е лийновският запис за §1. §2 се състои от две части. Дефинира се като §3.\nТова е подобна дефиниция на §4. Започни с §5",
+ "§0 is Leanic for the product over all numbers in §1. Try §2":
+ "§0 е Lean-ски запис за произведението на всички числа в §1. Пробвай §2",
+ "§0 here means that §1 belongs to the finite subsets of ℕ.\nLeft it states §2 without §3 and on the right it also says §4 without §5":
+ "§0 тук означава, че §1 принадлежи на крайните подмножества на ℕ.\nВляво се твърди §2 без §3, а вдясно също се казва §4 без §5",
+ "§0 can used always": "§0 може да се ползва винаги",
+ "§0 bedeutet §1.\n\n**Warnung**: Die Symbole §2 (§3) und §4 (ASCII vertikaler Strich) sind zwei unterschiedliche\nZeichen! Das erste wird ausschließlich für „teilt“ verwendet, das andere kommt zum Beispiel in der\nSyntax §5 vor.":
+ "§0 означава §1.\n\n**Предупреждение**: Символите §2 (§3) и §4 (ASCII вертикална черта) са два различни\nзнака! Първият се използва изключително за „дели“, а другият се среща например в\nсинтаксиса §5.",
+ "§0 and §1 alone don't help here. §2 will need some help. Try to untangle\nthe implications via §3":
+ "§0 и §1 сами по себе си не помагат тук. §2 ще има нужда от малко помощ. Опитай да разплетеш\nследствията чрез §3",
+ "§0 Use linearity": "§0 Използвай линейност",
+ "§0 (“or”) is the statement that at least one of the statements §1, §2 is true.\n\n## §3 as proof goal\n\nYou can use the tactics §4 or §5 to decide\nwhich statement you want to prove.\n\n## §6 as an assumption\n\nSince you do not know which of the statements §7 or §8 you can assume,\nyou may have to show the proof goal twice:\nonce under the assumption §9 and once under the assumption §10.\nTo do this, use the tactic\n§11":
+ "§0 („или“) е твърдението, че поне едно от твърденията §1, §2 е вярно.\n\n## §3 като цел за доказване\n\nМожеш да използваш тактиките §4 или §5, за да решиш\nкое твърдение искаш да докажеш.\n\n## §6 като допускане\n\nПонеже не знаеш кое от твърденията §7 или §8 можеш да допуснеш,\nможе да се наложи да покажеш целта за доказване два пъти:\nведнъж при допускане §9 и веднъж при допускане §10.\nЗа да направиш това, използвай тактиката\n§11",
+ "§0 (“and”) is the statement that both §1 and §2 are true.\n\n## §3 as a proof goal\n\nThe tactic §4 allows you to prove the two sub-statements §5 and §6 individually.\n\n## §7 as an assumption\n\nWith §8, you break down an assumption of the form §9\ninto its components §10 and §11.":
+ "§0 („и“) е твърдението, че и §1, и §2 са верни.\n\n## §3 като цел за доказване\n\nТактиката §4 ти позволява да докажеш двете под-твърдения §5 и §6 поотделно.\n\n## §7 като предпоставка\n\nС §8 разчленяваш предпоставка от вида §9\nна нейните компоненти §10 и §11.",
+ "this should work": "това би трябвало да проработи",
+ "level completed! 🎉": "ниво завършено! 🎉",
+ "level completed with warnings… 🎭": "ниво завършено с предупреждения… 🎭",
+ "intro Robotswana L07: Introduce new consideration for §0: do not consider §1 with i ≠ j":
+ "въведение Robotswana L07: Въведи ново съображение за §0: не разглеждай §1 с i ≠ j",
+ "intermediate goal solved! 🎉": "междинната цел е решена! 🎉",
+ "exploit the surjectivity of §0 somehow. It was already told\nwhich of mapping §1 the preimage has to be considered. One could define §2\nand then observe the preimage of §3.":
+ "използвай сюрективността на §0 някак. Вече беше казано\nза кое отображение §1 трябва да се разглежда прообразът. Може да се дефинира §2\nи после да се наблюдава прообразът на §3.",
+ "before using §0, use §1 to replace §2 by §3, because\n§4 does not know otherwise.":
+ "преди да използваш §0, използвай §1, за да замениш §2 с §3, защото\n§4 иначе не го знае.",
+ "again": "отново",
+ "[Vieta] Try §0 (again)": "[Виет] Пробвай §0 (пак)",
+ "[Robotswana.L09] Hint: pull function into sum 2":
+ "[Роботсвана.L09] Подсказка: вкарай функцията в сумата 2",
+ "[Robotswana.L09] Hint: pull function into sum 1":
+ "[Роботсвана.L09] Подсказка: вкарай функцията в сумата 1",
+ "[Robotswana.L09] Hint 1: §0 is mathematically wrong":
+ "[Роботсвана.L09] Подсказка 1: §0 е математически грешно",
+ "[Robotswana.L07] Hint 2: Try rewriting with §0":
+ "[Robotswana.L07] Подсказка 2: Опитай да пренапишеш с §0",
+ "[Robotswana.L07] Hint 1: Try commutating":
+ "[Robotswana.L07] Подсказка 1: Опитай да комутируваш",
+ "[Piazza] §0": "[Пиаца] §0",
+ "[Piazza.L13] Hint 1: You can begin with §0":
+ "[Piazza.L13] Подсказка 1: Можеш да започнеш с §0",
+ "[Logo.L11] Hint 3: try §0 tactic":
+ "[Лого.L11] Подсказка 3: пробвай тактиката §0",
+ "[Logo.L11] Hint 2: try §0 tactic":
+ "[Лого.L11] Подсказка 2: пробвай тактиката §0",
+ "[Implis.L10] Hint 1: §0 is also a possible direction":
+ "[Имплис.L10] Подсказка 1: §0 е също възможна посока",
+ "[Implis.L05] Hint 6: §0 different prop at hyp":
+ "[Имплис.L05] Подсказка 6: §0 различно твърдение при хипотезата",
+ "[Implis.L05] Hint 5: §0 different prop at hyp":
+ "[Имплис.L05] Подсказка 5: §0 различно твърдение при хипотезата",
+ "[Implis.L05] Hint 4: §0 different prop":
+ "[Implis.L05] Подсказка 4: §0 различна пропозиция",
+ "[Implis.L05] Hint 3: §0 different prop":
+ "[Implis.L05] Подсказка 3: §0 различна пропозиция",
+ "[Implis.L05] Hint 2: §0 different prop":
+ "[Implis.L05] Подсказка 2: §0 различна пропозиция",
+ "[Implis.L05] Hint 1: §0 different prop":
+ "[Implis.L05] Подсказка 1: §0 различна пропозиция",
+ "[Hint ztqn] Remind of previous result":
+ "[Подсказка ztqn] Припомни предишния резултат",
+ "[Hint yvqm] Try §0": "[Подсказка yvqm] Пробвай §0",
+ "[Hint xnqr] Try §0 | §1": "[Подсказка xnqr] Опитай §0 | §1",
+ "[Hint wdpf] Try §0": "[Hint wdpf] Опитай §0",
+ "[Hint rxjt] Try §0": "[Hint rxjt] Опитай §0",
+ "[Hint plnk] Try §0": "[Подсказка plnk] Опитай §0",
+ "[Hint mhjv] Try §0": "[Подсказка mhjv] Опитай §0",
+ "[Hint kzmq] Explain §0 defined as §1. Try §2 | §3":
+ "[Hint kzmq] Обясни, че §0 е дефинирано като §1. Пробвай §2 | §3",
+ "[Hint jrxb] Try §0": "[Подсказка jrxb] Пробвай §0",
+ "[Hint hwzk] Try §0": "[Hint hwzk] Опитай §0",
+ "[Hint gwrm] Try §0": "[Подсказка gwrm] Пробвай §0",
+ "[Hint fzwc] Try §0": "[Подсказка fzwc] Опитай §0",
+ "[Hint dkmw] Remind of previous result":
+ "[Подсказка dkmw] Припомни предишния резултат",
+ "[Hint cqvs] Try §0": "[Подсказка cqvs] Опитай §0",
+ "[Hint bsjn] Try §0": "[Hint bsjn] Пробвай §0",
+ "[Hint bpwn] Explain §0 defined as §1. Try §2 | §3":
+ "[Hint bpwn] Обясни §0, дефинирано като §1. Пробвай §2 | §3",
+ "[Game] Title": "[Игра] Заглавие",
+ "[Game] Introduction": "[Игра] Въведение",
+ "[Game] Info": "[Игра] Информация",
+ "[Game] Conclusion": "[Игра] Заключение",
+ "[Game] CaptionShort": "[Игра] Кратък надпис",
+ "[Game] CaptionLong": "[Игра] Дълъг надпис",
+ "[Doc.Theorem] §0 or §1 can be used instead":
+ "[Doc.Theorem] Вместо това може да се използва §0 или §1",
+ "[Doc.Theorem] §0 can be used instead":
+ "[Doc.Theorem] Вместо това може да се използва §0",
+ "[Doc.Theorem] map_sum\nLinear mapping, or 'additive' mappings in general, can be exchanged with a sum.":
+ "[Doc.Theorem] map_sum\nЛинейно отображение, или изобщо „адитивни“ отображения, могат да се разменят със сума.",
+ "[Doc.Theorem] can use §0 instead":
+ "[Doc.Theorem] може да използва §0 вместо това",
+ "[Doc.Theorem] StrictMono.injective": "[Doc.Theorem] StrictMono.injective",
+ "[Doc.Theorem] StrictMono.add\nif §0 and §1 strictly monotonous, then also §2 strictly monotonous":
+ "[Doc.Theorem] StrictMono.add\nако §0 и §1 са строго монотонни, тогава и §2 е строго монотонна",
+ "[Doc.Theorem] Set.Finite.toFinset:\nGiven §0, §1 with §2, §3,\n§4, §5 is the same subset viewed as finite subset.":
+ "[Doc.Theorem] Set.Finite.toFinset:\nДадени §0, §1 с §2, §3,\n§4, §5 е същото подмножество, разглеждано като крайно подмножество.",
+ "[Doc.Theorem] Odd.strictMono_pow\nfor odd §0, §1 is strictly monotonous\ngiven §2, can write §3 as §4":
+ "[Doc.Theorem] Odd.strictMono_pow\nза нечетно §0, §1 е строго монотонна\nпри дадено §2, можеш да запишеш §3 като §4",
+ "[Doc.Theorem] Nat.even_square": "[Doc.Theorem] Nat.even_square",
+ "[Doc.Theorem] Matrix.matrix_eq_sum_ebasis\nevery §0 matrix §1 over §2 an be expressed as\n§3\nmore generally, use §4 for §5 matrices over any §6":
+ "[Doc.Theorem] Matrix.matrix_eq_sum_ebasis\nвсяка §0 матрица §1 над §2 може да се изрази като\n§3\nпо-общо, използвай §4 за §5 матрици над произволен §6",
+ "[Doc.Definition] Nonempty\n§0\nfor §1, §2, §3 means T is non-empty\nfor §4, §5, §6 means §7; check this with §8\nAs goal:\ngiven §9, §10, use §11\ngiven §12, §13 such that §14, §15, use §16\nAs assumption:\ngiven §17, use §18 to obtain §19, §20\ngiven §21, use §22 to obtain §23, §24, §25, §26":
+ "[Doc.Definition] Nonempty\n§0\nза §1, §2, §3 означава, че T е непразен\nза §4, §5, §6 означава §7; провери това с §8\nКато цел:\nдадени §9, §10, използвай §11\nдадени §12, §13 така че §14, §15, използвай §16\nКато предположение:\nдадено §17, използвай §18, за да получиш §19, §20\nдадено §21, използвай §22, за да получиш §23, §24, §25, §26",
+ "[Babylon] Split §0 with §1: §2": "[Вавилон] Раздели §0 с §1: §2",
+ "You cannot use §0. There is no §1. Try §2":
+ "Не можеш да използваш §0. Няма §1. Пробвай §2",
+ "You can skip induction start by using §0":
+ "Можеш да прескочиш началото на индукцията, като използваш §0",
+ "You can continue until there is §0 and then apply §1. §2 always uses §3,\nmeaning hat §4 does not have to be written":
+ "Можеш да продължиш, докато има §0 и после да приложиш §1. §2 винаги използва §3,\nкоето означава, че §4 не трябва да се изписва",
+ "Wrong order": "Грешен ред",
+ "With §0, you introduce an intermediate result.\nYou must then prove this intermediate result\nbefore you can continue with the actual proof.\n\n## Friends and relatives\n§1 works in exactly the same way, except that you can continue with the main proof first and\nonly have to prove your intermediate result at the very end.":
+ "С §0 въвеждаш междинен резултат.\nСлед това трябва да докажеш този междинен резултат,\nпреди да можеш да продължиш със същинското доказателство.\n\n## Приятели и роднини\n§1 работи по точно същия начин, само че можеш първо да продължиш с основното доказателство и\nтрябва да докажеш междинния си резултат чак накрая.",
+ "With §0, you introduce a proof section in which you show\nthat the desired proof goal follows from §1.\nThen you prove §2.\n\n## Friends and relatives\n§3 works the same way, except that you must first prove §4 before you can\ncontinue with the main proof.":
+ "С §0 въвеждаш секция на доказателството, в която показваш,\nче желаната цел за доказване следва от §1.\nСлед това доказваш §2.\n\n## Приятели и роднини\n§3 работи по същия начин, само че първо трябва да докажеш §4, преди да можеш да\nпродължиш с основното доказателство.",
+ "With §0, you insert an intermediate step into an equation or equivalence.\n\n| before | tactic    | after                |\n|:------------ |:--------- |:----------------------- |\n| §1    | §2 | §3 and §4 |\n| §5    | §6 | §7 and §8 |\n\nSince you can repeat the tactic several times, it is suitable for\nperforming a “calculation” §9 step by step.\n\n(Outside of the game, however, the multi-line tactic §10 is better suited for such calculations.)":
+ "С §0 вмъкваш междинна стъпка в равенство или еквивалентност.\n\n| преди | тактика    | след                |\n|:------------ |:--------- |:----------------------- |\n| §1    | §2 | §3 и §4 |\n| §5    | §6 | §7 и §8 |\n\nТъй като можеш да повтаряш тактиката няколко пъти, тя е подходяща за\nизвършване на „изчисление“ §9 стъпка по стъпка.\n\n(Извън играта обаче многострочната тактика §10 е по-подходяща за такива изчисления.)",
+ "With §0, you can write out the definition §1 in the proof goal.\nWith §2, you do the same thing, but in the assumption §3.\n\nAlthough the proof goal or assumption before and after §4 are identical in definition,\nmany tactics (e.g., §5 or §6) operate on a syntactic level;\nthey do not “see through definitions.”\n\n## Friends and Relatives\n\nThe tactics §7 and §8 do practically the same thing.":
+ "С §0 можеш да разгърнеш дефиницията §1 в целта на доказателството.\nС §2 правиш същото, но в допускането §3.\n\nВъпреки че целта на доказателството или допускането преди и след §4 са идентични по дефиниция,\nмного тактики (напр., §5 или §6) работят на синтактично ниво;\nте не „прозират дефинициите“.\n\n## Приятели и роднини\n\nТактиките §7 и §8 правят практически едно и също.",
+ "With §0, you can prove statements that can be decided using a simple algorithm.\nThese include, in particular, §1 and statements about concrete numbers such as:\n- §2\n- §3\n- §4\n- §5":
+ "С §0 можеш да доказваш твърдения, които могат да се решат с прост алгоритъм.\nТе включват по-специално §1 и твърдения за конкретни числа като:\n- §2\n- §3\n- §4\n- §5",
+ "With §0, you can generalize a proof goal\nin the hope that a higher level of abstraction will allow for a simpler proof.\nMore precisely, §1 replaces all occurrences of §2 in the proof goal with §3\n(and adds the assumption §4).\n\n## Example\n\nA goal of the form\n§5\ncan be converted with\n§6\ninto\n§7\n(and then simply proven with §8).":
+ "С §0 можеш да обобщиш целта за доказване\nс надеждата, че по-високо ниво на абстракция ще позволи по-просто доказателство.\nПо-точно, §1 заменя всички срещания на §2 в целта за доказване с §3\n(и добавя предположението §4).\n\n## Пример\n\nЦел от вида\n§5\nможе да се преобразува с\n§6\nв\n§7\n(и после просто да се докаже с §8).",
+ "With §0, you can define mappings with two branches of definition.\n\nFor example, §1 defines the absolute value function.\n\n## Friends and relatives\n\n* If you have §2 as an assumption, you can use\n§3 to reduce the expression §4 to §5.\n* If you have §6 as an assumption, you can use\n§7 to reduce the expression §8 to §9.":
+ "С §0 можеш да дефинираш отображения с две разклонения на дефиницията.\n\nНапример, §1 дефинира функцията за абсолютна стойност.\n\n## Приятели и роднини\n\n* Ако имаш §2 като предположение, можеш да използваш\n§3, за да сведеш израза §4 до §5.\n* Ако имаш §6 като предположение, можеш да използваш\n§7, за да сведеш израза §8 до §9.",
+ "With §0, you apply an implication §1:\n\n| before | tactic           | after |\n|:------------ |:---------------- |:-------- |\n| §2        | §3      | §4    |\n| §5     | §6 | §7  |\n\nIn both cases, the implication §8 can either be\ngiven as an assumption or be an already known lemma.":
+ "С §0 прилагаш импликация §1:\n\n| before | tactic           | after |\n|:------------ |:---------------- |:-------- |\n| §2        | §3      | §4    |\n| §5     | §6 | §7  |\n\nИ в двата случая импликацията §8 може или да е\ndадена като предположение, или да е вече известна лема.",
+ "With §0 one can transform §1 to §2.": "С §0 може да се преобразува §1 в §2.",
+ "With §0 one can transform §1 to §2": "С §0 може да се преобразува §1 в §2",
+ "With §0 (for “symmetry”), you swap the sides of an equation (§1) or equivalence (§2) in the proof target.\n\n## Variants\n* §3 operates on the assumption §4 instead of the proof target\n* §5 is the result of §6 and can be used like §7\n\nEach of the following three tactics or tactic sequences therefore has the same effect:\n* §8\n* §9\n* §10":
+ "С §0 (за „симетрия“) разменяш страните на равенство (§1) или еквивалентност (§2) в целта на доказателството.\n\n## Варианти\n* §3 действа върху предположението §4 вместо върху целта на доказателството\n* §5 е резултатът от §6 и може да се използва като §7\n\nСледователно всяка от следните три тактики или последователности от тактики има един и същ ефект:\n* §8\n* §9\n* §10",
+ "Wird typischerweise mit §0 verwendet, um in einem Beweis die drei Fälle §1, §2 und §3 zu unterscheiden:\n\n§4":
+ "Обикновено се използва с §0, за да се разграничат в доказателство трите случая §1, §2 и §3:\n\n§4",
+ "We now have §0. Knowing what §1 means, try §2 with §3":
+ "Сега имаме §0. Като знаеш какво означава §1, пробвай §2 с §3",
+ "We know that §0 can be used on implications. Intuitively, for equivalence §1\none could use §2. The direction §3 of §4 is denoted by §5.\nTry §6":
+ "Знаем, че §0 може да се използва върху импликации. Интуитивно, за еквивалентност §1\nможе да се използва §2. Посоката §3 на §4 се означава с §5.\nПробвай §6",
+ "We have assumption §0. Try applying §1 on §2.":
+ "Имаме допускането §0. Опитай да приложиш §1 върху §2.",
+ "Vieta": "Виет",
+ "Using §0 would be too complicated. It is simpler to use §1 to introduce\nan arbitrary element from §2 and show that it is also in §3. Firstly, write all inclusions\nexolicitly with §4":
+ "Да използваш §0 би било твърде сложно. По-просто е да използваш §1, за да въведеш\nпроизволен елемент от §2 и да покажеш, че той също е в §3. Първо, изпиши всички включвания\nизрично с §4",
+ "Useful tactics for equality are: §0, §1, §2":
+ "Полезни тактики за равенство са: §0, §1, §2",
+ "Use §0!": "Използвай §0!",
+ "Use §0 to simplify assumption §1":
+ "Използвай §0, за да опростиш предположението §1",
+ "Use §0 to look into definition of §1":
+ "Използвай §0, за да погледнеш дефиницията на §1",
+ "Use §0 to actually extract the factot":
+ "Използвай §0, за да извлечеш наистина факта",
+ "Use §0 by writing §1 as §2. Remind §3":
+ "Използвай §0, като запишеш §1 като §2. Припомни §3",
+ "Use §0 as its already proven": "Използвай §0, тъй като вече е доказано",
+ "Use §0 as goal is in assumptions":
+ "Използвай §0, тъй като целта е в предположенията",
+ "Use §0 as e.g. §1": "Използвай §0 като напр. §1",
+ "Use §0 and the lemma §1.\nFor the latter, given §2 it concludes from the assumption §3 that §4":
+ "Използвай §0 и лемата §1.\nЗа втората: при дадени §2 тя заключава от допускането §3, че §4",
+ "Use §0 again": "Използвай §0 отново",
+ "Use the result §0": "Използвай резултата §0",
+ "Use the negation §0": "Използвай отрицанието §0",
+ "Use short cut by instead of the definition of §0 using equivalent description\n§1. In Leanic it is part of §2. For injective mapping it holds\nthat §3":
+ "Използвай пряк път: вместо дефиницията на §0 използвай еквивалентното описание\n§1. В Leanic то е част от §2. За инективно отображение е вярно,\nче §3",
+ "Use proof by contradiction": "Използвай доказателство чрез противоречие",
+ "Use disappearing §0 in §1 with §2. Try §3":
+ "Използвай изчезването на §0 в §1 при §2. Опитай §3",
+ "Use definitions via §0": "Използвай дефинициите чрез §0",
+ "Use assumption §0. E.g. apply §1 onto §2 or §3.\nFormulate §4 using §5":
+ "Използвай допускането §0. Напр. приложи §1 върху §2 или §3.\nФормулирай §4 с §5",
+ "Use assumption §0 with §1": "Използвай предположението §0 с §1",
+ "Use assumption §0": "Използвай допускането §0",
+ "Us the given implication by trying §0":
+ "Използвай дадената импликация, като пробваш §0",
+ "Universal quantifier: If §0 is a predicate, then\n§1 is the statement that the statement §2 is true for all §3 in §4\n(more precisely: for all §5 of type §6).\n## §7 as a proof goal\nTo prove a statement of the form §8, first use §9 to select any element §10.\n## §11 as an assumption\nIf §12 is an assumption and §13 is a concrete element, then §14 is a notation for §15.\n\nYou can also use §16 to restrict the given assumption\nover all possible §17 to an assumption §18 over this concrete §19.":
+ "Универсален квантор: Ако §0 е предикат, тогава\n§1 е твърдението, че твърдението §2 е вярно за всички §3 в §4\n(по-точно: за всички §5 от тип §6).\n## §7 като цел за доказване\nЗа да докажеш твърдение от вида §8, първо използвай §9, за да избереш произволен елемент §10.\n## §11 като допускане\nАко §12 е допускане и §13 е конкретен елемент, тогава §14 е нотация за §15.\n\nМожеш също да използваш §16, за да стесниш даденото допускане\nза всички възможни §17 до допускане §18 за този конкретен §19.",
+ "Two subsets of a given set are equal if they have the same elements.\nIf the proof goal is\n§0\nfor two subsets of §1 (i.e., for §2),\nthen §3 converts the proof goal into the equivalence\n§4":
+ "Две подмножества на дадено множество са равни, ако имат едни и същи елементи.\nАко целта за доказване е\n§0\nза две подмножества на §1 (т.е. за §2),\nтогава §3 превръща целта за доказване в еквивалентността\n§4",
+ "Two mappings with the same range and domain are equal if\nthey take the same values on all elements of the domain.\nA proof goal of the form\n§0\nfor mappings §1 is converted by §2\ninto the equation\n§3.":
+ "Две отображения с една и съща област на дефиниция и област на стойности са равни, ако\nприемат едни и същи стойности за всички елементи от областта на дефиниция.\nЦел за доказване от вида\n§0\nза отображения §1 се преобразува от §2\nв уравнението\n§3.",
+ "Try §0. §1 says that §2": "Опитай §0. §1 казва, че §2",
+ "Try §0. Write brackets as §1": "Опитай §0. Пиши скобите като §1",
+ "Try §0. When you apply §1 later, §2 allows §3 to look through\nyour defintions":
+ "Пробвай §0. Когато приложиш §1 по-късно, §2 позволява на §3 да надникне през\ndefintions",
+ "Try §0. It states for the empty set §1 that §2":
+ "Пробвай §0. То казва за празното множество §1, че §2",
+ "Try §0. If §1, then §2 when using §3":
+ "Пробвай §0. Ако §1, тогава §2, когато ползваш §3",
+ "Try §0. Given assumption §1 rewrite it via §2 to §3.\n§4 not applicable to more complex §5":
+ "Пробвай §0. При допускането §1 го пренапиши чрез §2 до §3.\n§4 не е приложимо за по-сложно §5",
+ "Try §0. Explain, given §1 then §2 is the same number interpreted as a natural number.\nRemind that §3 undefined as §4 for §5":
+ "Пробвай §0. Обясни: при §1 тогава §2 е същото число, интерпретирано като естествено число.\nПрипомни, че §3 е неопределено, тъй като §4 за §5",
+ "Try §0. Explain §1 as taking arbitrary §2 and changing goal from §3 to §4":
+ "Пробвай §0. Обясни §1 като вземане на произволно §2 и промяна на целта от §3 към §4",
+ "Try §0.": "Опитай §0.",
+ "Try §0, §1 | §2": "Опитай §0, §1 | §2",
+ "Try §0, §1": "Пробвай §0, §1",
+ "Try §0, as it sees through definitions §1 and §2":
+ "Пробвай §0, понеже вижда през дефинициите §1 и §2",
+ "Try §0 | §1. Go step back s.t. goal §2":
+ "Пробвай §0 | §1. Върни се една стъпка назад, така че целта да е §2",
+ "Try §0 | §1, §2": "Пробвай §0 | §1, §2",
+ "Try §0 with §1": "Опитай §0 с §1",
+ "Try §0 with a number and then §1. You can not use §2\ndirectly, as §3 cannot be applied inside of quantors. Try §4 with a number.":
+ "Пробвай §0 с число и после §1. Не можеш да използваш §2\nдиректно, защото §3 не може да се приложи вътре в квантори. Пробвай §4 с число.",
+ "Try §0 which states\n§1\n": "Пробвай §0, която гласи\n§1\n",
+ "Try §0 via §1": "Опитай §0 чрез §1",
+ "Try §0 to solve implication": "Пробвай §0, за да решиш импликацията",
+ "Try §0 to show contradiction between §1 and §2":
+ "Пробвай §0, за да покажеш противоречие между §1 и §2",
+ "Try §0 to see if §1 has preimage":
+ "Опитай §0, за да видиш дали §1 има прообраз",
+ "Try §0 to rewrite §1 to §2": "Пробвай §0, за да пренапишеш §1 като §2",
+ "Try §0 to reduce if-then-else": "Пробвай §0, за да сведеш if-then-else",
+ "Try §0 to focus on position §1.":
+ "Опитай §0, за да се фокусираш върху позиция §1.",
+ "Try §0 to fix skewed order": "Опитай §0, за да поправиш изкривения ред",
+ "Try §0 to construct §1, Try §2 and §3":
+ "Пробвай §0, за да конструираш §1, пробвай §2 и §3",
+ "Try §0 to approach injectivity §1":
+ "Пробвай §0, за да стигнеш до инективност §1",
+ "Try §0 tactic": "Пробвай тактиката §0",
+ "Try §0 such that §1": "Опитай §0 така, че §1",
+ "Try §0 several times. Start with §1": "Пробвай §0 няколко пъти. Започни с §1",
+ "Try §0 or §1.\n§2 without §3 does not work. You must explicitly point out which value\nthe variable §4 should have in statment §5.":
+ "Опитай §0 или §1.\n§2 без §3 не работи. Трябва изрично да посочиш коя стойност\nтрябва да има променливата §4 в твърдението §5.",
+ "Try §0 or §1 with §2 via §3": "Опитай §0 или §1 с §2 чрез §3",
+ "Try §0 or §1 to turn one around": "Пробвай §0 или §1, за да обърнеш едното",
+ "Try §0 or instead §1": "Пробвай §0 или вместо това §1",
+ "Try §0 or directly §1": "Пробвай §0 или направо §1",
+ "Try §0 or again §1": "Опитай §0 или пак §1",
+ "Try §0 on §1 with §2 to §3e§4rite\ngoal.":
+ "Опитай §0 върху §1 с §2 до §3e§4rite\nцел.",
+ "Try §0 not §1": "Опитай §0, не §1",
+ "Try §0 in form of §1": "Опитай §0 във формата §1",
+ "Try §0 from the other side or §1 beforehand":
+ "Опитай §0 от другата страна или §1 предварително",
+ "Try §0 for resulting cases §1 and §2 i.e. §3 and §4.\nCould switch via §5 between §6 and §7":
+ "Пробвай §0 за получените случаи §1 и §2, т.е. §3 и §4.\nМожеш да превключиш чрез §5 между §6 и §7",
+ "Try §0 at §1": "Пробвай §0 при §1",
+ "Try §0 as it sees through defintion §1":
+ "Пробвай §0, понеже вижда през дефиницията §1",
+ "Try §0 as always": "Опитай §0 както винаги",
+ "Try §0 and §1": "Опитай §0 и §1",
+ "Try §0 and rewrite assumption §1 firstly by §2":
+ "Пробвай §0 и първо пренапиши допускането §1 чрез §2",
+ "Try §0 again §1": "Пробвай §0 пак §1",
+ "Try §0 afterwards": "Пробвай §0 след това",
+ "Try §0 & §1": "Опитай §0 & §1",
+ "Try §0": "Пробвай §0",
+ "Try via §0 or directly §1": "Опитай чрез §0 или директно §1",
+ "Try using §0 here": "Пробвай да използваш §0 тук",
+ "Try using §0 and §1": "Опитай да използваш §0 и §1",
+ "Try using §0 and if nothing else helps, §1":
+ "Опитай да използваш §0 и ако нищо друго не помага — §1",
+ "Try using §0": "Опитай да използваш §0",
+ "Try to use §0": "Опитай да използваш §0",
+ "Try to state that if §0 then also §1.\nWhen §2 available use §3.":
+ "Опитай да заявиш, че ако §0, то и §1.\nКогато §2 е налично, използвай §3.",
+ "Try to start with §0": "Пробвай да започнеш с §0",
+ "Try to split §0": "Опитай да разделиш §0",
+ "Try to simplify §0.": "Опитай да опростиш §0.",
+ "Try to proof §0 by using §1 | §2":
+ "Опитай се да докажеш §0, като използваш §1 | §2",
+ "Try the Contradiction tactic": "Пробвай тактиката Contradiction",
+ "Try tauto": "Пробвай tauto",
+ "Try starting with §0": "Опитай да започнеш с §0",
+ "Try solving §0 by induction": "Опитай да решиш §0 с индукция",
+ "Try simplification": "Пробвай опростяване",
+ "Try simp [«{s}»]": "Пробвай simp [«{s}»]",
+ "Try rewriting with §0": "Пробвай да пренапишеш с §0",
+ "Try replacing §0 by §1": "Опитай да замениш §0 с §1",
+ "Try proof by conradiction. For this employ §0":
+ "Пробвай доказателство чрез противоречие. За това използвай §0",
+ "Try proof by cases, if §0": "Пробвай доказателство по случаи, ако §0",
+ "Try proof by cases for §0": "Опитай доказателство по случаи за §0",
+ "Try proof by case for §0": "Пробвай доказателство по случаи за §0",
+ "Try piecewise function with §0": "Пробвай с парче-по-парче функция с §0",
+ "Try out §0 again": "Пробвай §0 отново",
+ "Try out §0": "Пробвай §0",
+ "Try out using §0": "Пробвай да използваш §0",
+ "Try omega": "Пробвай omega",
+ "Try if §0 and §1 can be used as in Implis":
+ "Пробвай дали §0 и §1 могат да се използват както в Имплис",
+ "Try holding onto §0": "Пробвай да задържиш §0",
+ "Try ext, tauto": "Пробвай екст, tauto",
+ "Try either §0 or §1": "Пробвай или §0, или §1",
+ "Try continue with §0": "Пробвай да продължиш с §0",
+ "Try constructor": "Пробвай конструктора",
+ "Try case distinction. Use §0": "Опитай разграничение по случаи. Използвай §0",
+ "Try case distinction if §0 is even or uneven. Try §1.":
+ "Пробвай разграничение по случаи дали §0 е четно или нечетно. Пробвай §1.",
+ "Try beginning with §0": "Пробвай да започнеш с §0",
+ "Try again with §0": "Пробвай пак с §0",
+ "Try again from the beginning": "Опитай отново от самото начало",
+ "Try again": "Опитай пак",
+ "Transform §0 by using §1": "Преобразувай §0, като използваш §1",
+ "To rewrite into the other direction you can use §0 (§1) infront of the name. Try §2":
+ "За да пренапишеш в другата посока, можеш да използваш §0 (§1) пред името. Пробвай §2",
+ "To proof sum §0\ntry to perform induction over §1 using §2. §3 is optional and you can\ndecide on the name of your induction variable (§4) and hypothesis (§5).":
+ "За да докажеш сумата §0\nопитай да направиш индукция по §1, използвайки §2. §3 е по избор и можеш\nда решиш как да се казват индукционната променлива (§4) и хипотезата (§5).",
+ "To divide assumption §0 use §1":
+ "За да разделиш предположението §0, използвай §1",
+ "To be more precise: §0 sends an §1 onto the mapping, which maps each index §2 onto §3.\nIn the former intepretation this is the mapping §4.":
+ "По-точно: §0 изпраща едно §1 към отображението, което праща всеки индекс §2 към §3.\nВ предишната интерпретация това е отображението §4.",
+ "This was called §0": "Това се наричаше §0",
+ "This time start with §0": "Този път започни с §0",
+ "This should seem obvious now":
+ "Това вече би трябвало да ти се струва очевидно",
+ "This looks good!": "Това изглежда добре!",
+ "This can be simplified": "Това може да се опрости",
+ "The §0 tactic proves equations with the operations §1 in semirings,\nin particular in ℕ, ℤ, ℚ, ℝ, …   It works particularly well in commutative rings.":
+ "Тактиката §0 доказва равенства с операциите §1 в полупръстени,\nв частност в ℕ, ℤ, ℚ, ℝ, …   Работи особено добре в комутативни пръстени.",
+ "The §0 tactic introduces a temporary definition, for example\n§1.\n\nOnce §2 defines a §3, you can use the definition later with §4.":
+ "Тактиката §0 въвежда временна дефиниция, например\n§1.\n\nСлед като §2 дефинира §3, можеш да използваш дефиницията по-късно с §4.",
+ "The §0 tactic closes the proof if one of the assumptions corresponds exactly to the proof target.":
+ "Тактиката §0 затваря доказателството, ако някое от предположенията съвпада точно с целта на доказателството.",
+ "The §0 tactic breaks down an assumption into its individual parts.\n\n| before       | tactic                 | after                                   |\n|:------------------ |:--------------------- - |:------------------------------------------ |\n| §1        | §2 | §3 and §4                      |\n| §5        | §6 | §7 and §8              |\n| §9   | §10      | §11                                    |\n| §12 | §13  | §14 and §15                     |\n| §16        | §17   | a target with §18, a target with §19 |\n\nType the brackets in the first four examples as §20 or §21.\nHere, §22 is the *anonymous constructor*.\nYou can think of it as similar to the tuple notation in\n“an abelian group is a tuple §23 such that ...”.":
+ "Тактиката §0 разбива една хипотеза на отделните ѝ части.\n\n| преди       | тактика                 | след                                   |\n|:------------------ |:--------------------- - |:------------------------------------------ |\n| §1        | §2 | §3 и §4                      |\n| §5        | §6 | §7 и §8              |\n| §9   | §10      | §11                                    |\n| §12 | §13  | §14 и §15                     |\n| §16        | §17   | цел с §18, цел с §19 |\n\nВъведи скобите в първите четири примера като §20 или §21.\nТук §22 е *анонимният конструктор*.\nМожеш да го мислиш като нещо подобно на нотацията за кортеж в\n„абелева група е кортеж §23 такъв, че ...“.",
+ "The §0 tactic breaks down a proof goal into its constituent parts:\n\n| before | after                |\n|:------------ |:----------------------- |\n| §1    | §2 and §3         |\n| §4    | §5 and §6 |\n\n## Friends and relatives\n\n* You can break down an *assumption* into its components using §7.\n* If you want to prove §8, you have to choose one side using §9 or §10.":
+ "Тактиката §0 разбива целта за доказване на съставните ѝ части:\n\n| преди | след                |\n|:------------ |:----------------------- |\n| §1    | §2 и §3         |\n| §4    | §5 и §6 |\n\n## Приятели и роднини\n\n* Можеш да разложиш *предположение* на компонентите му с §7.\n* Ако искаш да докажеш §8, трябва да избереш едната страна с §9 или §10.",
+ "The §0 tactic attempts to apply a large number of lemmas to simplify a given expression.\n(Technically, these are all lemmas in §1 that are marked with §2.)\n\n## Variants\n\n* §3 additionally uses the assumption §4 or the lemma §5 for simplification\n* §6 additionally uses the definition of §7\n* §8 exclusively uses the assumptions/lemmas/definitions §9, §10, and §11\n* §12 shows you which lemmas were used":
+ "Тактиката §0 се опитва да приложи голям брой леми, за да опрости даден израз.\n(Технически, това са всички леми в §1, които са маркирани с §2.)\n\n## Варианти\n\n* §3 допълнително използва допускането §4 или лемата §5 за опростяване\n* §6 допълнително използва дефиницията на §7\n* §8 използва изключително допусканията/лемите/дефинициите §9, §10 и §11\n* §12 ти показва кои леми са били използвани",
+ "The tactic §0 proves §1.  More precisely, §2 closes every proof target of the form §3,\nwhere §4 and §5 are identical in definition.":
+ "Тактиката §0 доказва §1.  По-точно, §2 затваря всяка цел за доказване от вида §3,\nкъдето §4 и §5 са еднакви по дефиниция.",
+ "The tactic §0 proves logical tautologies.\n\n# Friends and relatives\n\nSometimes the proof target must first be abstracted with §1 so that §2 recognizes the tautology.":
+ "Тактиката §0 доказва логически тавтологии.\n\n# Приятели и роднини\n\nПонякога целта на доказателството първо трябва да се абстрахира с §1, за да може §2 да разпознае тавтологията.",
+ "The tactic §0 performs an inductive proof over §1.\nWith §2, you can specify names for the induction variable (here: §3)\nand the induction assumption (here: §4).\nThe tactic thus replaces the original proof goal with two new proof goals:\n* an induction start, in which §5 is set, and\n* an induction step, in which the induction assumption §6 is available to you.\n\n## Modifications in this game\n\nOutside of this game, §7 is called §8,\n§9 is initially written as §10 and §11 as §12.\nThese terms are identical in definition, but occasionally need to be explicitly rewritten with\n§13 and §14.":
+ "Тактиката §0 прави индуктивно доказателство по §1.\nС §2 можеш да зададеш имена за индукционната променлива (тук: §3)\nи индукционното допускане (тук: §4).\nТака тактиката заменя първоначалната цел за доказване с две нови цели:\n* индукционен старт, в който е зададено §5, и\n* индукционна стъпка, в която индукционното допускане §6 ти е налично.\n\n## Модификации в тази игра\n\nИзвън тази игра §7 се нарича §8,\n§9 първоначално се пише като §10, а §11 като §12.\nТези термини са еднакви по дефиниция, но понякога трябва изрично да се пренапишат с\n§13 и §14.",
+ "The tactic §0 or §1 (§2, §3, §4)  pushes negation past quantifiers:\n\n| before       | after      |\n|:------------ |:-------------|\n| §5  | §6  |\n| §7  | §8  |\n\nIn nested expressions, it pushes the negation §9 as far to the right as possible.\nFor example, the proof goal\n§10\nwith §11\n§12\n\n## Friends and relatives\n\nThe two lemmas §13 and §14 can be applied individually with §15.":
+ "Тактиката §0 или §1 (§2, §3, §4)  избутва отрицанието през кванторите:\n\n| преди       | след      |\n|:------------ |:-------------|\n| §5  | §6  |\n| §7  | §8  |\n\nВъв вложени изрази избутва отрицанието §9 възможно най-надясно.\nНапример, целта на доказателството\n§10\nс §11\n§12\n\n## Приятели и роднини\n\nДвете леми §13 и §14 могат да се прилагат поотделно с §15.",
+ "The tactic §0 is used for   proof goals of the form §1 or §2.\n\nIf your proof goal is §3, §4 gives you the assumption §5, and you then have to prove §6.\nIf your proof goal is §7, §8 gices you an arbitrary §9 and you have to prove §10.\n\n| before | tactic       | after                     |\n|:------------ |:------------ |:---------------------------- |\n| §11    | §12    | §13, §14               |\n| §15  | §16 | §17, §18, §19 |\n\n\n## Friends and relatives\n\nThe tactic §20 does the exact opposite of §21.":
+ "Тактиката §0 се използва за   цели за доказване от вида §1 или §2.\n\nАко целта ти за доказване е §3, §4 ти дава допускането §5, а после трябва да докажеш §6.\nАко целта ти за доказване е §7, §8 ти дава произволно §9 и трябва да докажеш §10.\n\n| преди | тактика       | след                     |\n|:------------ |:------------ |:---------------------------- |\n| §11    | §12    | §13, §14               |\n| §15  | §16 | §17, §18, §19 |\n\n\n## Приятели и роднини\n\nТактиката §20 прави точно обратното на §21.",
+ "The tactic §0 initiates a proof by contradiction.\nIf §1 is your current proof goal, §2 generates a new assumption §3\nand sets the proof goal to §4.\n\n## Friends and relatives\n\n* At the end of a proof by contradiction, there is usually §5:\nthis tactic closes the proof when it finds two obviously contradictory assumptions.\n* If the proof goal is of the form §6, you can use §7\nto start a proof by contraposition.":
+ "Тактиката §0 започва доказателство чрез противоречие.\nАко §1 е текущата ти цел за доказване, §2 създава ново допускане §3\nи задава целта за доказване на §4.\n\n## Приятели и роднини\n\n* В края на доказателство чрез противоречие обикновено има §5:\nтази тактика затваря доказателството, когато намери две очевидно противоречащи си допускания.\n* Ако целта за доказване е от вида §6, можеш да използваш §7,\nза да започнеш доказателство чрез контрапозиция.",
+ "The tactic §0 concludes the proof if it finds a contradiction in the assumptions.\nSuch a contradiction can look like this, for example:\n\n* §1\n* §2 and §3\n* §4\n\n## Friends and relatives\n\nNormally, §5 is used to conclude a proof by contradiction\nthat was opened with §6.":
+ "Тактиката §0 приключва доказателството, ако намери противоречие в предположенията.\nТакова противоречие може да изглежда така, например:\n\n* §1\n* §2 и §3\n* §4\n\n## Приятели и роднини\n\nОбикновено §5 се използва, за да се завърши доказателство чрез противоречие,\nкоето е било отворено с §6.",
+ "The tactic §0 changes a proof goal of the form §1 to §2, thereby\ninitiating a proof by contraposition.\n\n## Friends and relatives\n\nThe tactic §3 can be useful for writing an assumption as an implication premise\nbefore you use §4.":
+ "Тактиката §0 променя цел за доказване от вида §1 на §2, като така\nзапочва доказателство чрез контрапозиция.\n\n## Приятели и роднини\n\nТактиката §3 може да е полезна, за да запишеш едно допускане като предпоставка на импликация,\nпреди да използваш §4.",
+ "The tactic §0 can show that a linear equation or inequality in §1 or §2\nfollows from given equations or inequalities.\nUnlike §3, it can also handle logical connections between (in)equations.":
+ "Тактиката §0 може да покаже, че линейно уравнение или неравенство в §1 или §2\nследва от дадени уравнения или неравенства.\nЗа разлика от §3, тя може да обработва и логически връзки между (не)равенства.",
+ "The tactic §0 can show that a linear equation or inequality follows from given equations or inequalities.\nIt is quite flexible and works just as well in ℕ as in ℝ.\nHowever, the (in)equations must be given individually, not logically linked.\nAn assumption of the form\n§1\nmust first be rewritten with\n§2\nto\n§3\nso that §4 can do something with it.":
+ "Тактиката §0 може да покаже, че линейно уравнение или неравенство следва от дадени уравнения или неравенства.\nТя е доста гъвкава и работи еднакво добре както в ℕ, така и в ℝ.\nОбаче (не)равенствата трябва да са дадени поотделно, а не логически свързани.\nДопускане от вида\n§1\nпърво трябва да се пренапише с\n§2\nдо\n§3\nтака че §4 да може да направи нещо с него.",
+ "The tactic §0 begins a case distinction as to whether §1 is true or false.\nFor example, §2 distinguishes between the cases §3 and §4.\n\nThe proof goal is duplicated for this purpose, and\nthe assumption §5 is added to the first “copy,”\nwhile the assumption §6 is added to the second “copy.”":
+ "Тактиката §0 започва разглеждане на случаи дали §1 е вярно или невярно.\nНапример, §2 различава случаите §3 и §4.\n\nЗа тази цел целта на доказателството се дублира и\nпредположението §5 се добавя към първото „копие“,\nа предположението §6 се добавя към второто „копие“.",
+ "The tactic §0 adds the assumption §1 as an implication premise to the proof goal:\nfrom §2 and §3, we get §4.\n\n## Friends and relatives\n\nThe tactic §5 does the exact opposite of §6.":
+ "Тактиката §0 добавя допускането §1 като предпоставка на импликация към целта за доказване:\nот §2 и §3 получаваме §4.\n\n## Приятели и роднини\n\nТактиката §5 прави точно обратното на §6.",
+ "The statement §0 is always true.\n\n## §1 as a proof target\n\nThe tactics §2 and §3 conclude every proof with §4 as the proof target.\n\n## §5 as an assumption\n\nAs an assumption, §6 is not helpful at all.":
+ "Твърдението §0 винаги е вярно.\n\n## §1 като цел на доказателството\n\nТактиките §2 и §3 приключват всяко доказателство с §4 като цел на доказателството.\n\n## §5 като предпоставка\n\nКато предпоставка, §6 изобщо не помага.",
+ "The statement §0 is always false.\n\n## §1 as proof target\n\nIf §2 is your proof target, you can try to find a contradiction in your assumptions, for example.\nOnce the contradiction is sufficiently evident, §3 concludes such a proof.\n\nIf §4 is your proof goal and you have an assumption or lemma of the form §5 available,\nyou can use §6 to change the proof goal to §7\n(because §8 means §9).\n\n## §10  as an assumption\n\nIf you have §11 as an assumption, you can immediately end the proof with §12\n– because, as is well known, any other statement follows from a false statement.":
+ "Твърдението §0 винаги е невярно.\n\n## §1 като цел на доказателството\n\nАко §2 е целта ти за доказване, можеш например да се опиташ да намериш противоречие в предположенията си.\nЩом противоречието стане достатъчно очевидно, §3 завършва такова доказателство.\n\nАко §4 е целта ти за доказване и имаш на разположение предположение или лема от вида §5,\nможеш да използваш §6, за да промениш целта на доказателството на §7\n(защото §8 означава §9).\n\n## §10  като предположение\n\nАко имаш §11 като предположение, можеш веднага да приключиш доказателството с §12\n– защото, както е добре известно, от невярно твърдение следва всяко друго твърдение.",
+ "The simplest method here is §0": "Най-простият метод тук е §0",
+ "The second §0 means the same as the first: logical negation. Interpret it as the self\nmapping of the set §1 of all possible satements.":
+ "Второто §0 означава същото като първото: логическо отрицание. Тълкувай го като само-\nотображение на множеството §1 от всички възможни твърдения.",
+ "The rest should be easy": "Останалото би трябвало да е лесно",
+ "The rest is simple computation solvable by §0 and §1":
+ "Останалото е проста сметка, решима с §0 и §1",
+ "The rest can be dealt with §0": "Останалото може да се оправи с §0",
+ "The number of quantors does not allow for §0. Try §1":
+ "Броят на кванторите не позволява §0. Опитай §1",
+ "The notation §0 is used to define “anonymous functions.”\nFor example, §1 defines the negation §2 without giving it a name.\nYou write the arrow §3 as §4 or §5.\nAlternatively, instead of §6 you can use §7.":
+ "Нотацията §0 се използва, за да се дефинират „анонимни функции“.\nНапример, §1 дефинира отрицанието §2, без да му дава име.\nСтрелката §3 я пишеш като §4 или §5.\nАлтернативно, вместо §6 можеш да използваш §7.",
+ "The next part is elementary": "Следващата част е елементарна",
+ "The name of mapping §0 is §1": "Името на отображението §0 е §1",
+ "The goal is that each self mapping §0 possess a fixed point.\nDoes not every set have a self mapping without fixed points? E.g. §1 in §2\nor §3 … or the non-trivial permutations in §4. Thought: if §5 is not a set with\na single element then there should be a fixed-point-free self mapping.":
+ "Целта е всяко самопреобразуване §0 да има неподвижна точка.\nНима не всяко множество има самопреобразуване без неподвижни точки? Напр. §1 в §2\nили §3 … или нетривиалните пермутации в §4. Мисъл: ако §5 не е множество с\nедин елемент, тогава би трябвало да има самопреобразуване без неподвижни точки.",
+ "The given mapping has the form\n§0\n\nand §1 is the mapping §2, that for each input return the doubeled value of §3.\n":
+ "Даденото отображение има вида\n§0\n\nа §1 е отображението §2, което за всеки вход връща удвоената стойност на §3.\n",
+ "The expression itself seems to be correct": "Самият израз изглежда правилен",
+ "That would be §0": "Това би било §0",
+ "Tackle  §0 either with §1 or define mapping §2 as before.\nRemind that §3 is either §4 or §5 ro can be replyced by §6":
+ "Подхвани §0 или с §1, или дефинирай отображението §2 както преди.\nНапомни, че §3 е или §4, или §5, или може да се замени с §6",
+ "Surjectivity states that each §0 possesses a preimage §1.\nTry to construct a inverse mapping via §2":
+ "Сюрективността гласи, че всяко §0 има прообраз §1.\nОпитай да построиш обратна функция чрез §2",
+ "Start with §0. Find §1 with §2. Try §3 to get §4 and §5 and see if §6 applicable":
+ "Започни с §0. Намери §1 с §2. Опитай §3, за да получиш §4 и §5, и виж дали §6 е приложимо",
+ "Start with §0 or §1": "Започни с §0 или §1",
+ "Start with §0": "Започни с §0",
+ "Start with implication": "Започни с импликацията",
+ "Start trying with §0": "Започни, като пробваш с §0",
+ "Start here with §0 and §1": "Започни тук с §0 и §1",
+ "Start here by trying §0": "Започни тук, като пробваш §0",
+ "Split §0 once more with §1": "Разцепи §0 още веднъж с §1",
+ "Spinoza": "Спиноза",
+ "Specifically try §0": "По-конкретно пробвай §0",
+ "Solve second half of §0 operation": "Реши втората половина на операцията §0",
+ "So far so good": "Засега всичко е наред",
+ "Simplify goal with §0": "Опрости целта с §0",
+ "Simplify": "Опрости",
+ "Show two statements: (1) §0 satisfies §1 and (2) §2 is the only element with\nsuch a property":
+ "Покажи две твърдения: (1) §0 удовлетворява §1 и (2) §2 е единственият елемент с\nтакова свойство",
+ "Show that §0 is right inverse to §1 e.g. §2":
+ "Покажи, че §0 е дясна обратна функция на §1, напр. §2",
+ "Show that there is right inverse to §0. You could again set mapping §1\nand then apply §2. Think how right inverse of §3 could look like.":
+ "Покажи, че има десен обратен на §0. Можеш пак да зададеш отображението §1\nи после да приложиш §2. Помисли как би могъл да изглежда десният обратен на §3.",
+ "Show that there is a natural number by §0":
+ "Покажи, че има естествено число чрез §0",
+ "Show that term in sum is zero for first three indexes":
+ "Покажи, че изразът в сумата е нула за първите три индекса",
+ "Show swappability if mapping by using §0":
+ "Покажи разменяемост при мапване, като използваш §0",
+ "Show statement via §0": "Покажи твърдението чрез §0",
+ "Show goal via §0 i.e. assume §1 is true":
+ "Покажи целта чрез §0, т.е. допусни, че §1 е вярно",
+ "Show equality of sets by §0": "Покажи равенство на множества чрез §0",
+ "Set number": "Номер на сета",
+ "Seperate factor §0 out of product by using §1":
+ "Отдели множителя §0 от произведението, като използваш §1",
+ "Seems to be correct": "Изглежда правилно",
+ "See that §0 is zero": "Виж, че §0 е нула",
+ "See if §0 is the set of all fix points by using §1":
+ "Виж дали §0 е множеството от всички неподвижни точки, като използваш §1",
+ "Saturn": "Сатурн",
+ "Samarkand": "Самарканд",
+ "Robotswana": "Роботсвана",
+ "Ritha gives signs to try omega": "Рита дава подсказки да пробваш omega",
+ "Rewrite §0. Start with §1 to replace §2 with §3":
+ "Пренапиши §0. Започни с §1, за да замениш §2 с §3",
+ "Rewrite §0 to §1. Formulate equation using §2.\nAlso, specify that equation is in §3. Try e.g. §4":
+ "Препиши §0 като §1. Формулирай равенството с §2.\nСъщо така уточни, че равенството е в §3. Опитай например §4",
+ "Rewrite §0 to §1 via §2": "Препиши §0 като §1 чрез §2",
+ "Rewrite §0 as sum of basis elements":
+ "Препиши §0 като сума от базисни елементи",
+ "Rewrite so you can use §0": "Препиши така, че да можеш да използваш §0",
+ "Return to topic at hand": "Върни се към темата, която обсъждаме",
+ "Repeat proof from first level": "Повтори доказателството от първото ниво",
+ "Reminder of set equality": "Напомняне за равенство на множества",
+ "Remind: §0 sees through local definitions":
+ "Напомняне: §0 вижда през локални дефиниции",
+ "Remind: Equality is reflexive, so try §0":
+ "Напомняне: Равенството е рефлексивно, така че пробвай §0",
+ "Remind §0 i.e.\n§1\nand additional assumption that §2 surjectiv":
+ "Припомни §0, т.е.\n§1\nи допълнителното предположение, че §2 е сюрективна",
+ "Remind §0": "Припомни §0",
+ "Remind yourself of §0": "Припомни си §0",
+ "Remind use of §0": "Напомни да използваш §0",
+ "Remind that, assumpion §0 will be needed agian.\nTry §1 or §2":
+ "Напомняме, че предположението §0 ще ни трябва пак.\nПробвай §1 или §2",
+ "Remind that §0 solves every task where a simple algorithm is available to solve them":
+ "Напомни, че §0 решава всяка задача, когато има наличен прост алгоритъм, който да я реши",
+ "Remind that §0 is defined as §1": "Припомни, че §0 е дефинирано като §1",
+ "Remind that §0 is an interval which is closed to both sides. You could write §1\nas §2 or §3, because we are in the natual numbers. Therfore, the\ngoal is: §4":
+ "Припомни, че §0 е интервал, който е затворен от двете страни. Можеш да запишеш §1\nкато §2 или §3, защото сме в естествените числа. Следователно,\nцелта е: §4",
+ "Remind that §0 in this case is equivalence":
+ "Напомняне, че §0 в този случай е еквивалентност",
+ "Remind that goal looks like §0. Try §1. The sum sign is written\nas §2.":
+ "Припомни, че целта изглежда като §0. Опитай §1. Знакът за сума се изписва\nкато §2.",
+ "Remind that 'tuples' §0 and §1 are two mappings §2.\nEvaluate them on elements from §3. Try §4":
+ "Припомни, че „кортежите“ §0 и §1 са две отображения §2.\nОцени ги върху елементи от §3. Опитай §4",
+ "Remind of rewrite via §0 as §1. Try §2":
+ "Припомни си пренаписването чрез §0 като §1. Опитай §2",
+ "Remind of negation for §0": "Напомняне за отрицанието при §0",
+ "Remind of induction as mapping goes to §0":
+ "Припомни си индукцията като отображение към §0",
+ "Remind missed argument with §0": "Припомни пропуснатия аргумент с §0",
+ "Remind goal §0 with §1 for the value in the sum for fist three §2. Try §3: If §4 and term is disappearing for all elements in I₂ not in I₁, then the sum over §5 equals sum over §6":
+ "Припомни целта §0 с §1 за стойността в сумата за първите три §2. Опитай §3: Ако §4 и членът изчезва за всички елементи в I₂, които не са в I₁, тогава сумата по §5 е равна на сумата по §6",
+ "Remind former results with §0": "Припомни предишните резултати с §0",
+ "Remind former result for §0. Try §1":
+ "Припомни предишния резултат за §0. Опитай §1",
+ "Remind former proof": "Припомни предишното доказателство",
+ "Remind about §0": "Припомни си за §0",
+ "Remember §0. This here is a good setting for §1. Try §2":
+ "Помни §0. Тук това е добра ситуация за §1. Опитай §2",
+ "Remember to use §0 here": "Не забравяй да използваш §0 тук",
+ "Remember proof": "Помни доказателството",
+ "Refer back to §0 as §1 is equivalent in contrapoition to §2.\nExplain that lack of  §3 can be dealt with §4 via §5 for §6.":
+ "Върни се към §0, тъй като §1 е еквивалентно по контрапозиция на §2.\nОбясни, че липсата на  §3 може да се оправи с §4 чрез §5 за §6.",
+ "Quantus": "Квантус",
+ "Put §0 into §1 to show triviality because there is no §2 in §3. Try §4":
+ "Сложи §0 в §1, за да покажеш, че е тривиално, защото няма §2 в §3. Пробвай §4",
+ "Provoce contradiction by using §0":
+ "Предизвикай противоречие, като използваш §0",
+ "Provide a counter example": "Дай контрапример",
+ "Prove §0 by using §1, §2": "Докажи §0, като използваш §1, §2",
+ "Prove §0": "Докажи §0",
+ "Prove the implication (§0):\nassuming §1 is true, §2 implies 'A and B' is also true. You cannot use §3.\nBegin by assumption that A is true.\nChoose a name §4 for this assumption and introduce it via §5.":
+ "Докажи импликацията (§0), че ако приемем, че §1 е вярно, то §2 имплицира „§2 и §1“\nсъщо е вярно. Не можеш да използваш §3. Започни с допускането, че §2 е вярно. За това избери\nиме §4 за допускането и го въведи чрез §5",
+ "Prove the assumption before using it":
+ "Докажи предположението, преди да го използваш",
+ "Prove intermediate result": "Докажи междинен резултат",
+ "Prove goal once for §0 and once for §1":
+ "Докажи целта веднъж за §0 и веднъж за §1",
+ "Prove by cases for §0": "Докажи по случаи за §0",
+ "Proof consists now of two parts. First assumes that §0 is true. Second assumes that §1\nis false":
+ "Доказателството сега се състои от две части. Първата приема, че §0 е вярно. Втората приема, че §1\nе невярно",
+ "Prado": "Пробо",
+ "Piazza": "Пиаца",
+ "Perhaps, try using §0 here": "Може би опитай да използваш §0 тук",
+ "Perform §0 again": "Изпълни §0 отново",
+ "Parts available in assumptions": "Части, налични в допусканията",
+ "Open §0 via §1 to see §2 ...": "Отвори §0 чрез §1, за да видиш §2 …",
+ "Only two of three §0 are rewritten. §1 only rewrites only first found occurance i.e. §2.\nAs §3 is considered to be something 'different' the lemma has to be applied again":
+ "Само две от трите §0 се пренаписват. §1 пренаписва само първата намерена поява, т.е. §2.\nТъй като §3 се счита за нещо „различно“, лемата трябва да се приложи отново",
+ "One option: §0.\nBut in any case, will need §1\n(or §2) at some point,\nso might as well start with it\nand obtain tautology §3.":
+ "Един вариант: §0.\nНо така или иначе, ще ти трябва §1\n(или §2) в някакъв момент,\nтака че можеш направо да започнеш с него\nи да получиш тавтологията §3.",
+ "One could choose left inverse on the previous proven statement §0 by using §1.\nAs proven statement has no name formulate statement again with §2 and prove it again.":
+ "Може да се избере ляв обратен за предишното доказано твърдение §0, като се използва §1.\nТъй като доказаното твърдение няма име, формулирай твърдението отново с §2 и го докажи пак.",
+ "Often to prove §0, §1 can be proven as well. Here this is called §2.":
+ "Често, за да докажеш §0, може да се докаже и §1. Тук това се нарича §2.",
+ "Observe §0 seperatly. Prove by cases with §1":
+ "Разгледай §0 отделно. Докажи по случаи с §1",
+ "Observe §0 and §1": "Забележи §0 и §1",
+ "Observe goal as §0.\nDo not try §1 as §2 but as §3":
+ "Наблюдавай целта като §0.\nНе пробвай §1 като §2, а като §3",
+ "Observe equality": "Забележи равенството",
+ "Now §0 can be applied": "Сега може да се приложи §0",
+ "Now you have two goals.": "Сега имаш две цели.",
+ "Now you can apply §0": "Сега можеш да приложиш §0",
+ "Now try §0!": "Сега пробвай §0!",
+ "Now try out §0": "Сега пробвай §0",
+ "Now there is goal §0. This goal is part of the assumption":
+ "Сега има цел §0. Тази цел е част от допускането",
+ "Now oyu can use §0": "Сега можеш да използваш §0",
+ "Now assumption §0 is available": "Сега допускането §0 е налично",
+ "Mono": "Моно",
+ "Maybe try §0 again": "Може би пробвай пак §0",
+ "Luna": "Луна",
+ "Looks like matrix multiplication": "Изглежда като умножение на матрици",
+ "Look through definitions": "Прегледай дефинициите",
+ "Look at §0": "Погледни §0",
+ "Logo": "Лого",
+ "Known that there exists some element in §0. Try §1":
+ "Известно е, че съществува някакъв елемент в §0. Пробвай §1",
+ "It is clear which §0 can be used. Start with §1 and continue with §2 e.g.\n§3\n":
+ "Ясно е кой §0 може да се използва. Започни с §1 и продължи с §2, напр.\n§3\n",
+ "It conjected that §0 has left inverse. One would assume that §1 would\nnot work for §2. Tackling this by case distinction e.g. §3 is unecessary as\nin Leanic §4 is in §5. It is simply defined as §6":
+ "Предполага се, че §0 има ляв обратен. Човек би допуснал, че §1 няма\nда работи за §2. Да се захващаме с това чрез разграничаване по случаи, напр. §3, е излишно, защото\nв Лиан §4 е в §5. То просто е дефинирано като §6",
+ "Iso": "Изо",
+ "Is there a set, which is not hit by §0":
+ "Има ли множество, което не се достига от §0",
+ "Introduce assumptions until §0 as goal":
+ "Въведи допусканията, докато §0 стане цел",
+ "Introduce all varaibles and assumptions from §0":
+ "Въведи всички променливи и предположения от §0",
+ "Intro Vieta L10": "Въведение: Виет L10",
+ "Intro Vieta L08": "Въведение Виет L08",
+ "Intro Vieta L07": "Въведение Виет L07",
+ "Intro Vieta L06": "Въведение Виет L06",
+ "Intro Vieta L05": "Въведение Виет L05",
+ "Intro Vieta L04": "Въведение Виет L04",
+ "Intro Vieta L03": "Въведение Виет L03",
+ "Intro Vieta L02": "Въведение Виет L02",
+ "Intro Vieta L01": "Въведение Виет L01",
+ "Intro Vieta": "Въведение: Виет",
+ "Intro Spinoza L06": "Въведение Спиноза L06",
+ "Intro Spinoza L05. prove without §0": "Въведение Спиноза L05. докажи без §0",
+ "Intro Spinoza L04: introduce contraposition equivalence with §0":
+ "Въведение Спиноза L04: въведи еквивалентността за контрапозиция с §0",
+ "Intro Spinoza L03": "Въведение Спиноза L03",
+ "Intro Spinoza L02": "Въведение Спиноза L02",
+ "Intro Spinoza L01": "Въведение Спиноза L01",
+ "Intro Spinoza": "Въведение Спиноза",
+ "Intro Saturn L04": "Въведение Сатурн L04",
+ "Intro Saturn L03": "Въведение Сатурн L03",
+ "Intro Saturn L02": "Въведение Сатурн L02",
+ "Intro Saturn L01": "Въведение Сатурн L01",
+ "Intro Saturn": "Въведение Сатурн",
+ "Intro Samarkand L08": "Въведение Самарканд L08",
+ "Intro Samarkand L07": "Въведение Самарканд L07",
+ "Intro Samarkand L06": "Въведение Самарканд L06",
+ "Intro Samarkand L05": "Въведение Самарканд L05",
+ "Intro Samarkand L04": "Въведение Самарканд L04",
+ "Intro Samarkand L02": "Въведение Самарканд L02",
+ "Intro Samarkand L01": "Въведение Самарканд L01",
+ "Intro Samarkand": "Въведение Самарканд",
+ "Intro Robotswana L11": "Въведение Роботсвана L11",
+ "Intro Robotswana L10: Introduce §0": "Въведение Роботсвана L10: Въведи §0",
+ "Intro Robotswana L09": "Въведение Роботсвана L09",
+ "Intro Robotswana L08": "Въведение Robotswana L08",
+ "Intro Robotswana L06: Introduce nihiliated cummotator\n§0":
+ "Въведение Robotswana L06: Въведи нихилиран комутатор\n§0",
+ "Intro Robotswana L05: §0 indicates unit matrix. Begin with §1":
+ "Въведение в Роботсвана L05: §0 означава единична матрица. Започни с §1",
+ "Intro Robotswana L04": "Въведение Роботсвана L04",
+ "Intro Robotswana L02": "Въведение Роботсвана L02",
+ "Intro Robotswana L01: introduce definition\n§0":
+ "Въведение Роботсвана L01: въведи дефиниция\n§0",
+ "Intro Robotswana": "Въведение Роботсвана",
+ "Intro Quanus L08": "Въведение Кванус L08",
+ "Intro Quantus L10": "Въведение Квантус L10",
+ "Intro Quantus L09": "Въведение Квантус L09",
+ "Intro Quantus L07": "Въведение Квантус L07",
+ "Intro Quantus L06": "Въведение Квантус L06",
+ "Intro Quantus L05": "Въведение Квантус L05",
+ "Intro Quantus L04: Show defintion\n§0\n\nand\n\n§1":
+ "Въведение Квантус L04: Покажи дефиницията\n§0\n\nи\n\n§1",
+ "Intro Quantus L03: Show defintion\n§0\nbefore introducing §1":
+ "Въведение Квантус L03: Покажи дефиницията\n§0\nпреди да въведеш §1",
+ "Intro Quantus L02": "Въведение Квантус L02",
+ "Intro Quantus L01": "Въведение Квантус L01",
+ "Intro Quantus": "Въведение Квантус",
+ "Intro Prado L10": "Въведение Пробо L10",
+ "Intro Prado L09": "Въведение Пробо L09",
+ "Intro Prado L08": "Въведение Пробо L08",
+ "Intro Prado L07: Use lemma §0": "Въведение Пробо L07: Използвай лемата §0",
+ "Intro Prado L06": "Въведение Пробо L06",
+ "Intro Prado L05": "Въведение Пробо L05",
+ "Intro Prado L04": "Въведение Пробо L04",
+ "Intro Prado L03": "Въведение Пробо L03",
+ "Intro Prado L02: Prove that §0 is only even prime by using the expression „§1 divides §2“.\n„§3 divides §4“ is written as §5, where the vertical bar can be either written as §6 or §7":
+ "Въведение Пробо L02: Докажи, че §0 е единственото четно просто число, като използваш израза „§1 дели §2“.\n„§3 дели §4“ се записва като §5, където вертикалната черта може да се изпише като §6 или §7",
+ "Intro Prado L01": "Въведение Пробо L01",
+ "Intro Prado": "Въведение Пробо",
+ "Intro Piazza L13": "Въведение Пиаца L13",
+ "Intro Piazza L12": "Въведение Пиаца L12",
+ "Intro Piazza L11": "Въведение Пиаца L11",
+ "Intro Piazza L10": "Въведение Пиаца L10",
+ "Intro Piazza L09": "Въведение Пиаца L09",
+ "Intro Piazza L08": "Въведение Пиаца L08",
+ "Intro Piazza L07": "Въведение Пиаца L07",
+ "Intro Piazza L06": "Въведение Пиаца L06",
+ "Intro Piazza L05": "Въведение Пиаца L05",
+ "Intro Piazza L04": "Въведение Пиаца L04",
+ "Intro Piazza L03": "Въведение Пиаца L03",
+ "Intro Piazza L02": "Въведение Пиаца L02",
+ "Intro Piazza L01": "Въведение Пиаца L01",
+ "Intro Piazza": "Въведение Пиаца",
+ "Intro Mono L06: Prove §0": "Intro Моно L06: Докажи §0",
+ "Intro Mono L01": "Въведение Моно L01",
+ "Intro Mono": "Въведение Моно",
+ "Intro Luna L10: Use §0 again": "Въведение Луна L10: Използвай §0 отново",
+ "Intro Luna L09": "Въведение Луна L09",
+ "Intro Luna L08": "Въведение Луна L08",
+ "Intro Luna L07: Enough of §0": "Въведение Луна L07: Стига толкова с §0",
+ "Intro Luna L06": "Въведение Луна L06",
+ "Intro Luna L05": "Въведение Луна L05",
+ "Intro Luna L04": "Въведение Луна L04",
+ "Intro Luna L03": "Въведение Луна L03",
+ "Intro Luna L02: For integers §0 or §1 means §2":
+ "Въведение Луна L02: За цели числа §0 или §1 означава §2",
+ "Intro Luna L01: Know that §0": "Въведение Луна L01: Знай, че §0",
+ "Intro Luna": "Въведение Луна",
+ "Intro Logo L14: The most important tactics of this chapter concerning §0 and §1.\nFor both logical operations the tactis §2 and §3 can be used respectivelly.\nAnalogously, when working with the goal §4 and §5/§6 can be used respectivelly as well.":
+ "Въведение Лого L14: Най-важните тактики в тази глава относно §0 и §1.\nИ за двете логически операции съответно могат да се използват тактиките §2 и §3.\nАналогично, когато работиш с целта §4, съответно могат да се използват и §5/§6.",
+ "Intro Logo L13": "Въведение Лого L13",
+ "Intro Logo L12": "Въведение Лого L12",
+ "Intro Logo L11": "Въведение Лого L11",
+ "Intro Logo L10": "Въведение Лого L10",
+ "Intro Logo L09": "Въведение Лого L09",
+ "Intro Logo L08": "Въведение Лого L08",
+ "Intro Logo L07": "Въведение Лого L07",
+ "Intro Logo L06": "Въведение Лого L06",
+ "Intro Logo L05": "Въведение Лого L05",
+ "Intro Logo L04": "Въведение Лого L04",
+ "Intro Logo L03": "Въведение Лого L03",
+ "Intro Logo L02: Why is §0?": "Въведение Лого L02: Защо е §0?",
+ "Intro Logo L01": "Въведение Фин Лого L01",
+ "Intro Logo": "Въведение Лого",
+ "Intro Iso L02": "Въведение Изо L02",
+ "Intro Iso L01": "Въведение Изо L01",
+ "Intro Iso": "Въведение Изо",
+ "Intro Implis: mention that planet could not be solved without §0":
+ "Въведение Имплис: спомени, че задачата с планетата не би могла да се реши без §0",
+ "Intro Implis L14: This chapter used the following operations:\n§0, §1, §2, §3 (reversal of §4), §5, §6, §7 (changes §8 to §9),\n§10 (changes §11 to §12 and §13), §14 (rewrite goal with §15), §16 (rewrite\nassumption §17 using §18) and §19 (introduce cases §20 and §21)":
+ "Въведение Имплис L14: Тази глава използва следните операции:\n§0, §1, §2, §3 (обръщане на §4), §5, §6, §7 (променя §8 на §9),\n§10 (променя §11 на §12 и §13), §14 (презаписва целта с §15), §16 (презаписва\nпредположението §17, използвайки §18) и §19 (въвежда случаи §20 и §21)",
+ "Intro Implis L13: Do not use §0. Try it with\n§1":
+ "Въведение Имплис L13: Не използвай §0. Пробвай с\n§1",
+ "Intro Implis L12": "Въведение Имплис L12",
+ "Intro Implis L11: Prove without using §0 or §1":
+ "Въведение Имплис L11: Докажи без да използваш §0 или §1",
+ "Intro Implis L10: §0 is not allowed here as well":
+ "Въведение Имплис L10: §0 не е позволено и тук",
+ "Intro Implis L09: Instead of §0 use §1 here.\nWith it you can solve §2 step-by-step by using\n§3 to introduce the intermediate step §4 and then\nperform the next step with §5":
+ "Въведение Имплис L09: Вместо §0 използвай §1 тук.\nС него можеш да решиш §2 стъпка по стъпка, като използваш\n§3, за да въведеш междинната стъпка §4, и после\nда направиш следващата стъпка с §5",
+ "Intro Implis L08": "Въведение Имплис L08",
+ "Intro Implis L07": "Въведение Имплис L07",
+ "Intro Implis L06": "Въведение Имплис L06",
+ "Intro Implis L05: Introduce implication graph\n  §0":
+ "Въведение Имплис L05: Въведи граф на импликациите\n  §0",
+ "Intro Implis L04": "Въведение Имплис L04",
+ "Intro Implis L03: This Level does not know §0. Try proof without §1":
+ "Въведение Имплис L03: Това ниво не познава §0. Опитай доказателство без §1",
+ "Intro Implis L02": "Въведение Имплис L02",
+ "Intro Implis L01": "Въведение Имплис L01",
+ "Intro Euklid: shows encrypted message §0":
+ "Въведение Евклид: показва шифрирано съобщение §0",
+ "Intro Euklid L04": "Въведение Евклид L04",
+ "Intro Euklid L03": "Въведение Евклид L03",
+ "Intro Euklid L02": "Въведение Евклид L02",
+ "Intro Euklid L01": "Въведение Евклид L01",
+ "Intro Epo L01": "Въведение: Епо L01",
+ "Intro Epo": "Въведение Епо",
+ "Intro Ciao": "Въведение чао",
+ "Intro Cantor L11: Show that set of mapping §0 is uncountable":
+ "Въведение Кантор L11: Покажи, че множеството от отображения §0 е неизброимо",
+ "Intro Cantor L10: Show that there are no surjective mappings §0 by interpreting\n§1 as §2. Sub set §3 can be seen as §4, which casts §5 on statement §6":
+ "Въведение Кантор L10: Покажи, че няма сюрективни отображения §0, като интерпретираш\n§1 като §2. Подмножеството §3 може да се разглежда като §4, което хвърля §5 върху твърдението §6",
+ "Intro Cantor L09 - 2": "Въведение Кантор L09 - 2",
+ "Intro Cantor L08: Mapping defined on product §0 with diagonal":
+ "Въведение Кантор L08: Отображение, дефинирано върху произведението §0 с диагонал",
+ "Intro Cantor L04": "Въведение Кантор L04",
+ "Intro Cantor L03": "Въведение Кантор L03",
+ "Intro Cantor L02": "Въведение Кантор L02",
+ "Intro Cantor L01: Mapping §0 from §1 to the power set of §2, and the set\nof all elements in §3, which are not located in its image under §4":
+ "Въведение Кантор L01: Отображение §0 от §1 към множеството на всички подмножества на §2 и множеството\nот всички елементи в §3, които не се намират в образа му чрез §4",
+ "Intro Cantor": "Въведение Кантор",
+ "Intro Babylon L09": "Въведение Вавилон L09",
+ "Intro Babylon L08": "Въведение Вавилон L08",
+ "Intro Babylon L07": "Въведение Вавилон L07",
+ "Intro Babylon L06": "Въведение Вавилон L06",
+ "Intro Babylon L04": "Въведение Вавилон L04",
+ "Intro Babylon L03": "Въведение Вавилон L03",
+ "Intro Babylon L02": "Въведение Вавилон L02",
+ "Intro Babylon L01": "Въведение Вавилон L01",
+ "Intro Babylon": "Въведение Вавилон",
+ "Intorduce new prerequisite §0": "Въведи нова предпоставка §0",
+ "Instead of §0, §1 can be used. After §2, you have to show how to\nprove goal by §3 before proving §4 itself.":
+ "Вместо §0 може да се използва §1. След §2 трябва да покажеш как да\nдокажеш целта с §3, преди да доказваш самото §4.",
+ "Instead of §0 and §1 try §2": "Вместо §0 и §1 пробвай §2",
+ "Insert §0 via §1": "Вмъкни §0 чрез §1",
+ "Inequality §0 is defined as §1.  You can see this with §2.":
+ "Неравенството §0 е дефинирано като §1.  Можеш да видиш това с §2.",
+ "Increase readability of §0. Try §1": "Направи §0 по-четимо. Пробвай §1",
+ "Implis": "Имплис",
+ "If §0 is an integer greater than or equal to 0, then §1 is the same number, interpreted as a natural number.\n(If §2 is a negative integer, then §3 is also defined, but its value has no mathematical meaning.)\n\n## Friends and relatives\n\nA natural number §4 can always be interpreted as an integer.\nTo do this, you either write it explicitly as §5 or as §6.":
+ "Ако §0 е цяло число, по-голямо или равно на 0, тогава §1 е същото число, интерпретирано като естествено число.\n(Ако §2 е отрицателно цяло число, тогава §3 също е дефинирано, но стойността му няма математически смисъл.)\n\n## Приятели и роднини\n\nЕстествено число §4 винаги може да се интерпретира като цяло число.\nЗа да направиш това, или го пишеш изрично като §5, или като §6.",
+ "If §0 correctly defind try §1": "Ако §0 е дефинирано правилно, пробвай §1",
+ "If §0 alone does not work, try giving §1\nthe definition of §2. Try §3":
+ "Ако само §0 не стане, пробвай да дадеш на §1\nдефиницията на §2. Пробвай §3",
+ "If you have given an equation §0 or an equivalence §1 as an assumption or lemma,\nyou can use §2 to replace all occurrences of §3 in the proof target with §4.\n\n## Variants\n\n* §5 applies §6 backwards, i.e., replaces all §7 with §8.\n* §9 applies §10, §11, and (backwards) §12.\n* §13 performs the replacements in the assumption §14, not in the proof target\n* §15: If §16 has arguments, e.g., §17 in\n§18\n   or in\n§19\n   §20 searches the proof target from left to right for a matching expression,\n   and then replaces *all* occurrences of *the first* expression that the tactic finds.\n   With §21, you can replace all occurrences of the §22th expression instead.\n\n  | before    | tactic       | after        |\n  |:----------------- |:------------- - |:----------------- |\n  | §23 | §24       | §25 |\n  |                   | §26 | §27 |":
+ "Ако имаш дадено равенство §0 или еквивалентност §1 като допускане или лема,\nможеш да използваш §2, за да замениш всички срещания на §3 в целта на доказателството с §4.\n\n## Варианти\n\n* §5 прилага §6 наобратно, т.е. заменя всички §7 с §8.\n* §9 прилага §10, §11 и (наобратно) §12.\n* §13 прави замените в допускането §14, а не в целта на доказателството\n* §15: Ако §16 има аргументи, напр. §17 в\n§18\n   или в\n§19\n   §20 претърсва целта на доказателството отляво надясно за съвпадащ израз,\n   и после заменя *всички* срещания на *първия* израз, който тактиката намери.\n   С §21 можеш вместо това да замениш всички срещания на §22-тия израз.\n\n  | преди    | тактика       | след        |\n  |:----------------- |:------------- - |:----------------- |\n  | §23 | §24       | §25 |\n  |                   | §26 | §27 |",
+ "If unsure start with §0": "Ако не си сигурен, започни с §0",
+ "If to assumptions contradict each other use §0":
+ "Ако две предположения си противоречат, използвай §0",
+ "If the proof target is of the form §0, you choose §1 to show the right side.\n\n## Friends and relatives\n\nWith §2, you choose the left side accordingly.":
+ "Ако целта на доказателството е от вида §0, избираш §1, за да покажеш дясната страна.\n\n## Приятели и роднини\n\nС §2 избираш съответно лявата страна.",
+ "If the proof target is of the form §0, you choose §1 to show the left side.\n\n## Friends and relatives\n\nWith §2, you choose the right side accordingly.":
+ "Ако целта за доказване е от вида §0, избираш §1, за да покажеш лявата страна.\n\n## Приятели и роднини\n\nС §2 съответно избираш дясната страна.",
+ "If the proof target is of the form §0, you can use §1 to specify a concrete element\nfor which you want to prove §2.":
+ "Ако целта на доказателството е от вида §0, можеш да използваш §1, за да зададеш конкретен елемент,\nза който искаш да докажеш §2.",
+ "Hier again use §0": "Тук пак използвай §0",
+ "Here §0 is useful. The product over all primes can only be reasoned\nwith, when interpreted as a §1. The first line does exactly this: it uses §2 to transform\n§3 into a finite set §4.":
+ "Тук §0 е полезно. Произведението по всички прости числа може да се разсъждава\nсамо ако се интерпретира като §1. Първият ред прави точно това: използва §2, за да преобразува\n§3 във крайно множество §4.",
+ "Here try §0": "Тук опитай §0",
+ "Having §0 you could either start with §1 or\n§2":
+ "Имайки §0, можеш или да започнеш с §1 или\n§2",
+ "Having §0 and §1 in your assumptions you have to show §2":
+ "Имайки §0 и §1 в допусканията си, трябва да покажеш §2",
+ "Got to think about it...": "Трябва да го премисля…",
+ "Goal: if §0 divides factor §1 of a product then it also divides the product.\nTry §2":
+ "Цел: ако §0 дели множителя §1 на произведение, тогава дели и произведението.\nПробвай §2",
+ "Goal says that §0 is right inverse of §1 iff §2 is left inverse of §3.\nTry §4. It has to be written as §5 instead of §6\nbecause §7 is ambigous in Leanic.":
+ "Целта казва, че §0 е десен обратен на §1 тогава и само тогава, когато §2 е ляв обратен на §3.\nОпитай §4. Трябва да се изпише като §5 вместо §6,\nзащото §7 е двусмислено в Leanic.",
+ "Goal is to show that §0 is equal to twice the amount of\neven numbers in §1. Note that sum disappears for uneven §2. For even §3 the sum is §4. Use §5 to\nconstrain sum to §6 and then use §7\nas intermediate step.":
+ "Целта е да се покаже, че §0 е равно на два пъти броя на\nчетните числа в §1. Забележи, че сумата изчезва за нечетни §2. За четни §3 сумата е §4. Използвай §5, за да\nограничиш сумата до §6 и после използвай §7\nкато междинна стъпка.",
+ "Goal is in assumptions": "Целта е сред предположенията",
+ "Go back, keep §0 and try §1": "Върни се назад, запази §0 и пробвай §1",
+ "Given assumptions that §0 and §1 are true, prove that 'A and B' is true.\nYou cannot just try §2. Use §3 to divide goal into two. Remind that the tactic\nis not called §4. Try §5":
+ "При дадени допускания, че §0 и §1 са верни, докажи, че „§0 и §1“ е вярно.\nНе можеш просто да пробваш §2. Използвай §3, за да разделиш целта на две. Напомни, че тактиката\nне се казва §4. Пробвай §5",
+ "Given\n\n§0\n\nShow\n§1\n": "Дадено\n\n§0\n\nДа се покаже\n§1\n",
+ "For §0, §1 means that §2 is contained in §3.\n\nWith §4, you can rewrite §5 as §6.\n\nIf §7 is the proof goal, you can also directly use §8\nto select an element §9 with §10 (and then show §11).\n\nIf §12 is an assumption and an element §13 with §14 is given,\nyou can use §15 to obtain the statement §16.\n\nYou write §17 as §18.":
+ "За §0, §1 означава, че §2 се съдържа в §3.\n\nС §4 можеш да пренапишеш §5 като §6.\n\nАко §7 е целта на доказателството, можеш и директно да използваш §8\nза да избереш елемент §9 с §10 (и после да покажеш §11).\n\nАко §12 е предпоставка и е даден елемент §13 с §14,\nможеш да използваш §15, за да получиш твърдението §16.\n\nПишеш §17 като §18.",
+ "For §0, §1 means that §2 is a prime number.\nTo work with this definition, it is often helpful to rewrite it using the lemma\n§3.":
+ "За §0, §1 означава, че §2 е просто число.\nЗа да работиш с тази дефиниция, често е полезно да я пренапишеш с помощта на лемата\n§3.",
+ "For §0, §1 is the set §2.\n\n(§3 is to be distinguished from §4:\n§5 is a set, or more precisely a type, i.e. §6,\nwhereas §7 is a finite subset of §8.)":
+ "За §0, §1 е множеството §2.\n\n(§3 трябва да се различава от §4:\n§5 е множество, или по-точно тип, т.е. §6,\nдокато §7 е крайно подмножество на §8.)",
+ "For §0, §1 is the implication “§2 implies §3.”\nFor other §4, §5 is a mapping that maps values from §6 to §7.\n\n## Implication as proof goal\n\nIf your proof goal is an implication §8, with §9 you can assume §10,\nand then you must prove §11.\n\n## Implication as assumption\n\nTo use an implication among your assumptions, use the tactic §12.":
+ "За §0, §1 е импликацията „§2 влече §3.“\nЗа други §4, §5 е функция, която преобразува стойности от §6 към §7.\n\n## Импликация като цел на доказателство\n\nАко целта на доказателството ти е импликация §8, с §9 можеш да приемеш §10,\nа после трябва да докажеш §11.\n\n## Импликация като предположение\n\nЗа да използваш импликация сред предположенията си, използвай тактиката §12.",
+ "For §0, §1 is the absolute value of §2.\n(Here, §3 is the usual vertical bar on the keyboard.)":
+ "За §0, §1 е абсолютната стойност на §2.\n(Тук §3 е обичайната вертикална черта на клавиатурата.)",
+ "For two subsets §0, §1 is the difference between §2 and §3,\nconsisting of all elements of §4 that are not in §5.":
+ "За две подмножества §0, §1 е разликата между §2 и §3,\nсъставена от всички елементи на §4, които не са в §5.",
+ "For two subsets §0 and §1 of §2 (i.e. §3), §4 is their union.\n§5 is written as §6.":
+ "За две подмножества §0 и §1 на §2 (т.е. §3), §4 е тяхното обединение.\n§5 се изписва като §6.",
+ "For two subsets §0 and §1 of §2 (i.e. §3), §4 is their intersection.\n§5 is written as §6.":
+ "За две подмножества §0 и §1 на §2 (т.е. §3), §4 е тяхното сечение.\n§5 се изписва като §6.",
+ "For a subset §0, §1 means that §2 has only a finite number of elements.\nIf §3 is given as an assumption, then §4 is the same subset §5,\nbut now explicitly understood as a finite subset.":
+ "За подмножество §0, §1 означава, че §2 има само краен брой елементи.\nАко §3 е дадено като предпоставка, тогава §4 е същото подмножество §5,\nно вече изрично разбирано като крайно подмножество.",
+ "For a subset §0 and an element §1 from §2 (more precisely: of type §3), §4 means that\n§5 is in §6.\nFor subsets of the form §7, you can simplify the statement\n§8 with §9 to §10.":
+ "За подмножество §0 и елемент §1 от §2 (по-точно: от тип §3), §4 означава, че\n§5 е в §6.\nЗа подмножества от вида §7 можеш да опростиш твърдението\n§8 със §9 до §10.",
+ "For a self-mapping §0 and an element §1, §2 is the expression §3.\nLook up definition with §4.":
+ "За самоотображение §0 и елемент §1, §2 е изразът §3.\nВиж дефиницията с §4.",
+ "For a predicate §0, §1 is the subset\nconsisting of all elements that satisfy the predicate.  For example,\n§2\nis the set of even natural numbers.\nYou can simplify the statement §3, using §4, to §5 .":
+ "За предикат §0, §1 е подмножеството,\nсъставено от всички елементи, които удовлетворяват предиката.  Например,\n§2\nе множеството на четните естествени числа.\nМожеш да опростиш твърдението §3, използвайки §4, до §5 .",
+ "For a matrix §0, §1 is the trace of §2. The expression is also equivalent to §3 in Leanic.":
+ "За матрица §0, §1 е следата на §2. Изразът е еквивалентен и на §3 в Leanic.",
+ "For a mapping §0, §1 is the set of fixed points of §2.\nLook up definition with §3.":
+ "За едно отображение §0, §1 е множеството от неподвижни точки на §2.\nВиж дефиницията с §3.",
+ "For a mapping §0, §1 is the full image set of §2:\n§3\nIs a diffierent notation for §4.\n§5 is useful to work with it:\n§6":
+ "За едно отображение §0, §1 е пълното множество от образи на §2:\n§3\nЕ различна нотация за §4.\n§5 е полезно, за да работиш с него:\n§6",
+ "For a mapping §0, §1\nis one of the induced mappings on the power sets –\nit maps a subset of §2 to the preimage §3 of this subset under §4.":
+ "За едно отображение §0, §1\nе едно от индуцираните отображения върху множествата на подмножествата –\nто праща подмножество на §2 към прообраза §3 на това подмножество чрез §4.",
+ "For a mapping §0, §1\nis one of the induced mappings on the power sets –\nit maps a subset of §2 to the image §3 of this subset under §4.":
+ "За едно отображение §0, §1\nе едно от индуцираните отображения върху множествата на подмножествата –\nто праща подмножество на §2 към образа §3 на това подмножество чрез §4.",
+ "For a mapping §0 and a subset §1 of §2,\n§3\nis its preimage under §4.\nYou write this as §5.\nNote the space between §6 and §7.":
+ "За едно отображение §0 и подмножество §1 на §2,\n§3\nе неговият прообраз чрез §4.\nПишеш това като §5.\nОбърни внимание на интервала между §6 и §7.",
+ "For a mapping §0 and a subset §1 of §2,\n§3\nis its image under §4.  Note the space between §5 and §6.":
+ "За едно отображение §0 и подмножество §1 на §2,\n§3\nе неговият образ чрез §4.  Обърни внимание на интервала между §5 и §6.",
+ "For a finite subset §0, §1 is the cardinality of §2,\ni.e., the number of elements in §3.":
+ "За крайно подмножество §0, §1 е мощността на §2,\nт.е. броят на елементите в §3.",
+ "For a finite subset §0 and an element §1,\n§2 is another way of writing §3.\nIf §4 is not in §5 at all, then obviously §6.":
+ "За крайно подмножество §0 и елемент §1,\n§2 е друг начин да запишеш §3.\nАко §4 изобщо не е в §5, тогава очевидно §6.",
+ "For a finite subset §0 and an element §1,\n§2 is another way of writing §3.\nIf §4 is already in §5, then obviously §6.":
+ "За крайно подмножество §0 и елемент §1,\n§2 е друг начин да запишеш §3.\nАко §4 вече е в §5, тогава очевидно §6.",
+ "For a finite index set §0, §1 is the Leanic notation for the product\n§2.  You write the product symbol as §3.":
+ "За крайно индексно множество §0, §1 е Leanic нотация за произведението\n§2.  Символа за произведение го пишеш като §3.",
+ "For a finite index set §0, §1 is Leanic notation for the sum\n§2.  You write the summation sign as §3.":
+ "За крайно индексно множество §0, §1 е Leanic нотация за сумата\n§2.  Знака за сумиране го пишеш като §3.",
+ "First, introduce set §0": "Първо, въведи множеството §0",
+ "Finish proof by stating contradiction between §0 and §1":
+ "Завърши доказателството, като заявиш противоречие между §0 и §1",
+ "Find §0 such that §1. Try §2": "Намери §0 така, че §1. Пробвай §2",
+ "Find an implication path §0. Try §1":
+ "Намери път на импликации §0. Опитай §1",
+ "Familiar situation: try §0 or §1": "Позната ситуация: опитай §0 или §1",
+ "Expression §0 can be simplified with §1.\n§2 can not be used under a sum. §3 can work.\n":
+ "Изразът §0 може да се опрости с §1.\n§2 не може да се използва под сума. §3 може да проработи.\n",
+ "Explanation of equal sums": "Обяснение на равни суми",
+ "Explaination of §0: it can be read as §1, a mapping of §2 into the set §3":
+ "Обяснение на §0: може да се чете като §1, отображение на §2 в множеството §3",
+ "Explain §0: §1 looks for known equations and equivalences which would be currently\napplicable. §2 uses all simplifications it can find. Currently the following simplifications\nwere performed:\n§3\nand\n§4\n":
+ "Обясни §0: §1 търси известни равенства и еквивалентности, които биха били в момента\nприложими. §2 използва всички опростявания, които може да намери. В момента бяха извършени следните опростявания:\n§3\nи\n§4\n",
+ "Explain §0: §1 is interpreted as §2 but as a subset of it self i.e. §3\nis subset of §4. So, as 5 is a natural number (§5) and it holds that §6, §7\nis also in this set i.e. §8. Try §9":
+ "Обясни §0: §1 се интерпретира като §2, но като негово собствено подмножество, т.е. §3\nе подмножество на §4. Значи, понеже 5 е естествено число (§5) и е вярно, че §6, §7\nсъщо е в това множество, т.е. §8. Пробвай §9",
+ "Explain §0: §1 is an expression over the type §2. §3 could e.g. be the natural\nnumbers. §4 could be the expression: §5 is even. Or: §6 has seven prime factors. Or: §7 is\na favorite number. In other words: §8 is a mapping that takes §9 and maps it onto an expression.\nTry §10.":
+ "Обяснение на §0: §1 е израз над типа §2. §3 може например да са естествените\nчисла. §4 може да е изразът: §5 е четно. Или: §6 има седем прости множителя. Или: §7 е\nлюбимо число. С други думи: §8 е отображение, което взема §9 и го преобразува в израз.\nОпитай §10.",
+ "Explain §0: §1 is a 'multivariate polynome' with variables indexed by §2 and\ncoefficients in §3.\nExplain §4 as the set of elements §5 that lead to the variables §6 and §7":
+ "Обяснение на §0: §1 е „многочлен с много променливи“ с променливи, индексирани от §2, и\nкоефициенти в §3.\nОбясни §4 като множеството от елементи §5, които водят до променливите §6 и §7",
+ "Explain §0: in the definition add brackets so it's §1. So, §2\nis a mapping from §3 to §4. §5 is the set §6 and therfore,\n§7 is the set of mappings from §8 to §9. Hence, such a mapping can be seen\nas a §10-tuple of elements in §11. So, §12 is given as a mapping from §13 to §14.\nName §15 should be clear now":
+ "Обясни §0: в дефиницията добави скоби, така че да е §1. Значи §2\nе отображение от §3 към §4. §5 е множеството §6 и следователно\n§7 е множеството от отображения от §8 към §9. Следователно такова отображение може да се разглежда\nкато §10-торка от елементи в §11. Значи §12 е дадено като отображение от §13 към §14.\nИмето §15 вече трябва да е ясно",
+ "Explain §0 with §1": "Обясни §0 с §1",
+ "Explain §0 w.r.t. §1 as\n§2\nand its equivalent §3. Mention §4:\n§5\n":
+ "Обясни §0 спрямо §1 като\n§2\nи еквивалентното му §3. Спомени §4:\n§5\n",
+ "Explain §0 in goal. Perform proof by §1 by stating with §2 and\nconcluding with §3":
+ "Обясни §0 в целта. Направи доказателството с §1, като започнеш с §2 и\nзавършиш с §3",
+ "Explain §0 i.e. §1 and approch to prove §2  by §3":
+ "Обясни §0, т.е. §1, и подхода да докажеш §2 чрез §3",
+ "Explain §0 as mapping §1 i.e. §2. Explain goal of showing §3 surjective.":
+ "Обясни §0 като отображение §1, т.е. §2. Обясни целта да покажеш, че §3 е сюрективна.",
+ "Explain §0 as mapping from §1 to §2:\n§3 is notation for §4. If you want to use brackets it has to be §5.\n":
+ "Обясни §0 като отображение от §1 към §2:\n§3 е нотация за §4. Ако искаш да ползваш скоби, трябва да е §5.\n",
+ "Explain §0 and §1 in statement §2": "Обясни §0 и §1 в твърдението §2",
+ "Explain §0 and values of §1 for all §2 i.e. §3. Try §4":
+ "Обясни §0 и стойностите на §1 за всички §2, т.е. §3. Опитай §4",
+ "Explain why to use §0 with §1 instead of §2. §3 replaces both §4":
+ "Обясни защо да използваш §0 с §1 вместо §2. §3 заменя и двете §4",
+ "Explain that §0 states §1. Try §2": "Обясни, че §0 твърди §1. Опитай §2",
+ "Explain that §0 means §1 is a natural number. The notation §2 is not used.\n§3, §4, §5 are names for the respective assumptions §6, §7 und §8.\nThe proof goal is §9. Try §10":
+ "Обясни, че §0 означава, че §1 е естествено число. Нотацията §2 не се използва.\n§3, §4, §5 са имена за съответните допускания §6, §7 и §8.\nЦелта на доказателството е §9. Пробвай §10",
+ "Explain that §0 means that §1 is some statement.\n§2 is the name of the assumption that §3 is true. Try to solve §4 using said assumption":
+ "Обясни, че §0 означава, че §1 е някакво твърдение.\n§2 е името на допускането, че §3 е вярно. Опитай се да решиш §4, използвайки това допускане",
+ "Explain that §0 is the negation sign. If §1 is true than §2 is false and\nvica versa. §3 is the statement that is always false. Try §4":
+ "Обясни, че §0 е знакът за отрицание. Ако §1 е вярно, тогава §2 е невярно и\nобратно. §3 е твърдението, което винаги е невярно. Опитай §4",
+ "Explain that §0 is not empty iff §1 has pre-image. Remind of §2 that can be used after §3":
+ "Обясни, че §0 не е празно ттт §1 има прообраз. Напомни за §2, което може да се използва след §3",
+ "Explain that §0 is defined as §1 and that either §2 or §3 is needed":
+ "Обясни, че §0 е дефинирано като §1 и че е нужно или §2, или §3",
+ "Explain that §0 is a statement and §1 is the assumption that §2 is true.\nRemind that §3 is always false. Explain that assumption §4 is false. As any statement\n§5 can be proven from a false assumption. Point out contradiction between §6 and §7\nby applying §8.":
+ "Обясни, че §0 е твърдение, а §1 е допускането, че §2 е вярно.\nНапомни, че §3 винаги е невярно. Обясни, че допускането §4 е невярно. Както от всяко невярно допускане\nможе да се докаже всяко твърдение §5. Посочи противоречието между §6 и §7\nкато приложиш §8.",
+ "Explain that §0 is a special statement that is always true. Try §1":
+ "Обясни, че §0 е специално твърдение, което винаги е вярно. Пробвай §1",
+ "Explain that §0 introduces statements §1, §2 und §3 as\npropositions. The symbol §4 is equivalent to the implication symbol §5. Try §6.":
+ "Обясни, че §0 въвежда твърденията §1, §2 и §3 като\nпропозиции. Символът §4 е еквивалентен на символа за импликация §5. Пробвай §6.",
+ "Explain that §0 and §1 with §2 can be used as in Implis":
+ "Обясни, че §0 и §1 с §2 могат да се използват както в Имплис",
+ "Explain that from §0 follow that there is §1 such that §2. Try §3\nto introduce §4.":
+ "Обясни, че от §0 следва, че има §1 така че §2. Пробвай §3\nза да въведеш §4.",
+ "Explain that each §0 has stated properties":
+ "Обясни, че всяко §0 има заявени свойства",
+ "Explain that each sub-goal needs §0":
+ "Обясни, че всяка подцел се нуждае от §0",
+ "Explain that a mapping, which is left inverse ...":
+ "Обясни, че едно отображение, което е ляв обратен …",
+ "Explain surcetivity by §0": "Обясни сюрективността чрез §0",
+ "Explain statement: given §0 for subset §1 of §2\n§3\nis the image over §4. For subset §5 of §6\n§7\nis the pre-image over §8,\n":
+ "Обясни твърдението: дадено §0 за подмножество §1 на §2\n§3\nе образът чрез §4. За подмножество §5 на §6\n§7\nе прообразът чрез §8,\n",
+ "Explain statement w.r.t. §0 and use former results":
+ "Обясни твърдението спрямо §0 и използвай предишните резултати",
+ "Explain statement": "Обясни твърдението",
+ "Explain simplification of §0 and §1": "Обясни опростяването на §0 и §1",
+ "Explain misfit of §0. Try §1 via §2":
+ "Обясни несъответствието на §0. Опитай §1 чрез §2",
+ "Explain inclusion. Try §0": "Обясни включването. Пробвай §0",
+ "Explain goal: An injective mapping §0 which is left inverse to mapping §1, is to the same mapping also right inverse":
+ "Обясни целта: Инективно отображение §0, което е ляв обратен на отображението §1, е за същото отображение и десен обратен",
+ "Explain goal as §0 being equal to the number of elements in §1\ni.e. the cardinality of §2. Try §3":
+ "Обясни целта като това, че §0 е равно на броя елементи в §1,\nт.е. кардиналността на §2. Опитай §3",
+ "Explain for §0, that §1 is a mapping from §2 to the set of mappings of §3,\nwhich in turn is the same as the mapping from §4 to §5. You can interpret §6 either\nas applying §7 onto §8 or applying §9 onto §10. The element §11 lays\non the diagonal. Assumption §12 is formulated s.t. the interpretation of §13 as §14\nnatural":
+ "Обясни за §0, че §1 е отображение от §2 към множеството от отображения §3,\nкоето от своя страна е същото като отображението от §4 към §5. Можеш да тълкуваш §6 или\nкато прилагане на §7 върху §8, или като прилагане на §9 върху §10. Елементът §11 лежи\nна диагонала. Допускането §12 е формулирано така, че тълкуването на §13 като §14 да е\nестествено",
+ "Explain definition of §0 by §1 using §2. Look up definition by §3.\n§4 might be considered but §5 does not work, because of §6 arbitrary.":
+ "Обясни дефиницията на §0 чрез §1, използвайки §2. Виж дефиницията чрез §3.\n§4 може да се обмисли, но §5 не работи, заради произволното §6.",
+ "Explain anonymous function §0 as mapping §1.\nOnly §2 the anon. function would receive a name. The goal is for\n§3\nto show that §4.\nYou can try §5 or §6\n":
+ "Обясни анонимната функция §0 като отображение §1.\nСамо при §2 анонимната функция би получила име. Целта е за\n§3\nда се покаже, че §4.\nМожеш да пробваш §5 или §6\n",
+ "Existential quantifier: If §0 is a predicate, then\n§1 is the statement that an element §2 in §3 (more precisely: of type §4)\nexists for which the statement §5 is true.\nA pure existence statement (\"there is an element of type §6)\ncan be formulated, for example, as §7 or as §8.\n\n## §9 as a proof goal\n\nTo prove a statement of the form §10,\nyou construct a suitable element §11 and then use the §12 tactic (§13).\n\n## §14 as an assumption\n\nYou can decompose an assumption of the form §15 into its components using\n§16 or §17 into §18 and §19.":
+ "Екзистенциален квантор: Ако §0 е предикат, тогава\n§1 е твърдението, че съществува елемент §2 в §3 (по-точно: от тип §4),\nза който твърдението §5 е вярно.\nЧисто твърдение за съществуване („има елемент от тип §6)\nможе да се формулира например като §7 или като §8.\n\n## §9 като цел на доказателство\n\nЗа да докажеш твърдение от вида §10,\nконструираш подходящ елемент §11 и после използваш тактиката §12 (§13).\n\n## §14 като предположение\n\nМожеш да разложиш предположение от вида §15 на съставките му с помощта на\n§16 или §17 на §18 и §19.",
+ "Existential quantifier: If §0 is a predicate, then\n§1 is the statement that *exactly one* element §2 in §3 (more precisely: of type §4)\nexists for which the statement §5 is true.\nThe statement therefore has two parts: first, such an §6 exists, and second, §7 is unique.\n## §8 as a proof goal\n\nTo prove a statement of the form §9, first construct a suitable element §10 and\nthen use the §11 tactic (§12), usually immediately followed by §13.\nThe proof goal should then have the following form:\n\n§14\n\nOn the left is §15: you still have to show that §16 has the required property.\nOn the right is the uniqueness statement: every element with this property is equal to §17.\n\n## §18 as an assumption\n\nYou can prove an assumption of the form §19 with\n\n§20\ninto its components\n§21\n.":
+ "Екзистенциален квантор: Ако §0 е предикат, тогава\n§1 е твърдението, че съществува *точно един* елемент §2 в §3 (по-точно: от тип §4),\nза който твърдението §5 е вярно.\nСледователно твърдението има две части: първо, съществува такъв §6, и второ, §7 е единствен.\n## §8 като цел за доказване\n\nЗа да докажеш твърдение от вида §9, първо конструирай подходящ елемент §10 и\nпосле използвай тактиката §11 (§12), обикновено веднага последвана от §13.\nЦелта за доказване тогава трябва да има следния вид:\n\n§14\n\nОтляво е §15: още трябва да покажеш, че §16 има изискваното свойство.\nОтдясно е твърдението за единственост: всеки елемент с това свойство е равен на §17.\n\n## §18 като предположение\n\nМожеш да разложиш предположение от вида §19 с\n\n§20\nна неговите компоненти\n§21\n.",
+ "Exactly, try §0": "Точно така, пробвай §0",
+ "Evaluate mappings in §0 on element from §1. §2 could help":
+ "Пресметни отображенията в §0 върху елемент от §1. §2 може да помогне",
+ "Euklid": "Евклид",
+ "Equality of sets demands §0": "Равенството на множества изисква §0",
+ "Epo": "Епо",
+ "End proof with assumption that §0 is true":
+ "Завърши доказателството с предположението, че §0 е вярно",
+ "Employ §0": "Използвай §0",
+ "Either §0 or §1 is true. Try §2": "Или §0, или §1 е вярно. Пробвай §2",
+ "Does §0 have no fixed points?": "Няма ли §0 неподвижни точки?",
+ "Do not §0 §1. Use §2": "Не §0 §1. Използвай §2",
+ "Divide §0 with §1": "Раздели §0 на §1",
+ "Divide §0 via §1 into\n§2 and §3": "Раздели §0 чрез §1 на\n§2 и §3",
+ "Divide interval §0 into §1 and §2 by using §3":
+ "Раздели интервала §0 на §1 и §2, като използваш §3",
+ "Divide assumption §0 using §1": "Раздели допускането §0 с §1",
+ "Disect §0 into its constituents": "Разчлени §0 на съставните му части",
+ "Disect §0": "Разчлени §0",
+ "Disect again": "Разчлени отново",
+ "Derive intermediate result that lead to the conclusion":
+ "Изведи междинни резултати, които водят до заключението",
+ "Derive contradiction for §0": "Изведи противоречие за §0",
+ "Definitely use §0": "Определено използвай §0",
+ "Deconstruct assumption by §0. The brackets can be written seperatly\nas §1 and §2 or simultaneously as §3. The first assumption can be named §4. Other names\nthan §5 und §6 can be chosen as well e.g. §7":
+ "Разложи допускането чрез §0. Скобите могат да се напишат отделно\nкато §1 и §2 или едновременно като §3. Първото допускане може да се нарече §4. Могат да се изберат и други имена\nосвен §5 и §6, напр. §7",
+ "Continue with §0 and §1. Fristly diect assumptions with §2":
+ "Продължи с §0 и §1. Първо директни допускания с §2",
+ "Continue with §0": "Продължи с §0",
+ "Conlsuion Samarkand L08": "Заключение Самарканд L08",
+ "Confirm that §0 is defined as §1 via §2":
+ "Потвърди, че §0 е дефинирано като §1 чрез §2",
+ "Conclusions Samarkand L02": "Заключения Самарканд L02",
+ "Conclusion Vieta L10": "Заключение: Виет L10",
+ "Conclusion Vieta L01: explain ambiguity of §0":
+ "Заключение Виет L01: обясни двусмислието на §0",
+ "Conclusion Spinoza L06: overview of planet's contents:\n§0, §1, §2, §3, §4, §5 (useful when applying\n§6 afterwards).":
+ "Заключение Спиноза L06: преглед на съдържанието на планетата:\n§0, §1, §2, §3, §4, §5 (полезно при прилагане на\n§6 след това).",
+ "Conclusion Spinoza L05": "Заключение Спиноза L05",
+ "Conclusion Spinoza L03": "Заключение Спиноза L03",
+ "Conclusion Spinoza L02: The use of §0 or §1 is up to personal preference.":
+ "Заключение Спиноза L02: Дали да използваш §0 или §1 е въпрос на лични предпочитания.",
+ "Conclusion Spinoza L01": "Заключение Спиноза L01",
+ "Conclusion Saturn L05": "Заключение Сатурн L05",
+ "Conclusion Saturn L04: coefficients were in §0. Polynomes with coefficients in §1\nare not considered rings. §2 does also work on half rings.":
+ "Заключение Сатурн L04: коефициентите бяха в §0. Полиноми с коефициенти в §1\nне се разглеждат като пръстени. §2 работи и за полупръстени.",
+ "Conclusion Saturn L03": "Заключение Сатурн L03",
+ "Conclusion Saturn L02: §0 could have been used as well":
+ "Заключение Сатурн L02: §0 е можело да се използва също",
+ "Conclusion Saturn L01": "Заключение Сатурн L01",
+ "Conclusion Samarkand L07": "Заключение Самарканд L07",
+ "Conclusion Samarkand L06": "Заключение Самарканд L06",
+ "Conclusion Samarkand L05": "Заключение Самарканд L05",
+ "Conclusion Samarkand L04": "Заключение Самарканд L04",
+ "Conclusion Samarkand L03": "Заключение Самарканд L03",
+ "Conclusion Samarkand L01": "Заключение Самарканд L01",
+ "Conclusion Robotswana L11": "Заключение Роботсвана L11",
+ "Conclusion Robotswana L10": "Заключение Роботсвана L10",
+ "Conclusion Robotswana L09": "Заключение Роботсвана L09",
+ "Conclusion Robotswana L08": "Заключение Robotswana L08",
+ "Conclusion Robotswana L07": "Заключение Robotswana L07",
+ "Conclusion Robotswana L06": "Заключение Роботсвана L06",
+ "Conclusion Robotswana L05": "Заключение Роботсвана L05",
+ "Conclusion Robotswana L04": "Заключение Роботсвана L04",
+ "Conclusion Robotswana L03": "Заключение Роботсвана L03",
+ "Conclusion Robotswana L02: save result as §0":
+ "Заключение Роботсвана L02: запази резултата като §0",
+ "Conclusion Robotswana L01: Save result as §0":
+ "Заключение Роботсвана L01: Запази резултата като §0",
+ "Conclusion Quantus L10: Overview of planet contents: §0, §1, §2 (§3 is even),\n§4 (§5 is odd), §6, §7 (solves equations containing §8), §9,\n§10, §11 (to tackle §12 in goal), §13 (to disect §14 in assumptions),\n§15 (to tackle §16 in goal) and §17 (for §18 and §19 in goal).":
+ "Заключение Квантус L10: Преглед на съдържанието на планетата: §0, §1, §2 (§3 е четно),\n§4 (§5 е нечетно), §6, §7 (решава уравнения, съдържащи §8), §9,\n§10, §11 (за да атакуваш §12 в целта), §13 (за да разчлениш §14 в предположенията),\n§15 (за да атакуваш §16 в целта) и §17 (за §18 и §19 в целта).",
+ "Conclusion Quantus L09": "Заключение Квантус L09",
+ "Conclusion Quantus L08: §0 internally uses §1\nand §2. Memorize §3.":
+ "Заключение Квантус L08: §0 вътрешно използва §1\nи §2. Запомни §3.",
+ "Conclusion Quantus L07": "Заключение Квантус L07",
+ "Conclusion Quantus L06": "Заключение Квантус L06",
+ "Conclusion Quantus L04": "Заключение Квантус L04",
+ "Conclusion Quantus L03: Explain that §0 can show True/False for §1, if\n§2 possesses an algorithm for making this decision":
+ "Заключение Квантус L03: Обясни, че §0 може да покаже True/False за §1, ако\n§2 има алгоритъм за вземане на това решение",
+ "Conclusion Quantus L02": "Заключение Квантус L02",
+ "Conclusion Quantus L01": "Заключение Квантус L01",
+ "Conclusion Prado L10": "Заключение Пробо L10",
+ "Conclusion Prado L08": "Заключение Пробо L08",
+ "Conclusion Prado L07": "Заключение Пробо L07",
+ "Conclusion Prado L02": "Заключение Пробо L02",
+ "Conclusion Prado L01: Present §0 as prime number":
+ "Заключение Пробо L01: Представи §0 като просто число",
+ "Conclusion Piazza L13": "Заключение Пиаца L13",
+ "Conclusion Piazza L10": "Заключение Пиаца L10",
+ "Conclusion Piazza L06: Explain that §0 means extensionality":
+ "Заключение Пиаца L06: Обясни, че §0 означава екстенсионалност",
+ "Conclusion Piazza L01": "Заключение Пиаца L01",
+ "Conclusion Mono L11": "Заключение Моно L11",
+ "Conclusion Mono L09": "Заключение Моно L09",
+ "Conclusion Mono L07: Explain that here §0 is §1, as there is mapping §2 defined only on natural numbers.\nIn Lean §3 is such a mapping and there for it maps §4 onto §5.":
+ "Заключение Моно L07: Обясни, че тук §0 е §1, тъй като има отображение §2, дефинирано само върху естествените числа.\nВ Lean §3 е такова отображение и затова то праща §4 в §5.",
+ "Conclusion Mono L01": "Заключение Моно L01",
+ "Conclusion Luna L09": "Заключение Луна L09",
+ "Conclusion Luna L07": "Заключение Луна L07",
+ "Conclusion Luna L04": "Заключение Луна L04",
+ "Conclusion Luna L03: Alternatively §0 could have been used.":
+ "Заключение Луна L03: Алтернативно можеше да се използва §0.",
+ "Conclusion Luna L02: §0 is popular, even though §1 is quiet useless.\n§2 is only really applicable over integers.":
+ "Заключение Луна L02: §0 е популярно, въпреки че §1 е доста безполезно.\n§2 на практика се прилага само върху цели числа.",
+ "Conclusion Luna L01": "Заключение Луна L01",
+ "Conclusion Logo L14": "Заключение Лого L14",
+ "Conclusion Logo L13:\nNotations introdced so far:\n§0, §1, §2, §3 (shorthand for §4), §5, §6 (§7 is always true),\n§8 (§9 is always false), §10, §11, §12, §13, §14, §15 (Proof that §16 is true),\n §17 (Assumption with name §18).\nTactics introduced so far:\n§19 (proves §20), §21, §22, §23, §24, §25/§26, §27, §28":
+ "Заключение Лого L13:\nНотации, въведени досега:\n§0, §1, §2, §3 (съкратено за §4), §5, §6 (§7 винаги е вярно),\n§8 (§9 винаги е невярно), §10, §11, §12, §13, §14, §15 (Доказателство, че §16 е вярно),\n §17 (Предположение с име §18).\nТактики, въведени досега:\n§19 (доказва §20), §21, §22, §23, §24, §25/§26, §27, §28",
+ "Conclusion Logo L12": "Заключение Лого L12",
+ "Conclusion Logo L11: Could have been written as §0":
+ "Заключение Лого L11: Можеше да се напише като §0",
+ "Conclusion Logo L10": "Заключение Лого L10",
+ "Conclusion Logo L09: §0 is negation of §1. §2 has to be read as §3":
+ "Заключение Лого L09: §0 е отрицание на §1. §2 трябва да се чете като §3",
+ "Conclusion Logo L08": "Заключение Лого L08",
+ "Conclusion Logo L07: There is §0 in assumptions":
+ "Заключение Лого L07: Има §0 в предположенията",
+ "Conclusion Logo L06": "Заключение Лого L06",
+ "Conclusion Logo L05: §0 cannot be used every time. §1 works only in special cases":
+ "Заключение Лого L05: §0 не може да се използва всеки път. §1 работи само в специални случаи",
+ "Conclusion Logo L04": "Заключение Лого L04",
+ "Conclusion Logo L03": "Заключение Лого L03",
+ "Conclusion Logo L02": "Заключение Лого L02",
+ "Conclusion Logo L01: Remind that §0 cannot be used":
+ "Заключение Лого L01: Напомни, че §0 не може да се използва",
+ "Conclusion Iso L02": "Заключение Изо L02",
+ "Conclusion Iso L01": "Заключение Изо L01",
+ "Conclusion Implis L14": "Заключение Имплис L14",
+ "Conclusion Implis L13: Explain that §0 always tries to apply §1":
+ "Заключение Имплис L13: Обясни, че §0 винаги се опитва да приложи §1",
+ "Conclusion Implis L12": "Заключение Имплис L12",
+ "Conclusion Implis L11": "Заключение Имплис L11",
+ "Conclusion Implis L10": "Заключение Имплис L10",
+ "Conclusion Implis L09": "Заключение Имплис L09",
+ "Conclusion Implis L08": "Заключение Имплис L08",
+ "Conclusion Implis L07": "Заключение Имплис L07",
+ "Conclusion Implis L06: Explain that analogous to §0 with §1 and §2,\n§3 has §4 and §5. §6 can be understood as §7. It is §8 as §9\nstands for Modens Ponens. The 'r' in §10 stands for 'reverse'.":
+ "Заключение Имплис L06: Обясни, че аналогично на §0 със §1 и §2,\n§3 има §4 и §5. §6 може да се разбира като §7. То е §8, тъй като §9\nозначава Modens Ponens. „r“ в §10 означава „reverse“.",
+ "Conclusion Implis L05": "Заключение Имплис L05",
+ "Conclusion Implis L04": "Заключение Имплис L04",
+ "Conclusion Implis L03": "Заключение Имплис L03",
+ "Conclusion Implis L02": "Заключение Имплис L02",
+ "Conclusion Implis L01": "Заключение Имплис L01",
+ "Conclusion Euklid L04": "Заключение Евклид L04",
+ "Conclusion Euklid L03": "Заключение Евклид L03",
+ "Conclusion Epo L07": "Заключение Епо L07",
+ "Conclusion Cia L01": "Заключение Cia L01",
+ "Conclusion Cantor L11": "Заключение Кантор L11",
+ "Conclusion Cantor L10": "Заключение Кантор L10",
+ "Conclusion Cantor L09 - 2": "Заключение Кантор L09 - 2",
+ "Conclusion Cantor L08": "Заключение Кантор L08",
+ "Conclusion Cantor L07": "Заключение Кантор L07",
+ "Conclusion Cantor L06": "Заключение Кантор L06",
+ "Conclusion Cantor L05": "Заключение Кантор L05",
+ "Conclusion Cantor L04": "Заключение Кантор L04",
+ "Conclusion Cantor L03": "Заключение Кантор L03",
+ "Conclusion Cantor L01": "Заключение Кантор L01",
+ "Conclusion Babylon L09": "Заключение Вавилон L09",
+ "Conclusion Babylon L08": "Заключение Вавилон L08",
+ "Conclusion Babylon L05": "Заключение Вавилон L05",
+ "Conclusion Babylon L01": "Заключение Вавилон L01",
+ "Conclude with §0": "Завърши с §0",
+ "Composition §0 can be written with §1. Try §2 or §3":
+ "Композицията §0 може да се запише с §1. Пробвай §2 или §3",
+ "Combine implications §0 into §1. Try §2":
+ "Комбинирай импликациите §0 в §1. Пробвай §2",
+ "Ciao": "чао",
+ "Check that §0 is contradiction by the Contradiction tactic":
+ "Провери, че §0 е противоречие с тактиката Contradiction",
+ "Cantor expresses happiness": "Кантор изразява радост",
+ "Cantor": "Кантор",
+ "Can not use §0 instead of §1.\nExplain that §2 is mapping from §3 to §4 i.e.\n§5\n.You can express §6 by §7 but not vica versa":
+ "Не може да се използва §0 вместо §1.\nОбясни, че §2 е отображение от §3 към §4, т.е.\n§5\n.Можеш да изразиш §6 чрез §7, но не и обратно",
+ "Best begin with §0": "Най-добре започни с §0",
+ "Begin with §0": "Започни с §0",
+ "Because §0 is a concrete data and there is a algorithm to decide if a number is prime you can use §1":
+ "Понеже §0 е конкретна стойност и има алгоритъм да се реши дали едно число е просто, можеш да използваш §1",
+ "Be careful with interpreting goal as 'there is §0 or there is no §1'. Rewrite goal as §2":
+ "Внимавай с тълкуването на целта като „има §0 или няма §1“. Препиши целта като §2",
+ "Babylon": "Вавилон",
+ "Assumptions have to entail §0 or §1 or §2. Try §3":
+ "Предположенията трябва да следват §0 или §1 или §2. Опитай §3",
+ "Assumption says that §0 is an 'uneven' function is":
+ "Допускането казва, че §0 е „нечетна“ функция е",
+ "Approach §0 with §1": "Подходи към §0 с §1",
+ "Applying §0 onto §1 is usually badly readable. Try §2 directly afterwards":
+ "Прилагането на §0 върху §1 обикновено се чете много трудно. Пробвай §2 веднага след това",
+ "Apply §0 to prove existence of prime factor":
+ "Приложи §0, за да докажеш съществуването на прост делител",
+ "Apply §0 onto §1. Try either §2 or §3":
+ "Приложи §0 върху §1. Пробвай или §2, или §3",
+ "Apply lemma §0": "Приложи лемата §0",
+ "Apply induction hypothesis with §0": "Приложи индукционната хипотеза с §0",
+ "Apply definition §0 by §1": "Приложи дефиницията на §0 чрез §1",
+ "Apply contraposition lemma simply by §0":
+ "Приложи лемата за контрапозиция просто с §0",
+ "Apply contradiction with §0 via §1 with §2":
+ "Приложи contradiction с §0 чрез §1 с §2",
+ "And yet again §0": "И пак §0",
+ "And now disect §0": "А сега разчлени §0",
+ "An assumption of the form\n§0\ncan be decomposed, using §1, into the components §2 and §3.\n\nMore generally, you can use §4 to select elements using the choice axiom:\nfrom an assumption of the form\n§5\nextracts §6\na mapping §7 and the assumption §8.\n\n(Here, §9 is a predicate that depends on two variables §10 and §11.)":
+ "Предположение от вида\n§0\nможе да се разложи, използвайки §1, на компонентите §2 и §3.\n\nПо-общо, можеш да използваш §4, за да избираш елементи чрез аксиомата за избор:\nот предположение от вида\n§5\nизвлича §6\nотображение §7 и предположението §8.\n\n(Тук §9 е предикат, който зависи от две променливи §10 и §11.)",
+ "Again try §0": "Пробвай пак §0",
+ "Again try using §0": "Пак опитай да използваш §0",
+ "Again show equality of sets by using §0":
+ "Отново покажи равенство на множества, като използваш §0",
+ "Again employ §0": "Отново използвай §0",
+ "A prime number is a natural number greater or equal to §0, which is only divisible by §1\nand itself":
+ "Просто число е естествено число, по-голямо или равно на §0, което се дели само на §1\nи на себе си",
+ "A mapping §0 is surjectiv, if:\n\n§1":
+ "Едно отображение §0 е сюрективно, ако:\n\n§1",
+ "A mapping §0 is strictly monotonous, if:\n\n§1":
+ "Едно отображение §0 е строго монотонно, ако:\n\n§1",
+ "A mapping §0 is injectiv, if:\n\n§1":
+ "Едно отображение §0 е инективно, ако:\n\n§1",
+ "A mapping ist bijectiv, if it is injektiv and surjektiv.":
+ "Едно отображение е биективно, ако е инективно и сюрективно.",
+ "A lemma like §0 that contains §1 or §2 in its statements can also be used with §3: §4":
+ "Лема като §0, която съдържа §1 или §2 в твърденията си, може да се използва и с §3: §4",
+ "\n§0-th multiplication of the equation can be calculated with the former results as:\n§1\n\nKeep in mind that §2 and §3 are equal for arbitrary §4 and §5. Use fact that\nmultiplications with §6 are injective. Try\n§7\nand then continue with §8.\n":
+ "\n§0-тото умножение на уравнението може да се изчисли с предишните резултати така:\n§1\n\nИмай предвид, че §2 и §3 са равни за произволни §4 и §5. Използвай факта, че\nумноженията с §6 са инективни. Опитай\n§7\nи после продължи с §8.\n",
+ "\n§0\n\nWrite §1 as sum of base matrices. Use linearity to make §2 disappear in §3 with §4.\nRewrite first §5 in §6 as sum of base matrices, but not the later §7. Try §8\nwhich works like §9.\n":
+ "\n§0\n\nЗапиши §1 като сума от базисни матрици. Използвай линейността, за да накараш §2 да изчезне в §3 при §4.\nПрепиши първото §5 в §6 като сума от базисни матрици, но не и по-късното §7. Опитай §8\nкоето работи като §9.\n"}
