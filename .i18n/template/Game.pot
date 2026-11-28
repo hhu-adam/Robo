@@ -6272,7 +6272,3 @@ msgstr ""
 #: Game.lean:41
 msgid "[Game] CaptionLong"
 msgstr ""
-
-#: Game.lean:42
-msgid "[Game] Prerequisites"
-msgstr ""

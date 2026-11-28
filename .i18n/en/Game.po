@@ -8853,10 +8853,6 @@ msgstr "Explore a different universe with your smart-elf Scribble!"
 msgid "[Game] CaptionLong"
 msgstr "This game illustrates theorem proving in Lean using various topics from the first year of a typical bachelor's degree programme in mathematics."
 
-#: Game.lean:42
-msgid "[Game] Prerequisites"
-msgstr "Linear Algebra, Analysis, Set Theory, Logic"
-
 #~ msgid ""
 #~ "Intro Cantor L10: Show that there are no surjective mappings §0 by interpreting\n"
 #~ "§1 as §2. Sub set §3 can be seen as §4, which casts §5 on statement §6"
