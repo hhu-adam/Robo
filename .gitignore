@@ -3,3 +3,11 @@
 # Lean
 **/.lake
 **/.i18n/**/*.mo
+
+.lake/
+**/.DS_Store
+images/tmp-download/
+*~
+min_placeholders/
+.vscode/
+*.mo
