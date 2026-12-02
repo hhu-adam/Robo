@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Game v4.29.1\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-16\n"
+"POT-Creation-Date: 2026-12-02\n"
 "PO-Revision-Date: \n"
 "Last-Translator: \n"
 "Language-Team: none\n"
@@ -12,15 +12,15 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "X-Generator: Poedit 3.9\n"
 
-#: GameServer/RpcHandlers.lean:169
+#: GameServer/RpcHandlers.lean:33
 msgid "level completed! 🎉"
 msgstr "– 关卡完成！ –"
 
-#: GameServer/RpcHandlers.lean:177
+#: GameServer/RpcHandlers.lean:41
 msgid "level completed with warnings… 🎭"
 msgstr "– 关卡完成！但不完全是按预想的方式 –"
 
-#: GameServer/RpcHandlers.lean:190
+#: GameServer/RpcHandlers.lean:54
 msgid "intermediate goal solved! 🎉"
 msgstr "– 中间目标证明完成！ –"
 
@@ -4475,47 +4475,25 @@ msgid "Remind about §0"
 msgstr "**你**：嚯。最左边又是一个 §0。真稀奇….…"
 
 #. §0: `Odd`
-#. §1: `not_odd_iff_even`
 #: Game/Levels/Quantus/L09_PushNeg.lean:27
-#: Game/Levels/Quantus/L09_PushNeg.lean:38
-msgid "Go back, keep §0 and try §1"
+#, fuzzy
+msgid "Go back, keep §0."
 msgstr ""
 "**司南**：这条解法在我看来有点太难了。\n"
-" 我建议先退回去，保留 §0，这样你最后就能用上 §1。"
+"我建议先退回去，保留 §0。"
 
 #. §0: `use`
-#. §1: `not_odd_iff_even`
-#. §2: `not_odd_iff_even`
-#. §3: `rw`
-#. §4: `use`
-#: Game/Levels/Quantus/L09_PushNeg.lean:53
-msgid ""
-"Try §0 with a number and then §1. You can not use §2\n"
-"directly, as §3 cannot be applied inside of quantors. Try §4 with a number."
-msgstr ""
-"**司南**：现在你用 §0 代入一个数，然后大概就该用引理 §1 了。\n"
-"\n"
-"**你**：我现在就能用 §2 吗？\n"
-"\n"
-"**司南**：不行，§3 不能在量词里面改写。\n"
-"\n"
-"**你**：可那我该怎么做？\n"
-"\n"
-"**司南**：以后再教你，不在这种大庭广众之下。我现在宁愿用 §4 给出一个真正的数，然后再改写。"
-
-#. §0: `not_odd_iff_even`
-#: Game/Levels/Quantus/L09_PushNeg.lean:58
-#: Game/Levels/Quantus/L09_PushNeg.lean:62
-#: Game/Levels/Quantus/L09_PushNeg.lean:65
-msgid "Now you can apply §0"
-msgstr "**司南**：好选择！现在你可以用 §0 了。"
+#: Game/Levels/Quantus/L09_PushNeg.lean:30
+#, fuzzy
+msgid "Try §0 with a number."
+msgstr "**司南**：现在你用 §0 代入一个数。"
 
 #. §0: `push Not`
-#: Game/Levels/Quantus/L09_PushNeg.lean:74
+#: Game/Levels/Quantus/L09_PushNeg.lean:39
 msgid "[Doc.Theorem] can use §0 instead"
 msgstr "你可以不用这个定理，而是用 §0。"
 
-#: Game/Levels/Quantus/L09_PushNeg.lean:97
+#: Game/Levels/Quantus/L09_PushNeg.lean:62
 msgid "Conclusion Quantus L09"
 msgstr ""
 "形式哲学家们兴奋得不行。掌声平息之后，你也问了一个问题。\n"
@@ -5866,48 +5844,114 @@ msgstr ""
 #. §1: `Set A`
 #. §2: `A → Prop`
 #. §3: `S : Set A`
-#. §4: `A → Prop`
-#. §5: `a : A`
-#. §6: `a ∈ S`
-#: Game/Levels/Cantor/L10_CantorPowerset.lean:23
+#. §4: `a : A`
+#. §5: `a ∈ S`
+#: Game/Levels/Cantor/L10_SurjectiveMem.lean:28
+#, fuzzy
 msgid ""
-"Intro Cantor L10: Show that there are no surjective mappings §0 by interpreting\n"
-"§1 as §2. Sub set §3 can be seen as §4, which casts §5 on statement §6"
+"Intro Cantor L10: Use the diagonal argument to show once more that there are no\n"
+"surjective mappings §0, by interpreting §1 as §2: a subset §3\n"
+"can be identified with the map A → Prop sending §4 to §5. Here is an intermediate step."
 msgstr ""
 "**康托尔**：现在你们拿这个漂亮的对角线论证，再证明一遍：不存在满射 §0！你们只要把 §1 看成 §2 就行！\n"
 "\n"
 "**你**：什么？\n"
 "\n"
-"**司南**：一个子集 §3 可以和映射 §4 对应起来：它把 §5 送到命题 §6。对形式哲学家来说，这就是同一回事。"
+"**司南**：一个子集 §3 可以和映射 §2 对应起来：它把 §4 送到命题 §5。\n"
+"\n"
+"**康托尔**：正是如此！来，我再给你们一个中间步骤。"
 
-#: Game/Levels/Cantor/L10_CantorPowerset.lean:31
-msgid "Conclusion Cantor L10"
+#. §0: `p : A → Prop`
+#. §1: `intro`
+#: Game/Levels/Cantor/L10_SurjectiveMem.lean:40
+#, fuzzy
+msgid ""
+"[Hint ragzs] Surjective means: every map §0 has a preimage.\n"
+"Start with §1."
+msgstr "**你**：满射的意思是，每个映射 §0 都有原像。那我先用 §1 开始。"
+
+#. §0: `«{f}»`
+#. §1: `«{A}»`
+#. §2: `«{p}»`
+#. §3: `let`
+#: Game/Levels/Cantor/L10_SurjectiveMem.lean:47
+#, fuzzy
+msgid ""
+"[Hint mc68k] The surjectivity of §0 gives preimages of *subsets* of\n"
+"§1. Introduce a name for the subset corresponding to §2 with §3."
+msgstr "**司南**：§0 的满射性给你的是 §1 的*子集*的原像。也许我们应该用 §3 给对应于 §2 的子集起个名字？"
+
+#. §0: `{ x | «{p}» x }`
+#: Game/Levels/Cantor/L10_SurjectiveMem.lean:52
+#, fuzzy
+msgid "[Hint jx4gv] Consider the set §0."
+msgstr "**司南**：那应该就是集合 §0 吧？"
+
+#. §0: `simp`
+#. §1: `«{ha}»`
+#: Game/Levels/Cantor/L10_SurjectiveMem.lean:60
+#, fuzzy
+msgid "[Hint mr4el] Use §0 in combination with §1."
+msgstr "**司南**：现在用 §0 和 §1 的某种组合应该就能完成了。"
+
+#. §0: `simp`
+#. §1: `«{S}»`
+#. §2: `«{ha}»`
+#: Game/Levels/Cantor/L10_SurjectiveMem.lean:69
+#, fuzzy
+msgid "[Hint kq7tw] Use §0 in combination with §1 and §2."
+msgstr "**司南**：现在用 §0、§1 和 §2 的某种组合应该就能完成了。"
+
+#. §0: `surjective_mem_of_surjective`
+#: Game/Levels/Cantor/L10_SurjectiveMem.lean:77
+#, fuzzy
+msgid ""
+"Conclusion Cantor L10: We will surely need this in a moment. I'll save it as\n"
+"§0."
+msgstr "**司南**：这个我们马上肯定要用到。我先把它存为 §0。"
+
+#: Game/Levels/Cantor/L11_CantorPowerset.lean:12
+#, fuzzy
+msgid "Intro Cantor L11"
+msgstr "**康托尔**：现在都清楚了吗？"
+
+#: Game/Levels/Cantor/L11_CantorPowerset.lean:19
+msgid "Conclusion Cantor L11"
 msgstr "**你**：我也不知道这样是不是真的更简单了……"
 
 #. §0: `cantor_diagonal`
-#. §1: `apply cantor_diagonal at «{hf}»`
-#: Game/Levels/Cantor/L10_CantorPowerset.lean:46
-#: Game/Levels/Cantor/L10_CantorPowerset.lean:57
-msgid "Use §0 as e.g. §1"
+#. §1: `surjective_mem_of_surjective`
+#: Game/Levels/Cantor/L11_CantorPowerset.lean:35
+#, fuzzy
+msgid ""
+"[Hint d92p1] Use §0 now? First translate with\n"
+"§1."
 msgstr ""
 "**你**：所以现在在这里用 §0？\n"
 "\n"
-"**司南**：大概吧，比如配合 §1。"
+"**司南**：先翻译一下，用 §1。"
 
 #. §0: `cantor_diagonal`
-#: Game/Levels/Cantor/L10_CantorPowerset.lean:65
-#: Game/Levels/Cantor/L10_CantorPowerset.lean:72
+#: Game/Levels/Cantor/L11_CantorPowerset.lean:44
+#: Game/Levels/Cantor/L11_CantorPowerset.lean:51
 msgid "[Hint mhjv] Try §0"
 msgstr "**康托尔**：不不不！我们不是想用我漂亮的定理 §0 吗！"
 
+#. §0: `«{hf}»`
+#. §1: `«{A}» → «{A}» → Prop`
+#: Game/Levels/Cantor/L11_CantorPowerset.lean:56
+#, fuzzy
+msgid "[Hint u9e76] Now §0 is about a map §1."
+msgstr "**司南**：现在 §0 是关于映射 §1 的命题。"
+
 #. §0: `¬ .`
-#: Game/Levels/Cantor/L10_CantorPowerset.lean:79
+#: Game/Levels/Cantor/L11_CantorPowerset.lean:62
 msgid "Does §0 have no fixed points?"
 msgstr "**康托尔**：你们不是已经论证过 §0 没有不动点了吗？"
 
 #. §0: `ℕ → ℕ`
-#: Game/Levels/Cantor/L11_SequenceUncountable.lean:25
-msgid "Intro Cantor L11: Show that set of mapping §0 is uncountable"
+#: Game/Levels/Cantor/L12_SequenceUncountable.lean:25
+msgid "Intro Cantor L12: Show that set of mapping §0 is uncountable"
 msgstr ""
 "**康托尔**：更简单？谁说更简单了？但肯定更优雅！\n"
 "\n"
@@ -5919,8 +5963,8 @@ msgstr ""
 "\n"
 "**康托尔**：这个帐篷里有不可数多个座位！"
 
-#: Game/Levels/Cantor/L11_SequenceUncountable.lean:36
-msgid "Conclusion Cantor L11"
+#: Game/Levels/Cantor/L12_SequenceUncountable.lean:36
+msgid "Conclusion Cantor L12"
 msgstr ""
 "**司南**：感谢你的表演！\n"
 "\n"
@@ -5930,18 +5974,18 @@ msgstr ""
 
 #. §0: `n ↦ n + 1`
 #. §1: `succ`
-#: Game/Levels/Cantor/L11_SequenceUncountable.lean:52
+#: Game/Levels/Cantor/L12_SequenceUncountable.lean:52
 msgid "The name of mapping §0 is §1"
 msgstr ""
 "**你**：那个映射 §0 叫什么来着？\n"
 "\n"
 "**司南**：§1"
 
-#: Game/Levels/Cantor.lean:19
+#: Game/Levels/Cantor.lean:20
 msgid "Cantor"
 msgstr "康托尔"
 
-#: Game/Levels/Cantor.lean:39
+#: Game/Levels/Cantor.lean:40
 msgid "Intro Cantor"
 msgstr ""
 "你们落在一个大帐篷旁边。\n"
@@ -6181,7 +6225,6 @@ msgstr ""
 msgid "Conclusion Robotswana L05"
 msgstr "**你**：我感觉我们是在追踪一个对矩阵对角线感兴趣的人……不过我开始有点渴了！"
 
-# GPT: Mehrdeutig war hier v.a. das eingedeutschte/Codewort „§3e§4riten“ (= „rewriten“) und der Tippfehler „Gleichheitszeigen“; ich habe „Gleichheitszeichen“ als „等号“ verstanden und „rewriten“ als technischen Lean-Ausdruck stehen gelassen.
 #. §0: `matrix_eq_sum_ebasis`
 #. §1: `1`
 #. §2: `matrix_eq_sum_ebasis 1`
@@ -6222,7 +6265,7 @@ msgstr ""
 #. §2: `j ≠ «{i}»`
 #. §3: `j = «{i}»`
 #. §4: `have h : {«{i}»} ⊆ univ`
-#: Game/Levels/Robotswana/L05_EBasisDiagSum.lean:94
+#: Game/Levels/Robotswana/L05_EBasisDiagSum.lean:95
 msgid "Explain §0 and values of §1 for all §2 i.e. §3. Try §4"
 msgstr ""
 "**你**：§0 在这里是单位矩阵，对吧？\n"
@@ -6234,26 +6277,25 @@ msgstr ""
 "**司南**：是这样吗？那让我想想……你能先证明一下 §4 吗？"
 
 #. §0: `sum_subset`
-#: Game/Levels/Robotswana/L05_EBasisDiagSum.lean:98
+#: Game/Levels/Robotswana/L05_EBasisDiagSum.lean:99
 msgid "Now §0 can be applied"
 msgstr "**司南**：很好。现在你就可以用 §0 了。"
 
 #. §0: `1 «{i}» «{i}»`
 #. §1: `1 • _`
-#: Game/Levels/Robotswana/L05_EBasisDiagSum.lean:102
+#: Game/Levels/Robotswana/L05_EBasisDiagSum.lean:103
 msgid "Explain simplification of §0 and §1"
 msgstr "**你**：谢谢，这很有帮助！这一步应该很简单：对单个元素求和，而这里 §0 又是 1，而且 §1 也能化简！"
 
-# GPT: „§0 kann man immer versuchen …“ lässt sich auch als „Man kann immer §0 versuchen …“ lesen; ich habe die näher am Original stehende Satzstellung mit vorangestelltem §0 gewählt.
 #. §0: `simp`
-#: Game/Levels/Robotswana/L05_EBasisDiagSum.lean:104
+#: Game/Levels/Robotswana/L05_EBasisDiagSum.lean:105
 msgid "§0 is always available"
 msgstr "**司南**：§0 总是可以先试试……"
 
 #. §0: `«{h₂}»`
 #. §1: `«{i}» ≠ «{x}»`
 #. §2: `have h₃ : «{i}» ≠ «{x}»`
-#: Game/Levels/Robotswana/L05_EBasisDiagSum.lean:114
+#: Game/Levels/Robotswana/L05_EBasisDiagSum.lean:115
 msgid "Explain that §0 states §1. Try §2"
 msgstr ""
 "**你**：但这种情况我该怎么做？§0 或多或少是在说 §1。\n"
@@ -6264,31 +6306,31 @@ msgstr ""
 #. §1: `if «{i}» = «{x}» then _ else _`
 #. §2: `«{i}» = «{x}»`
 #. §3: `«{i}» ≠ «{x}»`
-#: Game/Levels/Robotswana/L05_EBasisDiagSum.lean:123
+#: Game/Levels/Robotswana/L05_EBasisDiagSum.lean:124
+#: Game/Levels/Robotswana/L05_EBasisDiagSum.lean:131
 msgid "Explain that §0 is defined as §1 and that either §2 or §3 is needed"
 msgstr ""
 "**司南**：反过来会更有用，因为 §0 被定义成了 §1！\n"
 "\n"
 "**你**：你说得对，我马上就需要 §2 或者 §3。让我改一下。"
 
+#. §0: `E`
+#. §1: `single`
+#. §2: `i ≠ x`
+#: Game/Levels/Robotswana/L05_EBasisDiagSum.lean:127
+msgid ""
+"[Hint 91b19] Changing §0 to §1 is not necessary here.\n"
+"Either way, it will help to establish that §2."
+msgstr ""
+
 #. §0: `«{h₂}»`
-#: Game/Levels/Robotswana/L05_EBasisDiagSum.lean:126
+#: Game/Levels/Robotswana/L05_EBasisDiagSum.lean:138
 msgid "Try to simplify §0."
 msgstr "**你**：我首先会看看 §0 能不能化简。"
 
-#. §0: `symm`
-#: Game/Levels/Robotswana/L05_EBasisDiagSum.lean:136
-msgid "Try §0 to fix skewed order"
-msgstr ""
-"**你**：嗯，现在顺序反了。\n"
-"\n"
-"**司南**：想想 §0！\n"
-"\n"
-"**你**：对哦，我们之前在那个玩传送带的怪人那里就已经用过这个了。"
-
 #. §0: `1 «{i}» «{x}»`
 #. §1: `Matrix.one_apply`
-#: Game/Levels/Robotswana/L05_EBasisDiagSum.lean:146
+#: Game/Levels/Robotswana/L05_EBasisDiagSum.lean:148
 msgid "Apply definition §0 by §1"
 msgstr ""
 "**你**：那我现在要怎么展开 §0 的定义？\n"
@@ -6297,7 +6339,7 @@ msgstr ""
 
 #. §0: `rw`
 #. §1: `if_neg`
-#: Game/Levels/Robotswana/L05_EBasisDiagSum.lean:149
+#: Game/Levels/Robotswana/L05_EBasisDiagSum.lean:151
 msgid "Try §0 and §1"
 msgstr "**司南**：既然这是错的，你就可以用 §0 和 §1 继续推进。"
 
@@ -7661,7 +7703,6 @@ msgstr ""
 "韦达小心翼翼地环顾四周，但最后还是站在原地。\n"
 "他镇定地把下一张纸递给你们。"
 
-# GPT: „Abbildungen“ kann je nach Kontext auch als „Funktionen“ übersetzt werden; wegen des Glossars und des mathematischen Kontexts habe ich mich für „映射“ entschieden. Außerdem habe ich das Auslassungszeichen als Unicode-„…. “ gesetzt wie gewünscht.
 #. §0: `funext`
 #. §1: `funext x`
 #. §2: `x`
@@ -8208,6 +8249,7 @@ msgstr "**司南**：记住，你的“元组” §0 和 §1 其实是两个映�
 #. §4: `n`
 #. §5: `x ↦ x ^ n`
 #: Game/Levels/Mono/L05_StrictMono.lean:34
+#, fuzzy
 msgid ""
 "§0 is useful. §1 says that each strictly monotone mapping\n"
 "is injective. To show that a mapping is monotone one can use e.g. §2 or §3,\n"
@@ -8221,41 +8263,46 @@ msgstr ""
 "\n"
 "**司南**：啊，对。这里有个引理 §1：每个严格单调的映射都是单射。还有一大堆引理可以用来证明映射是单调的。比如：\n"
 "\n"
-"§2 – 两个严格单调映射的和仍然严格单调\n"
+"- §2 – 两个严格单调映射的和仍然严格单调\n"
+"- §3 – 对于奇数 §4，§5 是严格单调的\n"
 "\n"
-"§3 – 对于奇数 §4，§5 是严格单调的\n"
-"\n"
-"要不要用这个试试看？"
+"我建议你先从 §1 入手！"
 
 #. §0: `apply`
 #: Game/Levels/Mono/L05_StrictMono.lean:38
 msgid "§0 is what is looked for"
 msgstr "**司南**：§0 就是你要找的。"
 
-#: Game/Levels/Mono/L05_StrictMono.lean:42
-#: Game/Levels/Mono/L05_StrictMono.lean:46
+#: Game/Levels/Mono/L05_StrictMono.lean:43
+msgid ""
+"[Hint that does not get triggered]\n"
+"This looks bad.  Try something else."
+msgstr ""
+
+#: Game/Levels/Mono/L05_StrictMono.lean:49
+#: Game/Levels/Mono/L05_StrictMono.lean:53
 msgid "Try again from the beginning"
 msgstr "**司南**：我觉得这条路太绕了。还是从头再来一遍吧！"
 
 #. §0: `Odd 3`
-#: Game/Levels/Mono/L05_StrictMono.lean:56
+#: Game/Levels/Mono/L05_StrictMono.lean:63
 msgid "§0 is trivial"
 msgstr "**你**：§0。这不是显然的吗？等等！"
 
-#: Game/Levels/Mono/L05_StrictMono.lean:59
+#: Game/Levels/Mono/L05_StrictMono.lean:66
 msgid "The next part is elementary"
 msgstr "**你**：哈！那这一部分现在大概又会变得很基础了。"
 
 #. §0: `unfold`
 #. §1: `StrictMono`
-#: Game/Levels/Mono/L05_StrictMono.lean:67
+#: Game/Levels/Mono/L05_StrictMono.lean:74
 msgid "Use §0 to look into definition of §1"
 msgstr ""
 "**你**：或者……？\n"
 "\n"
 "**司南**：对对。你用 §0 去看看 §1 的定义。"
 
-#: Game/Levels/Mono/L05_StrictMono.lean:71
+#: Game/Levels/Mono/L05_StrictMono.lean:78
 msgid "[Doc.Theorem] StrictMono.injective"
 msgstr "每个严格单调的映射（在合适的定义域和值域之间）都是单射。"
 
@@ -8264,7 +8311,7 @@ msgstr "每个严格单调的映射（在合适的定义域和值域之间）都
 #. §2: `h_odd : Odd n`
 #. §3: `Odd.strictMono_pow h_odd`
 #. §4: `h_odd.strictMono_pow`
-#: Game/Levels/Mono/L05_StrictMono.lean:74
+#: Game/Levels/Mono/L05_StrictMono.lean:81
 msgid ""
 "[Doc.Theorem] Odd.strictMono_pow\n"
 "for odd §0, §1 is strictly monotonous\n"
@@ -8277,7 +8324,7 @@ msgstr ""
 #. §0: `f`
 #. §1: `g`
 #. §2: `f + g`
-#: Game/Levels/Mono/L05_StrictMono.lean:80
+#: Game/Levels/Mono/L05_StrictMono.lean:87
 msgid ""
 "[Doc.Theorem] StrictMono.add\n"
 "if §0 and §1 strictly monotonous, then also §2 strictly monotonous"
@@ -8352,7 +8399,6 @@ msgstr ""
 "\n"
 "**司南**：一个单射映射 §0，如果它是某个映射 §1 的左逆，那么它也是那个映射的右逆。"
 
-# GPT: „Linksinverses“ könnte man auch als „linksseitiges Inverses“/„Links-Inverse“ formulieren; ich habe es als „左逆“ übersetzt (üblich in der Mathematik).
 #: Game/Levels/Mono/L09_InjOfHasLeftInv.lean:22
 msgid "Explain that a mapping, which is left inverse ..."
 msgstr "**你**：一个拥有左逆的映射是单射。我觉得好像听过……"
@@ -8362,7 +8408,6 @@ msgstr "**你**：一个拥有左逆的映射是单射。我觉得好像听过�
 msgid "Try using §0"
 msgstr "**司南**：也许可以试试和 §0 有关的方法？"
 
-# GPT: „durch“ kann „fertig“ oder „hindurch“ bedeuten; hier im Sinn von „fertig sein“ übersetzt.
 #: Game/Levels/Mono/L09_InjOfHasLeftInv.lean:42
 msgid "Conclusion Mono L09"
 msgstr "**司南**：干得好！我觉得我们在这儿很快就能搞定了……"
@@ -12032,21 +12077,291 @@ msgstr "和你的智能精灵司南一起探索一个陌生的宇宙！"
 msgid "[Game] CaptionLong"
 msgstr "本游戏通过数学本科入门阶段的若干主题，展示如何在 Lean 中进行定理证明。"
 
-#~ msgid ""
-#~ "§0 is defined as §1.\n"
-#~ "In other words: §2.\n"
-#~ "\n"
-#~ "You have to write §3  instead of §4,\n"
-#~ "as §5 is ambigous in Leanic."
+#: Game.lean:51
+msgid "[Game] Prerequisites"
+msgstr ""
+
+#~ msgid "Conclusion Iso L02"
 #~ msgstr ""
-#~ "§0 被定义为 §1。也就是说，直白点就是 §2。\n"
+#~ "双射哲学家们显得非常满意。\n"
 #~ "\n"
-#~ "你得写 §3 而不是 §4，因为 §5 在 Lean语里是有歧义的。"
+#~ "**司南**：我们现在能再……坐一次运输舱吗？\n"
+#~ "\n"
+#~ "**双射哲学家**：当然！不过一定要按顺序来。自从我们把运输舱改成双向使用之后，事故又多起来了。\n"
+#~ "\n"
+#~ "司南又来回坐了三趟。然后你们继续飞行。"
+
+#~ msgid "Conclusion Luna L01"
+#~ msgstr "**Lina**：好吧，这确实是个很平凡的例子。"
 
 #~ msgid ""
-#~ "§0 means that §1 is a polynomial in §2 indeterminates\n"
-#~ "§3, …, §4 with coefficients in §5."
-#~ msgstr "§0 的意思是：§1 是一个关于 §2 个不定元 §3，……，§4 的多项式，系数在 §5 中。"
+#~ "Conclusion Luna L02: §0 is popular, even though §1 is quiet useless.\n"
+#~ "§2 is only really applicable over integers."
+#~ msgstr ""
+#~ "Lina 翻了个白眼。\n"
+#~ "\n"
+#~ "**Lina**：Ritha 是 §0 的超级粉丝。可 §1 挺没用的。一旦离开整数，§2 就什么也干不了了。\n"
+#~ "\n"
+#~ "**Ritha**：你才没用！\n"
+#~ "\n"
+#~ "Ritha 扮了个鬼脸。"
+
+#~ msgid "Conclusion Luna L03: Alternatively §0 could have been used."
+#~ msgstr "**Lina**：顺便说一句，你们其实也可以直接用 §0。"
+
+#~ msgid "Conclusion Luna L04"
+#~ msgstr "**Lina**：好吧，是我的锅。"
+
+#~ msgid "Conclusion Luna L07"
+#~ msgstr "**你**：还不错！"
+
+#~ msgid "Conclusion Luna L09"
+#~ msgstr "**Lina**：你们做得很好！可惜，你们要继续你们的旅途了。不过要是你们再多待一会儿，就会把我们的作息彻底打乱了。"
+
+#~ msgid ""
+#~ "Conclusion Saturn L04: coefficients were in §0. Polynomes with coefficients in §1\n"
+#~ "are not considered rings. §2 does also work on half rings."
+#~ msgstr ""
+#~ "又一个👍。\n"
+#~ "\n"
+#~ "**你**：但等等，这次系数不是在§0里吗！这根本不是个环，而且系数在 §1 里的多项式也不构成环。\n"
+#~ "\n"
+#~ "**司南**：也许吧。 但 §2 甚至对所谓的半环也管用。\n"
+#~ "\n"
+#~ "**你**：哦哦……\n"
+#~ "\n"
+#~ "那位匿名者想通过无线电问问你们：是准备好进入最终挑战了，还是更想再绕他的星球转几圈。\n"
+#~ "\n"
+#~ "“准备好了。”司南用无线电回道。"
+
+#~ msgid "Conclusion Saturn L05"
+#~ msgstr ""
+#~ "“通过了”，匿名电台员就这么简短地回了一句。\n"
+#~ "\n"
+#~ "**司南**：我觉得推进器现在已经恢复得差不多了。赶紧溜！"
+
+#~ msgid "Conlsuion Samarkand L08"
+#~ msgstr ""
+#~ "**阿拉普卡**：太棒了！我激动得简直想跳起来。但那当然不行。那样图案就乱了。\n"
+#~ "\n"
+#~ "**司南**：你还要这样待多久？\n"
+#~ "\n"
+#~ "**阿拉普卡**：我还要在这里待三年、22天、7小时和35分钟。\n"
+#~ "\n"
+#~ "**司南**：哦哦……\n"
+#~ "\n"
+#~ "**你**：那你怎么知道之后要去哪里，才能让图案对得上？\n"
+#~ "\n"
+#~ "**阿拉普卡**：啊！\n"
+#~ "\n"
+#~ "阿拉普卡的脸上绽开了一个大大的笑容。\n"
+#~ "\n"
+#~ "**阿拉普卡**：这就是艺术啦！"
+
+#~ msgid "Definitely use §0"
+#~ msgstr "**Ritha**：一定要试试 §0。"
+
+#~ msgid "Divide §0 with §1"
+#~ msgstr "**司南**：好。这样好多了。然后你还可以用 §1 把 §0 拆成两个部分。"
+
+#~ msgid "Equality of sets demands §0"
+#~ msgstr "**司南**：集合相等需要用 §0。"
+
+#~ msgid "Explain surcetivity by §0"
+#~ msgstr ""
+#~ "**司南**：一个映射是满射，当且仅当由它诱导出的取原像映射 §0 是单射。这个映射会返回一个子集在原映射下的原像。真是这样吗？\n"
+#~ "\n"
+#~ "**你**：我觉得对。我以前见过。\n"
+#~ "\n"
+#~ "**司南**：那就走起！"
+
+#~ msgid ""
+#~ "Explain §0: §1 is a 'multivariate polynome' with variables indexed by §2 and\n"
+#~ "coefficients in §3.\n"
+#~ "Explain §4 as the set of elements §5 that lead to the variables §6 and §7"
+#~ msgstr ""
+#~ "**你**：咦，§0 在这里到底是个什么怪东西？\n"
+#~ "\n"
+#~ "**司南**：§1 是一个“多元多项式”，变量依次用 §2 编号，系数在 §3 里。\n"
+#~ "\n"
+#~ "**你**：那 §4 是啥？\n"
+#~ "\n"
+#~ "**司南**：带两个元素的标准集合——§5。所以变量就叫 §6 和 §7。\n"
+#~ "\n"
+#~ "**你**：不过其实这些都无所谓吧？多项式环不是交换的吗！\n"
+#~ "\n"
+#~ "**司南**：没错。"
+
+#~ msgid ""
+#~ "Given\n"
+#~ "\n"
+#~ "§0\n"
+#~ "\n"
+#~ "Show\n"
+#~ "§1\n"
+#~ msgstr ""
+#~ "**你**：我得先自己把它写下来。也就是说，已知：\n"
+#~ "\n"
+#~ "§0\n"
+#~ "\n"
+#~ "要证明的是：\n"
+#~ "\n"
+#~ "§1\n"
+#~ "\n"
+#~ "司南？？\n"
+#~ "\n"
+#~ "Lina 咧嘴一笑。\n"
+
+#~ msgid "Go back, keep §0 and try §1"
+#~ msgstr ""
+#~ "**司南**：这条解法在我看来有点太难了。\n"
+#~ " 我建议先退回去，保留 §0，这样你最后就能用上 §1。"
+
+#~ msgid ""
+#~ "Goal says that §0 is right inverse of §1 iff §2 is left inverse of §3.\n"
+#~ "Try §4. It has to be written as §5 instead of §6\n"
+#~ "because §7 is ambigous in Leanic."
+#~ msgstr ""
+#~ "**你**：我猜这意思是：§0 是 §1 的右逆，当且仅当 §2 是 §3 的左逆。\n"
+#~ "\n"
+#~ "**司南**：没错。不过如果我没看错的话，在Lean语里，这与其说是个定理，不如说就是 §4 的定义。更坑的是，你确实得写 §5，而不能只写 §6，因为 §7 在Lean语里是有歧义的。"
+
+#~ msgid "Increase readability of §0. Try §1"
+#~ msgstr "**司南**：现在把假设 §0 整理得更可读一点。也许可以试试 §1？"
+
+#~ msgid ""
+#~ "Intro Cantor L10: Show that there are no surjective mappings §0 by interpreting\n"
+#~ "§1 as §2. Sub set §3 can be seen as §4, which casts §5 on statement §6"
+#~ msgstr ""
+#~ "**康托尔**：现在你们拿这个漂亮的对角线论证，再证明一遍：不存在满射 §0！你们只要把 §1 看成 §2 就行！\n"
+#~ "\n"
+#~ "**你**：什么？\n"
+#~ "\n"
+#~ "**司南**：一个子集 §3 可以和映射 §4 对应起来：它把 §5 送到命题 §6。对形式哲学家来说，这就是同一回事。"
+
+#~ msgid "Intro Luna"
+#~ msgstr ""
+#~ "司南发现了一颗小月球，你们现在正朝它飞去。它的表面非常光滑，但有一处表面有个小开口，一段楼梯通向内部。你们着陆后，好奇地走下去。\n"
+#~ "\n"
+#~ "到了下面，你发现自己置身于你见过最整洁的公寓里。一个小女孩向你们打招呼。\n"
+#~ "\n"
+#~ "**Lina**：我是 Lina，月球的唯一居民。\n"
+#~ "\n"
+#~ "然后她看到了司南。\n"
+#~ "\n"
+#~ "**Lina**：嗯嘛，其实我们这里也算两个人……\n"
+#~ "\n"
+#~ "她转过身喊了句什么，这时一位智能小精灵飞了过来。\n"
+#~ "\n"
+#~ "**Lina**：这是 Ritha！\n"
+#~ "\n"
+#~ "司南显然觉得她很可爱。\n"
+#~ "\n"
+#~ "**Lina**：不过你们现在别这么乱七八糟地站着啦，拜托！鞋子和头盔放到那边那边，然后请站到标好的访客站位上。不然我这儿又要被你们搞得一团糟了。"
+
+#~ msgid "Intro Luna L01: Know that §0"
+#~ msgstr ""
+#~ "你感觉有点被她弄懵了，但还是试着开口回应。\n"
+#~ "\n"
+#~ "**你**：行，我们会努力不把东西弄乱。要在这里维持秩序很难吗？\n"
+#~ "\n"
+#~ "**Lina**：比如说，你得知道 §0。"
+
+#~ msgid "Intro Luna L02: For integers §0 or §1 means §2"
+#~ msgstr "**Lina**：另外，比如你得知道，对整数而言，命题 §0 或者 §1 其实就等价于 §2。"
+
+#~ msgid "Intro Luna L03"
+#~ msgstr "**Lina**：试试这个呗！"
+
+#~ msgid "Intro Luna L04"
+#~ msgstr "**Lina**：这个呢？"
+
+#~ msgid "Intro Luna L05"
+#~ msgstr "**Lina**：同样的问题，现在换到 ℝ 里！"
+
+#~ msgid "Intro Luna L06"
+#~ msgstr "**Ritha**：我也能出一道题吗？给。"
+
+#~ msgid "Intro Luna L07: Enough of §0"
+#~ msgstr "**Lina**：§0 用够了，现在轮到我了。"
+
+#~ msgid "Intro Luna L08"
+#~ msgstr "**Ritha**：现在又轮到我啦！"
+
+#~ msgid "Intro Luna L09"
+#~ msgstr "**Lina**：现在又轮到我了。"
+
+#~ msgid "Intro Luna L10: Use §0 again"
+#~ msgstr ""
+#~ "**Ritha**（*对Lina*）：拜托，也让我再问一个问题嘛……\n"
+#~ "\n"
+#~ "**Lina**：好吧，就一个……但别又是 §0！\n"
+#~ "\n"
+#~ "Ritha睁大眼睛，可怜巴巴地看着Lina。\n"
+#~ "\n"
+#~ "**Lina**：如果你*非得*问的话。那就快点！我们现在真的没时间了！"
+
+#~ msgid "Intro Saturn L03"
+#~ msgstr "又一条无线电消息。"
+
+#~ msgid ""
+#~ "It is clear which §0 can be used. Start with §1 and continue with §2 e.g.\n"
+#~ "§3\n"
+#~ msgstr ""
+#~ "**你**：嗯，其实这里该用哪个 §0 已经很明显了。\n"
+#~ "\n"
+#~ "**司南**：既然你这么清楚，那就先从 §1 开始吧。\n"
+#~ "然后你需要用 §2。比如这样：\n"
+#~ "§3\n"
+
+#~ msgid "Luna"
+#~ msgstr "月球"
+
+#~ msgid "Now try §0!"
+#~ msgstr ""
+#~ "**你**：那现在呢？？\n"
+#~ "\n"
+#~ "**Lina** (*得意洋洋*)：§0!"
+
+#~ msgid "Now you can apply §0"
+#~ msgstr "**司南**：好选择！现在你可以用 §0 了。"
+
+#~ msgid "Observe equality"
+#~ msgstr "**司南**：按定义两边就是相等的！"
+
+#~ msgid "Remind former result for §0. Try §1"
+#~ msgstr ""
+#~ "**你**：我们刚才不是已经确定 §0 成立了吗！\n"
+#~ "\n"
+#~ "**司南**：查资料我最在行！那是 §1。"
+
+#~ msgid "Remind missed argument with §0"
+#~ msgstr ""
+#~ "**你**：这个证明目标是从哪儿来的？\n"
+#~ "\n"
+#~ "**司南**：最开始你用 §0 的时候，大概漏掉了这个参数。现在可以补上。"
+
+#~ msgid ""
+#~ "Remind that §0 is an interval which is closed to both sides. You could write §1\n"
+#~ "as §2 or §3, because we are in the natual numbers. Therfore, the\n"
+#~ "goal is: §4"
+#~ msgstr ""
+#~ "**你**：§0 到底是什么？\n"
+#~ "\n"
+#~ "**Ritha**：这是闭区间。`I` 代表 interval，也就是“区间”；两个 `c` 代表 closed，也就是左右两端都是闭的。\n"
+#~ "\n"
+#~ "**司南**：因为这里是在自然数里，你可以把 §1 写成 §2，或者写成 §3。要证明的就是：\n"
+#~ "\n"
+#~ "§4"
+
+#~ msgid "Remind: §0 sees through local definitions"
+#~ msgstr "**司南**：提醒一下，§0 能看穿局部定义。"
+
+#~ msgid "Rewrite §0 as sum of basis elements"
+#~ msgstr "**你**：然后我们把 §0 写成基元素的和。"
+
+#~ msgid "Ritha gives signs to try omega"
+#~ msgstr "Ritha又在朝你们使眼色。"
 
 #~ msgid ""
 #~ "The tactic §0 begins a case distinction as to whether §1 is true or false.\n"
@@ -12082,6 +12397,78 @@ msgstr "本游戏通过数学本科入门阶段的若干主题，展示如何在
 #~ "这个策略会在它找到两条明显互相矛盾的假设时结束证明。\n"
 #~ "* 如果目标形如 §6，你可以用 §7 开始一个用逆否命题的证明。"
 
+#~ msgid "Try omega"
+#~ msgstr "Ritha 似乎想用眼神给你们打个什么暗号。"
+
+#~ msgid "Try out §0"
+#~ msgstr "**Ritha** *(低声)*：试试 §0！"
+
+#~ msgid "Try proof by conradiction. For this employ §0"
+#~ msgstr "**司南**：当然，我们就这么做。这不就是个典型的反证法嘛：如果素数只有有限多个，那么所有素数的乘积加一就不被任何素数整除。另一方面又有：§0。这是矛盾的。"
+
+#~ msgid "Try using §0 and if nothing else helps, §1"
+#~ msgstr "**司南**：也许这里又该用一下 §0。要是实在不行，就试试 §1。"
+
+#~ msgid "Try using §0 here"
+#~ msgstr "**司南**：§0？"
+
+#~ msgid "Try §0 afterwards"
+#~ msgstr "**司南**：然后试试 §0。"
+
+#~ msgid "Try §0 to fix skewed order"
+#~ msgstr ""
+#~ "**你**：嗯，现在顺序反了。\n"
+#~ "\n"
+#~ "**司南**：想想 §0！\n"
+#~ "\n"
+#~ "**你**：对哦，我们之前在那个玩传送带的怪人那里就已经用过这个了。"
+
+#~ msgid ""
+#~ "Try §0 with a number and then §1. You can not use §2\n"
+#~ "directly, as §3 cannot be applied inside of quantors. Try §4 with a number."
+#~ msgstr ""
+#~ "**司南**：现在你用 §0 代入一个数，然后大概就该用引理 §1 了。\n"
+#~ "\n"
+#~ "**你**：我现在就能用 §2 吗？\n"
+#~ "\n"
+#~ "**司南**：不行，§3 不能在量词里面改写。\n"
+#~ "\n"
+#~ "**你**：可那我该怎么做？\n"
+#~ "\n"
+#~ "**司南**：以后再教你，不在这种大庭广众之下。我现在宁愿用 §4 给出一个真正的数，然后再改写。"
+
+#~ msgid "Try §0, §1"
+#~ msgstr ""
+#~ "**你**：分类讨论？？\n"
+#~ "\n"
+#~ "**司南**：对，可以试试。比如先写 §0，然后再写 §1。"
+
+#~ msgid ""
+#~ "Use assumption §0. E.g. apply §1 onto §2 or §3.\n"
+#~ "Formulate §4 using §5"
+#~ msgstr "**司南**：你肯定得想办法用上假设 §0。比如你可以把 §1 用到不等式 §2 上，或者用到 §3 上！（不等式 §4 最好用 §5 先写出来。）"
+
+#~ msgid "Use the result §0"
+#~ msgstr "**司南**：你刚才想用的那个结果叫 §0。"
+
+#~ msgid "Use §0 as e.g. §1"
+#~ msgstr ""
+#~ "**你**：所以现在在这里用 §0？\n"
+#~ "\n"
+#~ "**司南**：大概吧，比如配合 §1。"
+
+#~ msgid "We now have §0. Knowing what §1 means, try §2 with §3"
+#~ msgstr "**司南**：嗯…… §0 看起来还是不太理想。不过我们知道 §1 是什么意思——试试用 §2 配上 §3！"
+
+#~ msgid ""
+#~ "Wird typischerweise mit §0 verwendet, um in einem Beweis die drei Fälle §1, §2 und §3 zu unterscheiden:\n"
+#~ "\n"
+#~ "§4"
+#~ msgstr ""
+#~ "通常会和 §0 一起用，用来在证明里区分三种情况 §1、§2 和 §3：\n"
+#~ "\n"
+#~ "§4"
+
 #~ msgid ""
 #~ "With §0, you introduce an intermediate result.\n"
 #~ "You must then prove this intermediate result\n"
@@ -12097,134 +12484,6 @@ msgstr "本游戏通过数学本科入门阶段的若干主题，展示如何在
 #~ "## 相关策略\n"
 #~ "§1 也一样，只不过你可以先继续主证明，直到最后才证明你的中间结果。"
 
-#~ msgid "§0 is useful here"
-#~ msgstr "**司南**：这里 §0 肯定能派上用场。"
-
-#~ msgid ""
-#~ "Goal says that §0 is right inverse of §1 iff §2 is left inverse of §3.\n"
-#~ "Try §4. It has to be written as §5 instead of §6\n"
-#~ "because §7 is ambigous in Leanic."
-#~ msgstr ""
-#~ "**你**：我猜这意思是：§0 是 §1 的右逆，当且仅当 §2 是 §3 的左逆。\n"
-#~ "\n"
-#~ "**司南**：没错。不过如果我没看错的话，在Lean语里，这与其说是个定理，不如说就是 §4 的定义。更坑的是，你确实得写 §5，而不能只写 §6，因为 §7 在Lean语里是有歧义的。"
-
-#~ msgid "Try proof by conradiction. For this employ §0"
-#~ msgstr "**司南**：当然，我们就这么做。这不就是个典型的反证法嘛：如果素数只有有限多个，那么所有素数的乘积加一就不被任何素数整除。另一方面又有：§0。这是矛盾的。"
-
-#~ msgid "Conclusion Iso L02"
-#~ msgstr ""
-#~ "双射哲学家们显得非常满意。\n"
-#~ "\n"
-#~ "**司南**：我们现在能再……坐一次运输舱吗？\n"
-#~ "\n"
-#~ "**双射哲学家**：当然！不过一定要按顺序来。自从我们把运输舱改成双向使用之后，事故又多起来了。\n"
-#~ "\n"
-#~ "司南又来回坐了三趟。然后你们继续飞行。"
-
-#~ msgid "Intro Luna"
-#~ msgstr ""
-#~ "司南发现了一颗小月球，你们现在正朝它飞去。它的表面非常光滑，但有一处表面有个小开口，一段楼梯通向内部。你们着陆后，好奇地走下去。\n"
-#~ "\n"
-#~ "到了下面，你发现自己置身于你见过最整洁的公寓里。一个小女孩向你们打招呼。\n"
-#~ "\n"
-#~ "**Lina**：我是 Lina，月球的唯一居民。\n"
-#~ "\n"
-#~ "然后她看到了司南。\n"
-#~ "\n"
-#~ "**Lina**：嗯嘛，其实我们这里也算两个人……\n"
-#~ "\n"
-#~ "她转过身喊了句什么，这时一位智能小精灵飞了过来。\n"
-#~ "\n"
-#~ "**Lina**：这是 Ritha！\n"
-#~ "\n"
-#~ "司南显然觉得她很可爱。\n"
-#~ "\n"
-#~ "**Lina**：不过你们现在别这么乱七八糟地站着啦，拜托！鞋子和头盔放到那边那边，然后请站到标好的访客站位上。不然我这儿又要被你们搞得一团糟了。"
-
-#~ msgid "Luna"
-#~ msgstr "月球"
-
-#~ msgid "Conclusion Luna L01"
-#~ msgstr "**Lina**：好吧，这确实是个很平凡的例子。"
-
-#~ msgid "Intro Luna L01: Know that §0"
-#~ msgstr ""
-#~ "你感觉有点被她弄懵了，但还是试着开口回应。\n"
-#~ "\n"
-#~ "**你**：行，我们会努力不把东西弄乱。要在这里维持秩序很难吗？\n"
-#~ "\n"
-#~ "**Lina**：比如说，你得知道 §0。"
-
-#~ msgid "Try using §0 here"
-#~ msgstr "**司南**：§0？"
-
-#~ msgid ""
-#~ "Conclusion Luna L02: §0 is popular, even though §1 is quiet useless.\n"
-#~ "§2 is only really applicable over integers."
-#~ msgstr ""
-#~ "Lina 翻了个白眼。\n"
-#~ "\n"
-#~ "**Lina**：Ritha 是 §0 的超级粉丝。可 §1 挺没用的。一旦离开整数，§2 就什么也干不了了。\n"
-#~ "\n"
-#~ "**Ritha**：你才没用！\n"
-#~ "\n"
-#~ "Ritha 扮了个鬼脸。"
-
-#~ msgid "Intro Luna L02: For integers §0 or §1 means §2"
-#~ msgstr "**Lina**：另外，比如你得知道，对整数而言，命题 §0 或者 §1 其实就等价于 §2。"
-
-#~ msgid "Try out §0"
-#~ msgstr "**Ritha** *(低声)*：试试 §0！"
-
-#~ msgid "Conclusion Luna L03: Alternatively §0 could have been used."
-#~ msgstr "**Lina**：顺便说一句，你们其实也可以直接用 §0。"
-
-#~ msgid "Intro Luna L03"
-#~ msgstr "**Lina**：试试这个呗！"
-
-#~ msgid "Now try §0!"
-#~ msgstr ""
-#~ "**你**：那现在呢？？\n"
-#~ "\n"
-#~ "**Lina** (*得意洋洋*)：§0!"
-
-#~ msgid "Try §0, §1"
-#~ msgstr ""
-#~ "**你**：分类讨论？？\n"
-#~ "\n"
-#~ "**司南**：对，可以试试。比如先写 §0，然后再写 §1。"
-
-#~ msgid ""
-#~ "Wird typischerweise mit §0 verwendet, um in einem Beweis die drei Fälle §1, §2 und §3 zu unterscheiden:\n"
-#~ "\n"
-#~ "§4"
-#~ msgstr ""
-#~ "通常会和 §0 一起用，用来在证明里区分三种情况 §1、§2 和 §3：\n"
-#~ "\n"
-#~ "§4"
-
-#~ msgid "Conclusion Luna L04"
-#~ msgstr "**Lina**：好吧，是我的锅。"
-
-#~ msgid "Intro Luna L04"
-#~ msgstr "**Lina**：这个呢？"
-
-#~ msgid "Try omega"
-#~ msgstr "Ritha 似乎想用眼神给你们打个什么暗号。"
-
-#~ msgid "Divide §0 with §1"
-#~ msgstr "**司南**：好。这样好多了。然后你还可以用 §1 把 §0 拆成两个部分。"
-
-#~ msgid "Increase readability of §0. Try §1"
-#~ msgstr "**司南**：现在把假设 §0 整理得更可读一点。也许可以试试 §1？"
-
-#~ msgid "Intro Luna L05"
-#~ msgstr "**Lina**：同样的问题，现在换到 ℝ 里！"
-
-#~ msgid "We now have §0. Knowing what §1 means, try §2 with §3"
-#~ msgstr "**司南**：嗯…… §0 看起来还是不太理想。不过我们知道 §1 是什么意思——试试用 §2 配上 §3！"
-
 #~ msgid ""
 #~ "§0 and §1 alone don't help here. §2 will need some help. Try to untangle\n"
 #~ "the implications via §3"
@@ -12233,185 +12492,21 @@ msgstr "本游戏通过数学本科入门阶段的若干主题，展示如何在
 #~ "\n"
 #~ "**司南**：我觉得你只要稍微帮 §2 一把就行。要不按老办法，用 §3 处理掉这两个蕴涵先。"
 
-#~ msgid "Equality of sets demands §0"
-#~ msgstr "**司南**：集合相等需要用 §0。"
+#~ msgid ""
+#~ "§0 is defined as §1.\n"
+#~ "In other words: §2.\n"
+#~ "\n"
+#~ "You have to write §3  instead of §4,\n"
+#~ "as §5 is ambigous in Leanic."
+#~ msgstr ""
+#~ "§0 被定义为 §1。也就是说，直白点就是 §2。\n"
+#~ "\n"
+#~ "你得写 §3 而不是 §4，因为 §5 在 Lean语里是有歧义的。"
 
-#~ msgid "Intro Luna L06"
-#~ msgstr "**Ritha**：我也能出一道题吗？给。"
+#~ msgid "§0 is useful here"
+#~ msgstr "**司南**：这里 §0 肯定能派上用场。"
 
 #~ msgid ""
-#~ "Remind that §0 is an interval which is closed to both sides. You could write §1\n"
-#~ "as §2 or §3, because we are in the natual numbers. Therfore, the\n"
-#~ "goal is: §4"
-#~ msgstr ""
-#~ "**你**：§0 到底是什么？\n"
-#~ "\n"
-#~ "**Ritha**：这是闭区间。`I` 代表 interval，也就是“区间”；两个 `c` 代表 closed，也就是左右两端都是闭的。\n"
-#~ "\n"
-#~ "**司南**：因为这里是在自然数里，你可以把 §1 写成 §2，或者写成 §3。要证明的就是：\n"
-#~ "\n"
-#~ "§4"
-
-#~ msgid "Ritha gives signs to try omega"
-#~ msgstr "Ritha又在朝你们使眼色。"
-
-#~ msgid "Try §0 afterwards"
-#~ msgstr "**司南**：然后试试 §0。"
-
-#~ msgid "Conclusion Luna L07"
-#~ msgstr "**你**：还不错！"
-
-#~ msgid ""
-#~ "Given\n"
-#~ "\n"
-#~ "§0\n"
-#~ "\n"
-#~ "Show\n"
-#~ "§1\n"
-#~ msgstr ""
-#~ "**你**：我得先自己把它写下来。也就是说，已知：\n"
-#~ "\n"
-#~ "§0\n"
-#~ "\n"
-#~ "要证明的是：\n"
-#~ "\n"
-#~ "§1\n"
-#~ "\n"
-#~ "司南？？\n"
-#~ "\n"
-#~ "Lina 咧嘴一笑。\n"
-
-#~ msgid "Intro Luna L07: Enough of §0"
-#~ msgstr "**Lina**：§0 用够了，现在轮到我了。"
-
-#~ msgid "Definitely use §0"
-#~ msgstr "**Ritha**：一定要试试 §0。"
-
-#~ msgid "Intro Luna L08"
-#~ msgstr "**Ritha**：现在又轮到我啦！"
-
-#~ msgid "Conclusion Luna L09"
-#~ msgstr "**Lina**：你们做得很好！可惜，你们要继续你们的旅途了。不过要是你们再多待一会儿，就会把我们的作息彻底打乱了。"
-
-#~ msgid "Intro Luna L09"
-#~ msgstr "**Lina**：现在又轮到我了。"
-
-#~ msgid ""
-#~ "It is clear which §0 can be used. Start with §1 and continue with §2 e.g.\n"
-#~ "§3\n"
-#~ msgstr ""
-#~ "**你**：嗯，其实这里该用哪个 §0 已经很明显了。\n"
-#~ "\n"
-#~ "**司南**：既然你这么清楚，那就先从 §1 开始吧。\n"
-#~ "然后你需要用 §2。比如这样：\n"
-#~ "§3\n"
-
-#~ msgid "Intro Luna L10: Use §0 again"
-#~ msgstr ""
-#~ "**Ritha**（*对Lina*）：拜托，也让我再问一个问题嘛……\n"
-#~ "\n"
-#~ "**Lina**：好吧，就一个……但别又是 §0！\n"
-#~ "\n"
-#~ "Ritha睁大眼睛，可怜巴巴地看着Lina。\n"
-#~ "\n"
-#~ "**Lina**：如果你*非得*问的话。那就快点！我们现在真的没时间了！"
-
-#~ msgid "Try using §0 and if nothing else helps, §1"
-#~ msgstr "**司南**：也许这里又该用一下 §0。要是实在不行，就试试 §1。"
-
-#~ msgid ""
-#~ "Use assumption §0. E.g. apply §1 onto §2 or §3.\n"
-#~ "Formulate §4 using §5"
-#~ msgstr "**司南**：你肯定得想办法用上假设 §0。比如你可以把 §1 用到不等式 §2 上，或者用到 §3 上！（不等式 §4 最好用 §5 先写出来。）"
-
-#~ msgid "Use the result §0"
-#~ msgstr "**司南**：你刚才想用的那个结果叫 §0。"
-
-#~ msgid "Observe equality"
-#~ msgstr "**司南**：按定义两边就是相等的！"
-
-#~ msgid "Remind former result for §0. Try §1"
-#~ msgstr ""
-#~ "**你**：我们刚才不是已经确定 §0 成立了吗！\n"
-#~ "\n"
-#~ "**司南**：查资料我最在行！那是 §1。"
-
-#~ msgid "Remind missed argument with §0"
-#~ msgstr ""
-#~ "**你**：这个证明目标是从哪儿来的？\n"
-#~ "\n"
-#~ "**司南**：最开始你用 §0 的时候，大概漏掉了这个参数。现在可以补上。"
-
-#~ msgid "Rewrite §0 as sum of basis elements"
-#~ msgstr "**你**：然后我们把 §0 写成基元素的和。"
-
-#~ msgid "Conlsuion Samarkand L08"
-#~ msgstr ""
-#~ "**阿拉普卡**：太棒了！我激动得简直想跳起来。但那当然不行。那样图案就乱了。\n"
-#~ "\n"
-#~ "**司南**：你还要这样待多久？\n"
-#~ "\n"
-#~ "**阿拉普卡**：我还要在这里待三年、22天、7小时和35分钟。\n"
-#~ "\n"
-#~ "**司南**：哦哦……\n"
-#~ "\n"
-#~ "**你**：那你怎么知道之后要去哪里，才能让图案对得上？\n"
-#~ "\n"
-#~ "**阿拉普卡**：啊！\n"
-#~ "\n"
-#~ "阿拉普卡的脸上绽开了一个大大的笑容。\n"
-#~ "\n"
-#~ "**阿拉普卡**：这就是艺术啦！"
-
-#~ msgid "Explain surcetivity by §0"
-#~ msgstr ""
-#~ "**司南**：一个映射是满射，当且仅当由它诱导出的取原像映射 §0 是单射。这个映射会返回一个子集在原映射下的原像。真是这样吗？\n"
-#~ "\n"
-#~ "**你**：我觉得对。我以前见过。\n"
-#~ "\n"
-#~ "**司南**：那就走起！"
-
-#~ msgid ""
-#~ "Explain §0: §1 is a 'multivariate polynome' with variables indexed by §2 and\n"
-#~ "coefficients in §3.\n"
-#~ "Explain §4 as the set of elements §5 that lead to the variables §6 and §7"
-#~ msgstr ""
-#~ "**你**：咦，§0 在这里到底是个什么怪东西？\n"
-#~ "\n"
-#~ "**司南**：§1 是一个“多元多项式”，变量依次用 §2 编号，系数在 §3 里。\n"
-#~ "\n"
-#~ "**你**：那 §4 是啥？\n"
-#~ "\n"
-#~ "**司南**：带两个元素的标准集合——§5。所以变量就叫 §6 和 §7。\n"
-#~ "\n"
-#~ "**你**：不过其实这些都无所谓吧？多项式环不是交换的吗！\n"
-#~ "\n"
-#~ "**司南**：没错。"
-
-#~ msgid "Intro Saturn L03"
-#~ msgstr "又一条无线电消息。"
-
-#~ msgid ""
-#~ "Conclusion Saturn L04: coefficients were in §0. Polynomes with coefficients in §1\n"
-#~ "are not considered rings. §2 does also work on half rings."
-#~ msgstr ""
-#~ "又一个👍。\n"
-#~ "\n"
-#~ "**你**：但等等，这次系数不是在§0里吗！这根本不是个环，而且系数在 §1 里的多项式也不构成环。\n"
-#~ "\n"
-#~ "**司南**：也许吧。 但 §2 甚至对所谓的半环也管用。\n"
-#~ "\n"
-#~ "**你**：哦哦……\n"
-#~ "\n"
-#~ "那位匿名者想通过无线电问问你们：是准备好进入最终挑战了，还是更想再绕他的星球转几圈。\n"
-#~ "\n"
-#~ "“准备好了。”司南用无线电回道。"
-
-#~ msgid "Conclusion Saturn L05"
-#~ msgstr ""
-#~ "“通过了”，匿名电台员就这么简短地回了一句。\n"
-#~ "\n"
-#~ "**司南**：我觉得推进器现在已经恢复得差不多了。赶紧溜！"
-
-#~ msgid "Remind: §0 sees through local definitions"
-#~ msgstr "**司南**：提醒一下，§0 能看穿局部定义。"
+#~ "§0 means that §1 is a polynomial in §2 indeterminates\n"
+#~ "§3, …, §4 with coefficients in §5."
+#~ msgstr "§0 的意思是：§1 是一个关于 §2 个不定元 §3，……，§4 的多项式，系数在 §5 中。"

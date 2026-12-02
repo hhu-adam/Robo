@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Game v4.22.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-16\n"
+"POT-Creation-Date: 2026-12-02\n"
 "PO-Revision-Date: \n"
 "Last-Translator: \n"
 "Language-Team: none\n"
@@ -12,15 +12,15 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "X-Generator: Poedit 3.10\n"
 
-#: GameServer/RpcHandlers.lean:169
+#: GameServer/RpcHandlers.lean:33
 msgid "level completed! 🎉"
 msgstr "– Aufgabe gelöst! –"
 
-#: GameServer/RpcHandlers.lean:177
+#: GameServer/RpcHandlers.lean:41
 msgid "level completed with warnings… 🎭"
 msgstr "– Aufgabe gelöst!  Aber nicht ganz so wie gedacht. –"
 
-#: GameServer/RpcHandlers.lean:190
+#: GameServer/RpcHandlers.lean:54
 msgid "intermediate goal solved! 🎉"
 msgstr "– Zwischenziel erreicht! –"
 
@@ -1518,9 +1518,8 @@ msgstr ""
 #. §0: `Real.exp x`
 #. §1: $e^x$
 #: Game/Doc/Definition.lean:745
-#, fuzzy
 msgid "§0 is the exponential function §1."
-msgstr "§0 ist das geschlossene Intervall §1."
+msgstr ""
 
 #. §0: `p`
 #. §1: `derivative p`
@@ -4505,47 +4504,25 @@ msgid "Remind about §0"
 msgstr "**Du**: Oha. Ganz links ein §0. Was du nicht sagst …"
 
 #. §0: `Odd`
-#. §1: `not_odd_iff_even`
 #: Game/Levels/Quantus/L09_PushNeg.lean:27
-#: Game/Levels/Quantus/L09_PushNeg.lean:38
-msgid "Go back, keep §0 and try §1"
+#, fuzzy
+msgid "Go back, keep §0."
 msgstr ""
 "**Robo**: Dieser Lösungsweg scheint mir etwas zu schwierig.\n"
-"  Ich würde nochmal zurückgehen und §0 behalten, damit du schlussendlich §1 benutzen kannst."
+"Ich würde nochmal zurückgehen und §0 behalten."
 
 #. §0: `use`
-#. §1: `not_odd_iff_even`
-#. §2: `not_odd_iff_even`
-#. §3: `rw`
-#. §4: `use`
-#: Game/Levels/Quantus/L09_PushNeg.lean:53
-msgid ""
-"Try §0 with a number and then §1. You can not use §2\n"
-"directly, as §3 cannot be applied inside of quantors. Try §4 with a number."
-msgstr ""
-"**Robo**: Jetzt setzt du mit §0 eine Zahl ein, und danach hilft vermutlich das Lemma §1.\n"
-"\n"
-"**Du**: Könnte ich jetzt schon §2 anwenden?\n"
-"\n"
-"**Robo**: Nein, §3 kann nicht innerhalb von Quantoren umschreiben.\n"
-"\n"
-"**Du**: Aber wie würde ich das machen?\n"
-"\n"
-"**Robo**: Zeig ich dir später, nicht hier vor großem Publikum. Ich würde jetzt lieber mit §4 eine richtige Zahl angeben, und danach umschreiben."
-
-#. §0: `not_odd_iff_even`
-#: Game/Levels/Quantus/L09_PushNeg.lean:58
-#: Game/Levels/Quantus/L09_PushNeg.lean:62
-#: Game/Levels/Quantus/L09_PushNeg.lean:65
-msgid "Now you can apply §0"
-msgstr "**Robo**: Gute Wahl! Jetzt kannst du §0 verwenden."
+#: Game/Levels/Quantus/L09_PushNeg.lean:30
+#, fuzzy
+msgid "Try §0 with a number."
+msgstr "**Robo**: Jetzt setzt du mit §0 eine Zahl ein."
 
 #. §0: `push Not`
-#: Game/Levels/Quantus/L09_PushNeg.lean:74
+#: Game/Levels/Quantus/L09_PushNeg.lean:39
 msgid "[Doc.Theorem] can use §0 instead"
 msgstr "Statt diesem Theorem kannst du §0 verwenden."
 
-#: Game/Levels/Quantus/L09_PushNeg.lean:97
+#: Game/Levels/Quantus/L09_PushNeg.lean:62
 msgid "Conclusion Quantus L09"
 msgstr ""
 "Die Formalosophinnen sind ganz begeistert. Nachdem sich der Beifall gelegt hat, hast du auch einmal eine Frage.\n"
@@ -5933,48 +5910,104 @@ msgstr ""
 #. §1: `Set A`
 #. §2: `A → Prop`
 #. §3: `S : Set A`
-#. §4: `A → Prop`
-#. §5: `a : A`
-#. §6: `a ∈ S`
-#: Game/Levels/Cantor/L10_CantorPowerset.lean:23
+#. §4: `a : A`
+#. §5: `a ∈ S`
+#: Game/Levels/Cantor/L10_SurjectiveMem.lean:28
 msgid ""
-"Intro Cantor L10: Show that there are no surjective mappings §0 by interpreting\n"
-"§1 as §2. Sub set §3 can be seen as §4, which casts §5 on statement §6"
+"Intro Cantor L10: Use the diagonal argument to show once more that there are no\n"
+"surjective mappings §0, by interpreting §1 as §2: a subset §3\n"
+"can be identified with the map A → Prop sending §4 to §5. Here is an intermediate step."
 msgstr ""
 "**Cantor**: Und jetzt nehmt ihr dieses schöne Diagonalargument und zeigt noch einmal, dass es keine surjektiven Abbildungen §0 gibt! Ihr müsst nur §1 auffassen als §2!\n"
 "\n"
 "**Du**: Was?\n"
 "\n"
-"**Robo**:  Eine Teilmenge §3 kann man mit der Abbildung §4 identifizieren, die §5 auf die Aussage §6 wirft. Für Formalosophen ist das dasselbe."
+"**Robo**:  Eine Teilmenge §3 kann man mit der Abbildung §2 identifizieren, die §4 auf die Aussage §5 wirft.\n"
+"\n"
+"**Cantor**:  Exaktemente!  Hier, ich gebe euch noch einen Zwischenschritt."
 
-#: Game/Levels/Cantor/L10_CantorPowerset.lean:31
-msgid "Conclusion Cantor L10"
+#. §0: `p : A → Prop`
+#. §1: `intro`
+#: Game/Levels/Cantor/L10_SurjectiveMem.lean:40
+msgid ""
+"[Hint ragzs] Surjective means: every map §0 has a preimage.\n"
+"Start with §1."
+msgstr "**Du**:  Surjektiv heißt, jede Abbildung §0 hat ein Urbild. Also fange ich mal mit §1 an."
+
+#. §0: `«{f}»`
+#. §1: `«{A}»`
+#. §2: `«{p}»`
+#. §3: `let`
+#: Game/Levels/Cantor/L10_SurjectiveMem.lean:47
+msgid ""
+"[Hint mc68k] The surjectivity of §0 gives preimages of *subsets* of\n"
+"§1. Introduce a name for the subset corresponding to §2 with §3."
+msgstr "**Robo**:  Die Surjektivität von §0 liefert dir Urbilder von *Teilmengen* von §1. Vielleicht sollten wir mit §3 der Teilmenge, die §2 entspricht, einen Namen geben?"
+
+#. §0: `{ x | «{p}» x }`
+#: Game/Levels/Cantor/L10_SurjectiveMem.lean:52
+msgid "[Hint jx4gv] Consider the set §0."
+msgstr "**Robo**: Das wird wohl die Menge §0 sein, oder?"
+
+#. §0: `simp`
+#. §1: `«{ha}»`
+#: Game/Levels/Cantor/L10_SurjectiveMem.lean:60
+msgid "[Hint mr4el] Use §0 in combination with §1."
+msgstr "**Robo**:  Irgendeine Kombination von §0 und §1 sollte das jetzt zu Ende bringen."
+
+#. §0: `simp`
+#. §1: `«{S}»`
+#. §2: `«{ha}»`
+#: Game/Levels/Cantor/L10_SurjectiveMem.lean:69
+msgid "[Hint kq7tw] Use §0 in combination with §1 and §2."
+msgstr "**Robo**:  Irgendeine Kombination von §0, §1 und §2 sollte das jetzt zu Ende bringen."
+
+#. §0: `surjective_mem_of_surjective`
+#: Game/Levels/Cantor/L10_SurjectiveMem.lean:77
+msgid ""
+"Conclusion Cantor L10: We will surely need this in a moment. I'll save it as\n"
+"§0."
+msgstr "**Robo**:  Das brauchen wir bestimmt gleich.  Ich speicher das mal als §0."
+
+#: Game/Levels/Cantor/L11_CantorPowerset.lean:12
+msgid "Intro Cantor L11"
+msgstr "**Cantor**:  Jetzt alles klar?"
+
+#: Game/Levels/Cantor/L11_CantorPowerset.lean:19
+msgid "Conclusion Cantor L11"
 msgstr "**Du**:  Ich weiß nicht, ob das wirklich einfacher war …"
 
 #. §0: `cantor_diagonal`
-#. §1: `apply cantor_diagonal at «{hf}»`
-#: Game/Levels/Cantor/L10_CantorPowerset.lean:46
-#: Game/Levels/Cantor/L10_CantorPowerset.lean:57
-msgid "Use §0 as e.g. §1"
+#. §1: `surjective_mem_of_surjective`
+#: Game/Levels/Cantor/L11_CantorPowerset.lean:35
+msgid ""
+"[Hint d92p1] Use §0 now? First translate with\n"
+"§1."
 msgstr ""
 "**Du**: Also hier jetzt §0 verwenden?\n"
 "\n"
-"**Robo**: Vermutlich, zum Beispiel mit §1."
+"**Robo**: Erst übersetzen, mit §1."
 
 #. §0: `cantor_diagonal`
-#: Game/Levels/Cantor/L10_CantorPowerset.lean:65
-#: Game/Levels/Cantor/L10_CantorPowerset.lean:72
+#: Game/Levels/Cantor/L11_CantorPowerset.lean:44
+#: Game/Levels/Cantor/L11_CantorPowerset.lean:51
 msgid "[Hint mhjv] Try §0"
 msgstr "**Cantor**: Nein, nein! Wir wollten doch mein schönes Theorem §0 verwenden!"
 
+#. §0: `«{hf}»`
+#. §1: `«{A}» → «{A}» → Prop`
+#: Game/Levels/Cantor/L11_CantorPowerset.lean:56
+msgid "[Hint u9e76] Now §0 is about a map §1."
+msgstr "**Robo**:  Jetzt ist §0 eine Aussage über eine Abbildung §1."
+
 #. §0: `¬ .`
-#: Game/Levels/Cantor/L10_CantorPowerset.lean:79
+#: Game/Levels/Cantor/L11_CantorPowerset.lean:62
 msgid "Does §0 have no fixed points?"
 msgstr "**Cantor**: Hatte ihr euch nicht schon überlegt, dass §0 keine Fixpunkte hat?"
 
 #. §0: `ℕ → ℕ`
-#: Game/Levels/Cantor/L11_SequenceUncountable.lean:25
-msgid "Intro Cantor L11: Show that set of mapping §0 is uncountable"
+#: Game/Levels/Cantor/L12_SequenceUncountable.lean:25
+msgid "Intro Cantor L12: Show that set of mapping §0 is uncountable"
 msgstr ""
 "**Cantor**:  Einfacher?  Weiß nicht.  Aber eleganter!\n"
 "\n"
@@ -5986,8 +6019,8 @@ msgstr ""
 "\n"
 "**Cantor**:  Es gibt in diesem Zelt überabzählbar viele Plätze!"
 
-#: Game/Levels/Cantor/L11_SequenceUncountable.lean:36
-msgid "Conclusion Cantor L11"
+#: Game/Levels/Cantor/L12_SequenceUncountable.lean:36
+msgid "Conclusion Cantor L12"
 msgstr ""
 "**Robo**:  Vielen Dank für die Vorstellung!\n"
 "\n"
@@ -5997,18 +6030,18 @@ msgstr ""
 
 #. §0: `n ↦ n + 1`
 #. §1: `succ`
-#: Game/Levels/Cantor/L11_SequenceUncountable.lean:52
+#: Game/Levels/Cantor/L12_SequenceUncountable.lean:52
 msgid "The name of mapping §0 is §1"
 msgstr ""
 "**Du**:  Wie hieß noch einmal die Abbildung §0?\n"
 "\n"
 "**Robo**: §1"
 
-#: Game/Levels/Cantor.lean:19
+#: Game/Levels/Cantor.lean:20
 msgid "Cantor"
 msgstr "Cantor"
 
-#: Game/Levels/Cantor.lean:39
+#: Game/Levels/Cantor.lean:40
 msgid "Intro Cantor"
 msgstr ""
 "Ihr seid neben einem großen Zelt gelandet.\n"
@@ -6288,7 +6321,7 @@ msgstr ""
 #. §2: `j ≠ «{i}»`
 #. §3: `j = «{i}»`
 #. §4: `have h : {«{i}»} ⊆ univ`
-#: Game/Levels/Robotswana/L05_EBasisDiagSum.lean:94
+#: Game/Levels/Robotswana/L05_EBasisDiagSum.lean:95
 msgid "Explain §0 and values of §1 for all §2 i.e. §3. Try §4"
 msgstr ""
 "**Du**: §0 war hier die Einheitsmatrix, richtig?\n"
@@ -6300,25 +6333,25 @@ msgstr ""
 "**Robo**: Ist das so?   Dann lass mich mal überlegen … Kannst du zuerst mal §4 zeigen?"
 
 #. §0: `sum_subset`
-#: Game/Levels/Robotswana/L05_EBasisDiagSum.lean:98
+#: Game/Levels/Robotswana/L05_EBasisDiagSum.lean:99
 msgid "Now §0 can be applied"
 msgstr "**Robo**: Sehr gut.  Jetzt kannst du nämlich §0 anwenden."
 
 #. §0: `1 «{i}» «{i}»`
 #. §1: `1 • _`
-#: Game/Levels/Robotswana/L05_EBasisDiagSum.lean:102
+#: Game/Levels/Robotswana/L05_EBasisDiagSum.lean:103
 msgid "Explain simplification of §0 and §1"
 msgstr "**Du**: Danke, das hilft! Dieser Schritt sollte einfach sein: Eine Summe über ein Element, bei diesem ist §0 wieder Eins, und §1 vereinfacht sich auch!"
 
 #. §0: `simp`
-#: Game/Levels/Robotswana/L05_EBasisDiagSum.lean:104
+#: Game/Levels/Robotswana/L05_EBasisDiagSum.lean:105
 msgid "§0 is always available"
 msgstr "**Robo**: §0 kann man immer versuchen …"
 
 #. §0: `«{h₂}»`
 #. §1: `«{i}» ≠ «{x}»`
 #. §2: `have h₃ : «{i}» ≠ «{x}»`
-#: Game/Levels/Robotswana/L05_EBasisDiagSum.lean:114
+#: Game/Levels/Robotswana/L05_EBasisDiagSum.lean:115
 msgid "Explain that §0 states §1. Try §2"
 msgstr ""
 "**Du**: Aber was mache ich hier? §0 sagt ja mehr oder weniger dass §1 ist.\n"
@@ -6329,31 +6362,31 @@ msgstr ""
 #. §1: `if «{i}» = «{x}» then _ else _`
 #. §2: `«{i}» = «{x}»`
 #. §3: `«{i}» ≠ «{x}»`
-#: Game/Levels/Robotswana/L05_EBasisDiagSum.lean:123
+#: Game/Levels/Robotswana/L05_EBasisDiagSum.lean:124
+#: Game/Levels/Robotswana/L05_EBasisDiagSum.lean:131
 msgid "Explain that §0 is defined as §1 and that either §2 or §3 is needed"
 msgstr ""
 "**Robo**: Umgekehrt wäre es nützlicher, da §0 als §1 definiert ist!\n"
 "\n"
 "**Du**: Du hast recht, ich brauch gleich §2 oder §3. Lass mich das ändern."
 
+#. §0: `E`
+#. §1: `single`
+#. §2: `i ≠ x`
+#: Game/Levels/Robotswana/L05_EBasisDiagSum.lean:127
+msgid ""
+"[Hint 91b19] Changing §0 to §1 is not necessary here.\n"
+"Either way, it will help to establish that §2."
+msgstr "**Robo**:  Glaub nicht, dass es nötig war, §0 durch §1 auszudrücken. So oder so hilft es vermutlich, wenn du einmal §0 festhältst."
+
 #. §0: `«{h₂}»`
-#: Game/Levels/Robotswana/L05_EBasisDiagSum.lean:126
+#: Game/Levels/Robotswana/L05_EBasisDiagSum.lean:138
 msgid "Try to simplify §0."
 msgstr "**Du**: Als erstes würde ich mal schauen, ob sich §0 vereinfacht."
 
-#. §0: `symm`
-#: Game/Levels/Robotswana/L05_EBasisDiagSum.lean:136
-msgid "Try §0 to fix skewed order"
-msgstr ""
-"**Du**: Hmm, jetzt ist das erstmal verdreht.\n"
-"\n"
-"**Robo**: Erinnere dich an §0!\n"
-"\n"
-"**Du**: Richtig, das brauchten wir ja schon bei diesem wilden Typen mit seinen Förderbändern."
-
 #. §0: `1 «{i}» «{x}»`
 #. §1: `Matrix.one_apply`
-#: Game/Levels/Robotswana/L05_EBasisDiagSum.lean:146
+#: Game/Levels/Robotswana/L05_EBasisDiagSum.lean:148
 msgid "Apply definition §0 by §1"
 msgstr ""
 "**Du**: Wie setze ich denn jetzt die Definition für §0 ein?\n"
@@ -6362,7 +6395,7 @@ msgstr ""
 
 #. §0: `rw`
 #. §1: `if_neg`
-#: Game/Levels/Robotswana/L05_EBasisDiagSum.lean:149
+#: Game/Levels/Robotswana/L05_EBasisDiagSum.lean:151
 msgid "Try §0 and §1"
 msgstr "**Robo**: Und da das falsch ist, kannst du mit §0 und §1 weiterkommen."
 
@@ -8310,43 +8343,48 @@ msgstr ""
 "\n"
 "Da hört ihr jemanden aus der Menge flüstern: §0 …\n"
 "\n"
-"**Robo**:  Ah, ja.  Es gibt da dieses Lemma §1: jede strikt monotone Abbildung ist injektiv. Und es gibt auch jede Menge Lemmas, mit denen man zeigen kann, dass Abbildungen monoton sind. Zum Beispiel:\n"
+"**Robo**: Ah, ja. Es gibt da dieses Lemma §1: jede strikt monotone Abbildung ist injektiv. Und es gibt auch jede Menge Lemmas, mit denen man zeigen kann, dass Abbildungen monoton sind. Zum Beispiel:\n"
 "\n"
-"§2  – die Summe zweier strikt monotoner Abbildungen ist wieder strikt monoton\n"
+"- §2 – die Summe zweier strikt monotoner Abbildungen ist wieder strikt monoton\n"
+"- §3 – für ungerades §4 ist §5 strikt monoton\n"
 "\n"
-"§3 – für ungerades §4 ist §5 strikt monoton\n"
-"\n"
-"Wollen wir es damit einmal versuchen?"
+"Ich schlage vor, du fängst mal mit §1 an!"
 
 #. §0: `apply`
 #: Game/Levels/Mono/L05_StrictMono.lean:38
 msgid "§0 is what is looked for"
 msgstr "**Robo**: §0 ist, wonach du suchst."
 
-#: Game/Levels/Mono/L05_StrictMono.lean:42
-#: Game/Levels/Mono/L05_StrictMono.lean:46
+#: Game/Levels/Mono/L05_StrictMono.lean:43
+msgid ""
+"[Hint that does not get triggered]\n"
+"This looks bad.  Try something else."
+msgstr ""
+
+#: Game/Levels/Mono/L05_StrictMono.lean:49
+#: Game/Levels/Mono/L05_StrictMono.lean:53
 msgid "Try again from the beginning"
 msgstr "**Robo**: Ich glaube, dieser Weg ist zu steinig. Fang lieber nochmals von vorne an!"
 
 #. §0: `Odd 3`
-#: Game/Levels/Mono/L05_StrictMono.lean:56
+#: Game/Levels/Mono/L05_StrictMono.lean:63
 msgid "§0 is trivial"
 msgstr "**Du**: §0. Ist das nicht eine Trivialität? Warte mal!"
 
-#: Game/Levels/Mono/L05_StrictMono.lean:59
+#: Game/Levels/Mono/L05_StrictMono.lean:66
 msgid "The next part is elementary"
 msgstr "**Du**: Ha! Und dieser Teil geht jetzt vermutlich wieder ganz elementar."
 
 #. §0: `unfold`
 #. §1: `StrictMono`
-#: Game/Levels/Mono/L05_StrictMono.lean:67
+#: Game/Levels/Mono/L05_StrictMono.lean:74
 msgid "Use §0 to look into definition of §1"
 msgstr ""
 "**Du**: Oder …?\n"
 "\n"
 "**Robo**: Doch, doch. Schau mal mit §0 in die Definition von §1 hinein."
 
-#: Game/Levels/Mono/L05_StrictMono.lean:71
+#: Game/Levels/Mono/L05_StrictMono.lean:78
 msgid "[Doc.Theorem] StrictMono.injective"
 msgstr "Jede strikt monotone Abbildung (zwischen geeigneten Definitions- und Wertebereichen) ist injektiv."
 
@@ -8355,7 +8393,7 @@ msgstr "Jede strikt monotone Abbildung (zwischen geeigneten Definitions- und Wer
 #. §2: `h_odd : Odd n`
 #. §3: `Odd.strictMono_pow h_odd`
 #. §4: `h_odd.strictMono_pow`
-#: Game/Levels/Mono/L05_StrictMono.lean:74
+#: Game/Levels/Mono/L05_StrictMono.lean:81
 msgid ""
 "[Doc.Theorem] Odd.strictMono_pow\n"
 "for odd §0, §1 is strictly monotonous\n"
@@ -8368,7 +8406,7 @@ msgstr ""
 #. §0: `f`
 #. §1: `g`
 #. §2: `f + g`
-#: Game/Levels/Mono/L05_StrictMono.lean:80
+#: Game/Levels/Mono/L05_StrictMono.lean:87
 msgid ""
 "[Doc.Theorem] StrictMono.add\n"
 "if §0 and §1 strictly monotonous, then also §2 strictly monotonous"
@@ -12711,482 +12749,9 @@ msgstr "Erkunde ein fremdes Universum mit deinem Smart-Elf Robo!"
 msgid "[Game] CaptionLong"
 msgstr "Dieses Spiel illustriert Beweisführung mit Lean anhand verschiedener Themen aus der Eingangsphase des Bachelorstudiums Mathematik."
 
-#, fuzzy
-#~| msgid "Conclusion Robotswana L01: Save result as §0"
-#~ msgid "Conclusion Shade L01: saved as §0."
-#~ msgstr ""
-#~ "**Du**: Und was machen wir jetzt mit dieser „Erkenntnis“?\n"
-#~ "\n"
-#~ "**Robo**: Keine Ahnung.  Ich speichere das jedenfalls mal als §0 ab, falls wir es nochmals brauchen.\n"
-#~ "\n"
-#~ "Damit folgt ihr weiter der Spur."
-
-#, fuzzy
-#~| msgid "Conclusion Robotswana L02: save result as §0"
-#~ msgid "Conclusion Shade L02: saved as §0."
-#~ msgstr "**Robo**: Ich speichere dieses §0 auch mal, wer weiß."
-
-#, fuzzy
-#~| msgid "Intro Prado L03"
-#~ msgid "Intro Shade L03"
-#~ msgstr "Während ihr Guino durch das Museum folgt, gibt dir Robo weitere Aufgaben."
-
-#, fuzzy
-#~| msgid "Conclusion Robotswana L02: save result as §0"
-#~ msgid "Conclusion Shade L03: saved as §0."
-#~ msgstr "**Robo**: Ich speichere dieses §0 auch mal, wer weiß."
-
-#, fuzzy
-#~| msgid "[Hint xnqr] Try §0 | §1"
-#~ msgid "[Hint eymq5] Now §0 §1."
-#~ msgstr "**Robo**: Dieser letzte Schritt ist §0. Das ginge natürlich auch alles mit §1, wenn wir gerade nicht so viel Spaß am Spielen hätten.**Robo**: Dieser letzte Schritt ist §0. Das ginge natürlich auch alles mit §1, wenn wir gerade nicht so viele Spaß am Spielen hätten."
-
-#, fuzzy
-#~| msgid "Conclusion Robotswana L02: save result as §0"
-#~ msgid "Conclusion Shade L04: saved as §0."
-#~ msgstr "**Robo**: Ich speichere dieses §0 auch mal, wer weiß."
-
-#, fuzzy
-#~| msgid "Conclusion Robotswana L02: save result as §0"
-#~ msgid "Conclusion Shade L05: saved as §0."
-#~ msgstr "**Robo**: Ich speichere dieses §0 auch mal, wer weiß."
-
-#, fuzzy
-#~| msgid "Open §0 via §1 to see §2 ..."
-#~ msgid "[Hint ltssup] Unfold §0 in §1 to see §2."
-#~ msgstr "**Robo**: Vielleicht öffnest du zuerst mal §0 mit §1. Dann steht da §2 …"
-
-#, fuzzy
-#~| msgid "Conclusion Robotswana L02: save result as §0"
-#~ msgid "Conclusion Shade L06: saved as §0."
-#~ msgstr "**Robo**: Ich speichere dieses §0 auch mal, wer weiß."
-
-#, fuzzy
-#~| msgid "[Hint rxjt] Try §0"
-#~ msgid "[Hint 7xd8e] Remember §0"
-#~ msgstr "**Robo**: Vertausch erst einmal mit §0 die beiden Seiten der Gleichung."
-
-#, fuzzy
-#~| msgid "Conclusion Robotswana L02: save result as §0"
-#~ msgid "Conclusion Shade L07: saved as §0."
-#~ msgstr "**Robo**: Ich speichere dieses §0 auch mal, wer weiß."
-
-#, fuzzy
-#~| msgid "[Hint rxjt] Try §0"
-#~ msgid "[Hint ux181] Remember §0."
-#~ msgstr "**Robo**: Vertausch erst einmal mit §0 die beiden Seiten der Gleichung."
-
-#, fuzzy
-#~| msgid "Conclusion Robotswana L02: save result as §0"
-#~ msgid "Conclusion Shade L08: saved as §0."
-#~ msgstr "**Robo**: Ich speichere dieses §0 auch mal, wer weiß."
-
-#, fuzzy
-#~| msgid "Explain §0 and §1 in statement §2"
-#~ msgid "If §0 and §1 is bounded above, then §2."
-#~ msgstr "**Du**: Also, §0 ist wieder so ein Prädikat … Wenn §1 eine Person ist, ist §2 eine Aussage, die wahr oder falsch ist. Soweit so gut."
-
-#, fuzzy
-#~| msgid "[Hint xnqr] Try §0 | §1"
-#~ msgid "[Hint itvIoo] Just §0 §1."
-#~ msgstr "**Robo**: Dieser letzte Schritt ist §0. Das ginge natürlich auch alles mit §1, wenn wir gerade nicht so viel Spaß am Spielen hätten.**Robo**: Dieser letzte Schritt ist §0. Das ginge natürlich auch alles mit §1, wenn wir gerade nicht so viele Spaß am Spielen hätten."
-
-#, fuzzy
-#~| msgid "Intro Prado"
-#~ msgid "Intro Shade"
-#~ msgstr ""
-#~ "Ihr seid auf einem Eisplaneten gelandet, direkt neben einem Eispalast.  Du hast das Gefühl, diesen Palast schon einmal gesehen zu haben, aber du kannst dich nicht entsinnen, wo das gewesen sein könnte.\n"
-#~ "\n"
-#~ "Direkt am Eingang empfängt euch ein pinguinartiges Wesen.\n"
-#~ "\n"
-#~ "**Guino**: Willkommen im Prado!\n"
-#~ "Ich bin ja so froh, dass ihr hier seid. Ihr seid die ersten Besucher! \n"
-#~ "Nun gut, wir haben ja auch gerade erst eröffnet.\n"
-#~ "Kommt rein, kommt rein!\n"
-#~ "Ihr seid diese Erdleute, von denen allen berichten, nicht wahr?\n"
-#~ "\n"
-#~ "**Du**:  Ähm, ja.  Und ihr seid …?\n"
-#~ "\n"
-#~ "**Guino**:  Guino, Museumsdirektor des Prado – des PRimzahlen-ADOrationsmuseums!  Kommt, kommt!\n"
-#~ "\n"
-#~ "Guino führt euch die Stufen am Eingang hinauf und durch das Portal in eine große Halle. In der Mitte schwebt ein kleines Podest. Darauf liegen zwei Murmeln.\n"
-#~ "\n"
-#~ "**Guino**: Seht, seht!  Unser erstes Exponat!  Die Primzahl ZWEI!\n"
-#~ "\n"
-#~ "Ihr seid beide etwas perplex.  Guino hebt die Augenbrauen.\n"
-#~ "\n"
-#~ "**Guino**: Ihr wisst doch hoffentlich, wie man zeigt, dass das eine Primzahl ist?"
-
-#~ msgid ""
-#~ "Let §0 be a semiring. §1 is the type of univariate polynomials\n"
-#~ "over §2, denoted as §3 within the Polynomial namespace."
-#~ msgstr "Für einen (Halb-)Ring §0 ist §1 (oder kurz §2) der (Halb-)Ring der Polynome in einer Unbestimmten §3 mit Koeffizienten in §4. "
-
-#, fuzzy
-#~| msgid "§0 is the closed interval §1."
-#~ msgid "§0 is the degree §1 monomial §2."
-#~ msgstr "§0 ist das geschlossene Intervall §1."
-
-#, fuzzy
-#~| msgid "Remind: §0 sees through local definitions"
-#~ msgid "Reminder: §0 and §1 can see through local definitions"
-#~ msgstr "**Robo**: Zur Erinnerung, §0 sieht durch lokale Definition hindurch."
-
-#~ msgid "[Hint cssuple] Perhaps, §0 is useful here."
-#~ msgstr "**Robo**:  Ich vermute, hier müssen wir die andere Eigenschaft des Supremums benutzen.  Es ist ja nicht einfach irgendeine obere Schranke, sondern die *kleinste* solche Schranke.  Die Eigenschaft wird durch §0 erfasst."
-
-#, fuzzy
-#~| msgid "Espresso"
-#~ msgid "Espresso L07"
-#~ msgstr "Espresso"
-
-#~ msgid ""
-#~ "[Hint grindRing] This goal is a polynomial identity that follows from the hypotheses by\n"
-#~ "algebraic manipulation. §0 can call §1 to close such goals, so just try §2."
-#~ msgstr ""
-#~ "**Du**: Soll ich es einfach wieder mit einer Bohne versuchen?\n"
-#~ "\n"
-#~ "Robo hat auch keine bessere Idee."
-
-#, fuzzy
-#~| msgid "Conclusion Espresso L01"
-#~ msgid "Conclusion Espresso L04"
-#~ msgstr ""
-#~ "**KKK 480658**: Ihr seid aber komisch.\n"
-#~ "\n"
-#~ "Robo zieht die Augenbrauen hoch. \n"
-#~ "\n"
-#~ "**Robo**:  Wieso komisch?\n"
-#~ "\n"
-#~ "**KKK 398515**: Na, weil ihr so einen umständlichen Beweis führt.  Ich verstehe den noch nicht mal."
-
-#~ msgid ""
-#~ "Typicall used with §0 to distinguish the three cases §1, §2 und §3 zu unterscheiden:\n"
-#~ "§4"
-#~ msgstr ""
-#~ "Wird typischerweise mit §0 verwendet, um in einem Beweis in die drei Fälle §1, §2 und §3 aufzuteilen:\n"
-#~ "\n"
-#~ "§4"
-
-#~ msgid ""
-#~ "It is clear which §0 can be used. Start with §1 and continue with §2 e.g.\n"
-#~ "§3\n"
-#~ msgstr ""
-#~ "**Du**: Nun, es ist schon ziemlich klar, welches §0 man hier verwenden könnte.\n"
-#~ "\n"
-#~ "**Robo**: Wenn dir das so klar ist, dann fang doch schon einmal mit §1 an.\n"
-#~ "Und danach wirst du §2 gut gebrauchen können.  Zum Beispiel so:\n"
-#~ "§3\n"
-
-#, fuzzy
-#~| msgid "Maybe try §0 again"
-#~ msgid "I guess you can try §0 again."
-#~ msgstr "**Robo**: Vielleicht kannst du wieder §0 benutzen."
-
-#, fuzzy
-#~| msgid "Intro Cantor L04"
-#~ msgid "Intro Cafe L04"
-#~ msgstr " "
-
-#~ msgid "Instead of §0 can also write §1 (typed as §2 or §3)."
-#~ msgstr "**Fin**: §0 kann man aber auch schöner schreiben.  So hier nämlich."
-
-#, fuzzy
-#~| msgid "Conclusion Piazza L06: Explain that §0 means extensionality"
-#~ msgid "Conclusion Piazza L07: the complement §0 is §1."
-#~ msgstr ""
-#~ "**Du** *(zu Robo)*:  Warum heißt ext eigentlich ext?\n"
-#~ "\n"
-#~ "**Robo**:  Woher soll ich wissen, woher der Junge seinen Namen hat??\n"
-#~ "\n"
-#~ "**Du**: Nein, ich meine dieses §0 hier!\n"
-#~ "\n"
-#~ "**Robo**: Ach so. Das Prinzip, dass zwei Mengen genau dann gleich sind, wenn sie dieselben Elemente besitzen, nennen Logiker *extensionality*. Und daraus haben die Formalosophen wohl *ext* gemacht, weil es ihnen sonst zu lang war."
-
-#~ msgid ""
-#~ "§0 is defined as §1.\n"
-#~ "In other words: §2.\n"
-#~ "\n"
-#~ "You have to write §3  instead of §4,\n"
-#~ "as §5 is ambigous in Leanic."
-#~ msgstr ""
-#~ "§0 ist als §1 definiert. Das bedeutet im Klartext natürlich §2.\n"
-#~ "\n"
-#~ "Du musst leider §3  statt §4 schreiben, da §5 in Leansch mehrdeutig ist."
-
-#~ msgid "Luna"
-#~ msgstr "Luna"
-
-#~ msgid "Intro Luna L01: Know that §0"
-#~ msgstr ""
-#~ "Du fühlst dich ein wenig überfahren, aber versuchst trotzdem, ein Gespräch zu beginnen.\n"
-#~ "\n"
-#~ "**Du**: Ist gut, wir bemühen uns, nichts durcheinander zu bringen. Ist es sehr schwer, hier Ordnung zu halten?\n"
-#~ "\n"
-#~ "**Lina**: Man muss zum Beispiel wissen, dass §0 ist."
-
-#~ msgid "Try using §0 here"
-#~ msgstr "**Robo**: §0?"
-
-#~ msgid ""
-#~ "Conclusion Luna L02: §0 is popular, even though §1 is quiet useless.\n"
-#~ "§2 is only really applicable over integers."
-#~ msgstr ""
-#~ "Lina rollt die Augen.\n"
-#~ "\n"
-#~ "**Lina**: Ritha ist ein großer Fan von §0.  Dabei ist §1 ziemlich impotent. Sobald man die ganzen Zahlen verlässt, kann §2 gar nichts mehr.\n"
-#~ "\n"
-#~ "**Ritha**:  Selber impotent!\n"
-#~ "\n"
-#~ "Ritha macht eine unanständige Grimasse."
-
-#~ msgid "Intro Luna L02: For integers §0 or §1 means §2"
-#~ msgstr "**Lina**: Außerdem muss man zum Beispiel wissen, dass §0 oder §1 für ganze Zahlen nichts anderes bedeutet als §2."
-
-#~ msgid "Try out §0"
-#~ msgstr "**Ritha** *(flüsternd)*: Probiert mal §0!"
-
-#~ msgid "Conclusion Luna L03: Alternatively §0 could have been used."
-#~ msgstr "**Lina**:  Ihr hättet übrigens auch einfach §0 sagen können."
-
-#~ msgid "Now try §0!"
-#~ msgstr ""
-#~ "**Du**:  Und jetzt??\n"
-#~ "\n"
-#~ "**Lina** (*triumphal*): §0!"
-
-#~ msgid "Try §0, §1"
-#~ msgstr ""
-#~ "**Du**:  Fallunterscheidung ??\n"
-#~ "\n"
-#~ "**Robo**:  Ja, könntest du versuchen. Zum Beispiel erst §0 und dann §1."
-
-#~ msgid "Conclusion Luna L04"
-#~ msgstr "**Lina**:  Ja, okay, mein Fehler."
-
-#~ msgid "Try omega"
-#~ msgstr "Ritha scheint euch mit ihren Augen irgendein Zeichen geben zu wollen."
-
-#~ msgid "Divide §0 with §1"
-#~ msgstr "**Robo**:  Okay.  Das ist besser. Und jetzt kannst du §0 noch mit §1 in die beiden Bestandteile aufspalten."
-
-#~ msgid "Increase readability of §0. Try §1"
-#~ msgstr "**Robo**:  Und jetzt machst du die Annahme §0 ein bisschen lesbarer. Probier vielleicht einmal §1?"
-
-#~ msgid "We now have §0. Knowing what §1 means, try §2 with §3"
-#~ msgstr "**Robo**:  Mmm … §0 sieht immer noch suboptimal aus. Aber wir wissen ja, was §1 bedeutet – probier mal ein §2 mit §3!"
-
-#~ msgid ""
-#~ "§0 and §1 alone don't help here. §2 will need some help. Try to untangle\n"
-#~ "the implications via §3"
-#~ msgstr ""
-#~ "**Du** (*zu Robo*):  Hier komme ich weder mit §0 noch mit §1 weiter.\n"
-#~ "\n"
-#~ "**Robo**:  Ich glaube, du musst §2 nur etwas auf die Sprünge helfen. Lös am besten erst einmal ganz kanonisch die beiden Implikationen mit §3 auf."
-
-#~ msgid "Equality of sets demands §0"
-#~ msgstr "**Robo**: Gleichheit von Mengen ruft nach §0."
-
-#~ msgid ""
-#~ "Remind that §0 is an interval which is closed to both sides. You could write §1\n"
-#~ "as §2 or §3, because we are in the natual numbers. Therfore, the\n"
-#~ "goal is: §4"
-#~ msgstr ""
-#~ "**Du**:  Was ist denn §0?\n"
-#~ "\n"
-#~ "**Ritha**:  Na das **I**ntervall, das links **c**losed und rechts **c**losed, also abgeschlossen ist.\n"
-#~ "\n"
-#~ "**Robo**:  Du würdest §1 vermutlich als §2 schreiben, oder als §3, weil wir ja hier wieder in den natürlichen Zahlen sind. Zu zeigen ist also:\n"
-#~ "\n"
-#~ "§4"
-
-#~ msgid "Ritha gives signs to try omega"
-#~ msgstr "Ritha macht wieder irgendwelche Zeichen."
-
-#~ msgid "Try §0 afterwards"
-#~ msgstr "**Robo**:  Schieß mal gleich noch ein §0 hinterher."
-
-#~ msgid "Conclusion Luna L07"
-#~ msgstr "**Du**: Nicht schlecht!"
-
-#~ msgid ""
-#~ "Given\n"
-#~ "\n"
-#~ "§0\n"
-#~ "\n"
-#~ "Show\n"
-#~ "§1\n"
-#~ msgstr ""
-#~ "**Du**:  Das muss ich mir erst noch einmal untereinander schreiben.  Gegeben ist:\n"
-#~ "\n"
-#~ "§0\n"
-#~ "\n"
-#~ "Und wir sollen zeigen:\n"
-#~ "\n"
-#~ "§1\n"
-#~ "\n"
-#~ "Robo??\n"
-#~ "\n"
-#~ "Lina grinst.\n"
-
-#~ msgid "Definitely use §0"
-#~ msgstr "**Ritha**:  Probier unbedingt mal §0."
-
-#~ msgid "Intro Luna L08"
-#~ msgstr "**Ritha**:  Jetzt ich wieder!"
-
-#~ msgid "Conclusion Luna L09"
-#~ msgstr "**Lina**: Habt ihr gut gemacht!  Schade, dass ihr schon weiterfliegen müsst. Aber wenn ihr noch länger bleibt, bringt ihr unseren Tagesrhythmus völlig durcheinander."
-
-#~ msgid "Intro Luna L09"
-#~ msgstr "**Lina**:  Jetzt ich wieder."
-
-#~ msgid "Intro Luna L10: Use §0 again"
-#~ msgstr ""
-#~ "**Ritha** (*zu Lina*):  Bitte, lass mich doch auch noch eine Frage stellen …\n"
-#~ "\n"
-#~ "**Lina**:  Okay, eine einzige …  Aber nicht wieder zu §0!\n"
-#~ "\n"
-#~ "Ritha macht große Augen und sieht Lina flehend an.\n"
-#~ "\n"
-#~ "**Lina**:  Wenns *unbedingt* sein muss.  Aber mach schnell! Wir haben jetzt wirklich keine Zeit mehr!"
-
-#~ msgid "Try using §0 and if nothing else helps, §1"
-#~ msgstr "**Robo**: Vielleicht hilft hier mal wieder §0.  Und wenn gar nichts geht, probier mal §1."
-
-#~ msgid ""
-#~ "Use assumption §0. E.g. apply §1 onto §2 or §3.\n"
-#~ "Formulate §4 using §5"
-#~ msgstr "**Robo**:  Die Annahme §0 musst du sicherlich irgendwie ausnutzen. Du könnest §1 zum Beispiel auf die Ungleichung §2 oder auf §3 anwenden! (Die Ungleichung §4 formulierst du am besten mit §5 aus.)"
-
-#~ msgid "Use the result §0"
-#~ msgstr "**Robo**: Das Resultat, das du hier anwenden wolltest, hieß §0."
-
-#~ msgid "Observe equality"
-#~ msgstr "**Robo**: Die beiden Seiten sind per Definition gleich!"
-
-#~ msgid "Remind former result for §0. Try §1"
-#~ msgstr ""
-#~ "**Du**: Wir hatten doch eben festgestellt, dass §0 gilt!\n"
-#~ "\n"
-#~ "**Robo**: Nachschlagen kann ich gut! Das war §1."
-
-#~ msgid "Remind missed argument with §0"
-#~ msgstr ""
-#~ "**Du**: Wo kommt denn dieses Beweisziel jetzt noch her?\n"
-#~ "\n"
-#~ "**Robo**: Ganz am Anfang bei §0 hast du vermutlich dieses Argument ausgelassen.  Jetzt kannst du es noch nachholen."
-
-#~ msgid "Explain surcetivity by §0"
-#~ msgstr ""
-#~ "**Robo**:  Eine Abbildung ist genau dann surjektiv, wenn die induzierte Abbildung §0, die eine Teilmenge auf das Urbild dieser Teilmenge wirft, injektiv ist? Stimmt das überhaupt?\n"
-#~ "\n"
-#~ "**Du**: Ich glaube, ja.  Das habe ich schonmal gesehen.\n"
-#~ "\n"
-#~ "**Robo**:  Na dann, los!"
-
-#~ msgid "Intro Saturn L03"
-#~ msgstr "Noch ein Funkspruch."
-
-#~ msgid "Conclusion Saturn L05"
-#~ msgstr ""
-#~ "“Bestanden” heißt es kurz und knapp vom anonymen Funker.\n"
-#~ "\n"
-#~ "**Robo**: Ich glaube, der Antrieb hat sich jetzt genügend regeniert. Nichts wie weg!"
-
-#~ msgid "Remind: §0 from §1 could be helpful"
-#~ msgstr "**Robo**: Denk daran, dass §0 irgendwann hilfreich sein könnte."
-
-#~ msgid "try §0"
-#~ msgstr "**Robo**:  Genau. Jetzt kannst du nämlich §0 schreiben – zwei Summen sind insbesondere dann gleich, wenn über dieselbe Indexmenge summiert wird und auch die Ausdrücke, über die summiert wird, übereinstimmen."
-
-#~ msgid "Pull function into sum"
-#~ msgstr "**Du**: Als nächstes ziehen wir die Funktion in die Summe rein."
-
-#~ msgid "Try Assumption tactic"
-#~ msgstr "**Robo**: Du hast einen Beweis dafür in den *Annahmen*."
-
-#~ msgid "Try obtain tactic"
-#~ msgstr "**Robo**: Das sieht doch schon besser aus! Gleich nochmal!"
-
-#~ msgid "mysterious"
-#~ msgstr "(mysteriöser Eintrag)"
-
-#~ msgid "This kind of logical expression can often be solved via §0."
-#~ msgstr "Logische Äquivalenzen wie diese können auch mit §0 bewiesen werden."
-
-#~ msgid "Conclusion Spinoza L04"
-#~ msgstr "**Benedictus**: Ich sehe schon, Ihr lernt schnell!"
-
-#~ msgid ""
-#~ "§0 bedeutet naheliegenderweise, dass die Abbildung §1 surjektiv ist.\n"
-#~ "Mit §2 (bzw. §3) kann man leicht nachsehen, was das\n"
-#~ "in Quantorenschreibweise konkret bedeutet."
-#~ msgstr ""
-#~ "§0 bedeutet naheliegenderweise, dass die Abbildung §1 surjektiv ist.\n"
-#~ "Mit §2 (bzw. §3) kann man leicht nachsehen, was das in Quantorenschreibweise konkret bedeutet."
-
-#~ msgid ""
-#~ "Ist eine Teilmenge §0 mit der Annahme §1 gegeben,\n"
-#~ "so ist §2 dieselbe Teilmenge §3,\n"
-#~ "aber nun explizit als endliche Teilmenge aufgefasst."
-#~ msgstr "Ist eine Teilmenge §0 mit der Annahme §1 gegeben, so ist §2 dieselbe Teilmenge §3, aber nun explizit als endliche Teilmenge aufgefasst."
-
-#~ msgid ""
-#~ "§0 means that an element in §1 (“of type §2”) exists.\n"
-#~ "If §3 is given as an assumption, we obtain an element §4 with §5.\n"
-#~ "Conversely, if we already have an element §6 given or constructed,\n"
-#~ "we can prove §7 with §8.\n"
-#~ "\n"
-#~ "Similarly, for a subset §9, the statement §10 is defined as §11.\n"
-#~ "In this case, you can easily check this with §12."
-#~ msgstr ""
-#~ "§0 bedeutet, dass ein Element in §1 („vom Typ §2“) existiert.\n"
-#~ "Ist §3 als Annahme gegeben, erhalten wir ein Element §4 mit §5.\n"
-#~ "Haben wir umgekehrt bereits ein Element §6 gegeben oder konstruiert, so können wir §7 mit §8 beweisen.\n"
-#~ "\n"
-#~ "Analog ist für eine Teilmenge §9 die Aussage §10 definiert als als §11.\n"
-#~ "Das kannst du in diesem Fall leicht mit §12 überprüfen."
-
-#~ msgid "Divide «{h}» into three by §0"
-#~ msgstr "**Robo**:  Die Annahme «{h}» kannst du ja jetzt mit §0 in die drei Fälle aufteilen."
-
-#~ msgid ""
-#~ "Now §0?\n"
-#~ "No, first §1:\n"
-#~ "§2"
-#~ msgstr ""
-#~ "**Du**:  Und jetzt also §0?\n"
-#~ "\n"
-#~ "**Robo**:  F"
-
-#~ msgid ""
-#~ "§0 would lead you to your goal. Note that §1 is a tautology.\n"
-#~ "To apply §2 it has to be abstracted e.g. with\n"
-#~ "§3\n"
-#~ msgstr ""
-#~ "**Du**: Und jetzt §0?\n"
-#~ "\n"
-#~ "**Robo**: Ja, das würde zum Ziel führen. Aber eigentlich ist §1 ja eine Tautologie. Damit §2 sie erkennt, musst du sie nur entsprechend abstrahieren. Das ginge hier zum Beispiel mit:\n"
-#~ "§3\n"
-
-#~ msgid "Divide «{h}» with §0"
-#~ msgstr "**Robo**: Hier würde ich die Annahme «{h}» nochmals mit §0 aufteilen."
-
-#~ msgid "Try §0 §1"
-#~ msgstr "**Robo**: Nochmals §0."
-
-#~ msgid "Divide assumption «{h}» using §0"
-#~ msgstr "**Robo**: Ich würd zuerst die Annahme «{h}» mit §0 aufteilen."
-
-#~ msgid "Sagt dass §0 das gleiche ist wie §1."
-#~ msgstr "Sagt dass §0 das gleiche ist wie §1."
-
-#~ msgid "Conclusion Cantor L09 - 1"
-#~ msgstr "**Du**: Jetzt möchte ich aber mit dieser generellen Form, die ursprüngliche Aufgabe nochmals lösen."
-
-#~ msgid "Intro Cantor L09 - 1"
-#~ msgstr "**Cantor**: Viel Glück!"
+#: Game.lean:51
+msgid "[Game] Prerequisites"
+msgstr ""
 
 #~ msgid ""
 #~ "# Game Over or QED\n"
@@ -13270,37 +12835,6 @@ msgstr "Dieses Spiel illustriert Beweisführung mit Lean anhand verschiedener Th
 #~ "Hintergrundinformationen und Credits findest du im Menü unter *Game Info*."
 
 #, fuzzy
-#~| msgid ""
-#~| "## Project ADAM\n"
-#~| "\n"
-#~| "This educational game was developed as part of the project\n"
-#~| "[ADAM: Anticipating the Digital Age of Mathematics](https://hhu-adam.github.io/)\n"
-#~| "at Heinrich Heine University Düsseldorf,\n"
-#~| "funded by the *Freiraum 2022* program of the *Stiftung Innovation in der Hochschullehre* (Foundation for Innovation in Higher Education).\n"
-#~| "Ongoing maintenance and development are generously supported by Renaissance Philanthropy through the AI for Math Fund.\n"
-#~| "\n"
-#~| "## Game content\n"
-#~| "\n"
-#~| "**Spoiler alert** You can find an overview of the rough mathematical content of all planets on [Github](https://github.com/hhu-adam/Robo?tab=readme-ov-file#overview-over-existing-content).\n"
-#~| "\n"
-#~| "## Credits\n"
-#~| "\n"
-#~| "* **Project management:** Marcus Zibrowius, Immi Halupczok\n"
-#~| "* **Game engine:** Jon Eugster, Alexander Bentkamp, Patrick Massot – see [lean4game](https://github.com/leanprover-community/lean4game?tab=readme-ov-file#credits)\n"
-#~| "* **Levels:** Jon Eugster, Marcus Zibrowius, Sina Hazratpour\n"
-#~| "* **Concept & Story:** Marcus Zibrowius\n"
-#~| "* **Illustrations:** [Dušan Pavlić](https://www.behance.net/dusanpavlic#)\n"
-#~| "\n"
-#~| "## Contact\n"
-#~| "\n"
-#~| "The game is constantly being revised.\n"
-#~| "We welcome your feedback, suggestions, and criticism,\n"
-#~| "for example, by email to\n"
-#~| "[Marcus Zibrowius](https://www.math.uni-duesseldorf.de/~zibrowius/).\n"
-#~| "If you have specific change requests or find errors, you are also welcome to create an issue on GitHub:\n"
-#~| "\n"
-#~| "* for game content in the [Robo repo](https://github.com/hhu-adam/Robo/issues)\n"
-#~| "* for the game server in the [lean4game repo](https://github.com/leanprover-community/lean4game/issues)."
 #~ msgid ""
 #~ "## Project ADAM\n"
 #~ "\n"
@@ -13358,5 +12892,520 @@ msgstr "Dieses Spiel illustriert Beweisführung mit Lean anhand verschiedener Th
 #~ "* zum Spielinhalt im [Robo repo](https://github.com/hhu-adam/Robo/issues), \n"
 #~ "* zum Spielserver im [lean4game repo](https://github.com/leanprover-community/lean4game/issues)."
 
+#~ msgid "Conclusion Cantor L09 - 1"
+#~ msgstr "**Du**: Jetzt möchte ich aber mit dieser generellen Form, die ursprüngliche Aufgabe nochmals lösen."
+
+#, fuzzy
+#~ msgid "Conclusion Espresso L04"
+#~ msgstr ""
+#~ "**KKK 480658**: Ihr seid aber komisch.\n"
+#~ "\n"
+#~ "Robo zieht die Augenbrauen hoch. \n"
+#~ "\n"
+#~ "**Robo**:  Wieso komisch?\n"
+#~ "\n"
+#~ "**KKK 398515**: Na, weil ihr so einen umständlichen Beweis führt.  Ich verstehe den noch nicht mal."
+
+#~ msgid ""
+#~ "Conclusion Luna L02: §0 is popular, even though §1 is quiet useless.\n"
+#~ "§2 is only really applicable over integers."
+#~ msgstr ""
+#~ "Lina rollt die Augen.\n"
+#~ "\n"
+#~ "**Lina**: Ritha ist ein großer Fan von §0.  Dabei ist §1 ziemlich impotent. Sobald man die ganzen Zahlen verlässt, kann §2 gar nichts mehr.\n"
+#~ "\n"
+#~ "**Ritha**:  Selber impotent!\n"
+#~ "\n"
+#~ "Ritha macht eine unanständige Grimasse."
+
+#~ msgid "Conclusion Luna L03: Alternatively §0 could have been used."
+#~ msgstr "**Lina**:  Ihr hättet übrigens auch einfach §0 sagen können."
+
+#~ msgid "Conclusion Luna L04"
+#~ msgstr "**Lina**:  Ja, okay, mein Fehler."
+
+#~ msgid "Conclusion Luna L07"
+#~ msgstr "**Du**: Nicht schlecht!"
+
+#~ msgid "Conclusion Luna L09"
+#~ msgstr "**Lina**: Habt ihr gut gemacht!  Schade, dass ihr schon weiterfliegen müsst. Aber wenn ihr noch länger bleibt, bringt ihr unseren Tagesrhythmus völlig durcheinander."
+
+#, fuzzy
+#~ msgid "Conclusion Piazza L07: the complement §0 is §1."
+#~ msgstr ""
+#~ "**Du** *(zu Robo)*:  Warum heißt ext eigentlich ext?\n"
+#~ "\n"
+#~ "**Robo**:  Woher soll ich wissen, woher der Junge seinen Namen hat??\n"
+#~ "\n"
+#~ "**Du**: Nein, ich meine dieses §0 hier!\n"
+#~ "\n"
+#~ "**Robo**: Ach so. Das Prinzip, dass zwei Mengen genau dann gleich sind, wenn sie dieselben Elemente besitzen, nennen Logiker *extensionality*. Und daraus haben die Formalosophen wohl *ext* gemacht, weil es ihnen sonst zu lang war."
+
+#~ msgid "Conclusion Saturn L05"
+#~ msgstr ""
+#~ "“Bestanden” heißt es kurz und knapp vom anonymen Funker.\n"
+#~ "\n"
+#~ "**Robo**: Ich glaube, der Antrieb hat sich jetzt genügend regeniert. Nichts wie weg!"
+
+#, fuzzy
+#~ msgid "Conclusion Shade L01: saved as §0."
+#~ msgstr ""
+#~ "**Du**: Und was machen wir jetzt mit dieser „Erkenntnis“?\n"
+#~ "\n"
+#~ "**Robo**: Keine Ahnung.  Ich speichere das jedenfalls mal als §0 ab, falls wir es nochmals brauchen.\n"
+#~ "\n"
+#~ "Damit folgt ihr weiter der Spur."
+
+#, fuzzy
+#~ msgid "Conclusion Shade L02: saved as §0."
+#~ msgstr "**Robo**: Ich speichere dieses §0 auch mal, wer weiß."
+
+#, fuzzy
+#~ msgid "Conclusion Shade L03: saved as §0."
+#~ msgstr "**Robo**: Ich speichere dieses §0 auch mal, wer weiß."
+
+#, fuzzy
+#~ msgid "Conclusion Shade L04: saved as §0."
+#~ msgstr "**Robo**: Ich speichere dieses §0 auch mal, wer weiß."
+
+#, fuzzy
+#~ msgid "Conclusion Shade L05: saved as §0."
+#~ msgstr "**Robo**: Ich speichere dieses §0 auch mal, wer weiß."
+
+#, fuzzy
+#~ msgid "Conclusion Shade L06: saved as §0."
+#~ msgstr "**Robo**: Ich speichere dieses §0 auch mal, wer weiß."
+
+#, fuzzy
+#~ msgid "Conclusion Shade L07: saved as §0."
+#~ msgstr "**Robo**: Ich speichere dieses §0 auch mal, wer weiß."
+
+#, fuzzy
+#~ msgid "Conclusion Shade L08: saved as §0."
+#~ msgstr "**Robo**: Ich speichere dieses §0 auch mal, wer weiß."
+
+#~ msgid "Conclusion Spinoza L04"
+#~ msgstr "**Benedictus**: Ich sehe schon, Ihr lernt schnell!"
+
+#~ msgid "Definitely use §0"
+#~ msgstr "**Ritha**:  Probier unbedingt mal §0."
+
+#~ msgid "Divide assumption «{h}» using §0"
+#~ msgstr "**Robo**: Ich würd zuerst die Annahme «{h}» mit §0 aufteilen."
+
+#~ msgid "Divide §0 with §1"
+#~ msgstr "**Robo**:  Okay.  Das ist besser. Und jetzt kannst du §0 noch mit §1 in die beiden Bestandteile aufspalten."
+
+#~ msgid "Divide «{h}» into three by §0"
+#~ msgstr "**Robo**:  Die Annahme «{h}» kannst du ja jetzt mit §0 in die drei Fälle aufteilen."
+
+#~ msgid "Divide «{h}» with §0"
+#~ msgstr "**Robo**: Hier würde ich die Annahme «{h}» nochmals mit §0 aufteilen."
+
+#~ msgid "Equality of sets demands §0"
+#~ msgstr "**Robo**: Gleichheit von Mengen ruft nach §0."
+
+#, fuzzy
+#~ msgid "Espresso L07"
+#~ msgstr "Espresso"
+
+#~ msgid "Explain surcetivity by §0"
+#~ msgstr ""
+#~ "**Robo**:  Eine Abbildung ist genau dann surjektiv, wenn die induzierte Abbildung §0, die eine Teilmenge auf das Urbild dieser Teilmenge wirft, injektiv ist? Stimmt das überhaupt?\n"
+#~ "\n"
+#~ "**Du**: Ich glaube, ja.  Das habe ich schonmal gesehen.\n"
+#~ "\n"
+#~ "**Robo**:  Na dann, los!"
+
+#~ msgid ""
+#~ "Given\n"
+#~ "\n"
+#~ "§0\n"
+#~ "\n"
+#~ "Show\n"
+#~ "§1\n"
+#~ msgstr ""
+#~ "**Du**:  Das muss ich mir erst noch einmal untereinander schreiben.  Gegeben ist:\n"
+#~ "\n"
+#~ "§0\n"
+#~ "\n"
+#~ "Und wir sollen zeigen:\n"
+#~ "\n"
+#~ "§1\n"
+#~ "\n"
+#~ "Robo??\n"
+#~ "\n"
+#~ "Lina grinst.\n"
+
+#~ msgid "Go back, keep §0 and try §1"
+#~ msgstr ""
+#~ "**Robo**: Dieser Lösungsweg scheint mir etwas zu schwierig.\n"
+#~ "  Ich würde nochmal zurückgehen und §0 behalten, damit du schlussendlich §1 benutzen kannst."
+
+#, fuzzy
+#~ msgid "I guess you can try §0 again."
+#~ msgstr "**Robo**: Vielleicht kannst du wieder §0 benutzen."
+
+#, fuzzy
+#~ msgid "If §0 and §1 is bounded above, then §2."
+#~ msgstr "**Du**: Also, §0 ist wieder so ein Prädikat … Wenn §1 eine Person ist, ist §2 eine Aussage, die wahr oder falsch ist. Soweit so gut."
+
+#~ msgid "Increase readability of §0. Try §1"
+#~ msgstr "**Robo**:  Und jetzt machst du die Annahme §0 ein bisschen lesbarer. Probier vielleicht einmal §1?"
+
+#~ msgid "Instead of §0 can also write §1 (typed as §2 or §3)."
+#~ msgstr "**Fin**: §0 kann man aber auch schöner schreiben.  So hier nämlich."
+
+#, fuzzy
+#~ msgid "Intro Cafe L04"
+#~ msgstr " "
+
+#~ msgid "Intro Cantor L09 - 1"
+#~ msgstr "**Cantor**: Viel Glück!"
+
+#~ msgid ""
+#~ "Intro Cantor L10: Show that there are no surjective mappings §0 by interpreting\n"
+#~ "§1 as §2. Sub set §3 can be seen as §4, which casts §5 on statement §6"
+#~ msgstr ""
+#~ "**Cantor**: Und jetzt nehmt ihr dieses schöne Diagonalargument und zeigt noch einmal, dass es keine surjektiven Abbildungen §0 gibt! Ihr müsst nur §1 auffassen als §2!\n"
+#~ "\n"
+#~ "**Du**: Was?\n"
+#~ "\n"
+#~ "**Robo**:  Eine Teilmenge §3 kann man mit der Abbildung §4 identifizieren, die §5 auf die Aussage §6 wirft. Für Formalosophen ist das dasselbe."
+
+#~ msgid "Intro Luna L01: Know that §0"
+#~ msgstr ""
+#~ "Du fühlst dich ein wenig überfahren, aber versuchst trotzdem, ein Gespräch zu beginnen.\n"
+#~ "\n"
+#~ "**Du**: Ist gut, wir bemühen uns, nichts durcheinander zu bringen. Ist es sehr schwer, hier Ordnung zu halten?\n"
+#~ "\n"
+#~ "**Lina**: Man muss zum Beispiel wissen, dass §0 ist."
+
+#~ msgid "Intro Luna L02: For integers §0 or §1 means §2"
+#~ msgstr "**Lina**: Außerdem muss man zum Beispiel wissen, dass §0 oder §1 für ganze Zahlen nichts anderes bedeutet als §2."
+
+#~ msgid "Intro Luna L08"
+#~ msgstr "**Ritha**:  Jetzt ich wieder!"
+
+#~ msgid "Intro Luna L09"
+#~ msgstr "**Lina**:  Jetzt ich wieder."
+
+#~ msgid "Intro Luna L10: Use §0 again"
+#~ msgstr ""
+#~ "**Ritha** (*zu Lina*):  Bitte, lass mich doch auch noch eine Frage stellen …\n"
+#~ "\n"
+#~ "**Lina**:  Okay, eine einzige …  Aber nicht wieder zu §0!\n"
+#~ "\n"
+#~ "Ritha macht große Augen und sieht Lina flehend an.\n"
+#~ "\n"
+#~ "**Lina**:  Wenns *unbedingt* sein muss.  Aber mach schnell! Wir haben jetzt wirklich keine Zeit mehr!"
+
+#~ msgid "Intro Saturn L03"
+#~ msgstr "Noch ein Funkspruch."
+
+#, fuzzy
+#~ msgid "Intro Shade"
+#~ msgstr ""
+#~ "Ihr seid auf einem Eisplaneten gelandet, direkt neben einem Eispalast.  Du hast das Gefühl, diesen Palast schon einmal gesehen zu haben, aber du kannst dich nicht entsinnen, wo das gewesen sein könnte.\n"
+#~ "\n"
+#~ "Direkt am Eingang empfängt euch ein pinguinartiges Wesen.\n"
+#~ "\n"
+#~ "**Guino**: Willkommen im Prado!\n"
+#~ "Ich bin ja so froh, dass ihr hier seid. Ihr seid die ersten Besucher! \n"
+#~ "Nun gut, wir haben ja auch gerade erst eröffnet.\n"
+#~ "Kommt rein, kommt rein!\n"
+#~ "Ihr seid diese Erdleute, von denen allen berichten, nicht wahr?\n"
+#~ "\n"
+#~ "**Du**:  Ähm, ja.  Und ihr seid …?\n"
+#~ "\n"
+#~ "**Guino**:  Guino, Museumsdirektor des Prado – des PRimzahlen-ADOrationsmuseums!  Kommt, kommt!\n"
+#~ "\n"
+#~ "Guino führt euch die Stufen am Eingang hinauf und durch das Portal in eine große Halle. In der Mitte schwebt ein kleines Podest. Darauf liegen zwei Murmeln.\n"
+#~ "\n"
+#~ "**Guino**: Seht, seht!  Unser erstes Exponat!  Die Primzahl ZWEI!\n"
+#~ "\n"
+#~ "Ihr seid beide etwas perplex.  Guino hebt die Augenbrauen.\n"
+#~ "\n"
+#~ "**Guino**: Ihr wisst doch hoffentlich, wie man zeigt, dass das eine Primzahl ist?"
+
+#, fuzzy
+#~ msgid "Intro Shade L03"
+#~ msgstr "Während ihr Guino durch das Museum folgt, gibt dir Robo weitere Aufgaben."
+
+#~ msgid ""
+#~ "Ist eine Teilmenge §0 mit der Annahme §1 gegeben,\n"
+#~ "so ist §2 dieselbe Teilmenge §3,\n"
+#~ "aber nun explizit als endliche Teilmenge aufgefasst."
+#~ msgstr "Ist eine Teilmenge §0 mit der Annahme §1 gegeben, so ist §2 dieselbe Teilmenge §3, aber nun explizit als endliche Teilmenge aufgefasst."
+
+#~ msgid ""
+#~ "It is clear which §0 can be used. Start with §1 and continue with §2 e.g.\n"
+#~ "§3\n"
+#~ msgstr ""
+#~ "**Du**: Nun, es ist schon ziemlich klar, welches §0 man hier verwenden könnte.\n"
+#~ "\n"
+#~ "**Robo**: Wenn dir das so klar ist, dann fang doch schon einmal mit §1 an.\n"
+#~ "Und danach wirst du §2 gut gebrauchen können.  Zum Beispiel so:\n"
+#~ "§3\n"
+
+#~ msgid ""
+#~ "Let §0 be a semiring. §1 is the type of univariate polynomials\n"
+#~ "over §2, denoted as §3 within the Polynomial namespace."
+#~ msgstr "Für einen (Halb-)Ring §0 ist §1 (oder kurz §2) der (Halb-)Ring der Polynome in einer Unbestimmten §3 mit Koeffizienten in §4. "
+
+#~ msgid "Luna"
+#~ msgstr "Luna"
+
+#~ msgid "Now try §0!"
+#~ msgstr ""
+#~ "**Du**:  Und jetzt??\n"
+#~ "\n"
+#~ "**Lina** (*triumphal*): §0!"
+
+#~ msgid "Now you can apply §0"
+#~ msgstr "**Robo**: Gute Wahl! Jetzt kannst du §0 verwenden."
+
+#~ msgid ""
+#~ "Now §0?\n"
+#~ "No, first §1:\n"
+#~ "§2"
+#~ msgstr ""
+#~ "**Du**:  Und jetzt also §0?\n"
+#~ "\n"
+#~ "**Robo**:  F"
+
+#~ msgid "Observe equality"
+#~ msgstr "**Robo**: Die beiden Seiten sind per Definition gleich!"
+
+#~ msgid "Pull function into sum"
+#~ msgstr "**Du**: Als nächstes ziehen wir die Funktion in die Summe rein."
+
 #~ msgid "QED"
 #~ msgstr "QED"
+
+#~ msgid "Remind former result for §0. Try §1"
+#~ msgstr ""
+#~ "**Du**: Wir hatten doch eben festgestellt, dass §0 gilt!\n"
+#~ "\n"
+#~ "**Robo**: Nachschlagen kann ich gut! Das war §1."
+
+#~ msgid "Remind missed argument with §0"
+#~ msgstr ""
+#~ "**Du**: Wo kommt denn dieses Beweisziel jetzt noch her?\n"
+#~ "\n"
+#~ "**Robo**: Ganz am Anfang bei §0 hast du vermutlich dieses Argument ausgelassen.  Jetzt kannst du es noch nachholen."
+
+#~ msgid ""
+#~ "Remind that §0 is an interval which is closed to both sides. You could write §1\n"
+#~ "as §2 or §3, because we are in the natual numbers. Therfore, the\n"
+#~ "goal is: §4"
+#~ msgstr ""
+#~ "**Du**:  Was ist denn §0?\n"
+#~ "\n"
+#~ "**Ritha**:  Na das **I**ntervall, das links **c**losed und rechts **c**losed, also abgeschlossen ist.\n"
+#~ "\n"
+#~ "**Robo**:  Du würdest §1 vermutlich als §2 schreiben, oder als §3, weil wir ja hier wieder in den natürlichen Zahlen sind. Zu zeigen ist also:\n"
+#~ "\n"
+#~ "§4"
+
+#~ msgid "Remind: §0 from §1 could be helpful"
+#~ msgstr "**Robo**: Denk daran, dass §0 irgendwann hilfreich sein könnte."
+
+#, fuzzy
+#~ msgid "Reminder: §0 and §1 can see through local definitions"
+#~ msgstr "**Robo**: Zur Erinnerung, §0 sieht durch lokale Definition hindurch."
+
+#~ msgid "Ritha gives signs to try omega"
+#~ msgstr "Ritha macht wieder irgendwelche Zeichen."
+
+#~ msgid "Sagt dass §0 das gleiche ist wie §1."
+#~ msgstr "Sagt dass §0 das gleiche ist wie §1."
+
+#~ msgid "This kind of logical expression can often be solved via §0."
+#~ msgstr "Logische Äquivalenzen wie diese können auch mit §0 bewiesen werden."
+
+#~ msgid "Try Assumption tactic"
+#~ msgstr "**Robo**: Du hast einen Beweis dafür in den *Annahmen*."
+
+#~ msgid "Try obtain tactic"
+#~ msgstr "**Robo**: Das sieht doch schon besser aus! Gleich nochmal!"
+
+#~ msgid "Try omega"
+#~ msgstr "Ritha scheint euch mit ihren Augen irgendein Zeichen geben zu wollen."
+
+#~ msgid "Try out §0"
+#~ msgstr "**Ritha** *(flüsternd)*: Probiert mal §0!"
+
+#~ msgid "Try using §0 and if nothing else helps, §1"
+#~ msgstr "**Robo**: Vielleicht hilft hier mal wieder §0.  Und wenn gar nichts geht, probier mal §1."
+
+#~ msgid "Try using §0 here"
+#~ msgstr "**Robo**: §0?"
+
+#~ msgid "Try §0 afterwards"
+#~ msgstr "**Robo**:  Schieß mal gleich noch ein §0 hinterher."
+
+#~ msgid "Try §0 to fix skewed order"
+#~ msgstr ""
+#~ "**Du**: Hmm, jetzt ist das erstmal verdreht.\n"
+#~ "\n"
+#~ "**Robo**: Erinnere dich an §0!\n"
+#~ "\n"
+#~ "**Du**: Richtig, das brauchten wir ja schon bei diesem wilden Typen mit seinen Förderbändern."
+
+#~ msgid ""
+#~ "Try §0 with a number and then §1. You can not use §2\n"
+#~ "directly, as §3 cannot be applied inside of quantors. Try §4 with a number."
+#~ msgstr ""
+#~ "**Robo**: Jetzt setzt du mit §0 eine Zahl ein, und danach hilft vermutlich das Lemma §1.\n"
+#~ "\n"
+#~ "**Du**: Könnte ich jetzt schon §2 anwenden?\n"
+#~ "\n"
+#~ "**Robo**: Nein, §3 kann nicht innerhalb von Quantoren umschreiben.\n"
+#~ "\n"
+#~ "**Du**: Aber wie würde ich das machen?\n"
+#~ "\n"
+#~ "**Robo**: Zeig ich dir später, nicht hier vor großem Publikum. Ich würde jetzt lieber mit §4 eine richtige Zahl angeben, und danach umschreiben."
+
+#~ msgid "Try §0 §1"
+#~ msgstr "**Robo**: Nochmals §0."
+
+#~ msgid "Try §0, §1"
+#~ msgstr ""
+#~ "**Du**:  Fallunterscheidung ??\n"
+#~ "\n"
+#~ "**Robo**:  Ja, könntest du versuchen. Zum Beispiel erst §0 und dann §1."
+
+#~ msgid ""
+#~ "Typicall used with §0 to distinguish the three cases §1, §2 und §3 zu unterscheiden:\n"
+#~ "§4"
+#~ msgstr ""
+#~ "Wird typischerweise mit §0 verwendet, um in einem Beweis in die drei Fälle §1, §2 und §3 aufzuteilen:\n"
+#~ "\n"
+#~ "§4"
+
+#~ msgid ""
+#~ "Use assumption §0. E.g. apply §1 onto §2 or §3.\n"
+#~ "Formulate §4 using §5"
+#~ msgstr "**Robo**:  Die Annahme §0 musst du sicherlich irgendwie ausnutzen. Du könnest §1 zum Beispiel auf die Ungleichung §2 oder auf §3 anwenden! (Die Ungleichung §4 formulierst du am besten mit §5 aus.)"
+
+#~ msgid "Use the result §0"
+#~ msgstr "**Robo**: Das Resultat, das du hier anwenden wolltest, hieß §0."
+
+#~ msgid "Use §0 as e.g. §1"
+#~ msgstr ""
+#~ "**Du**: Also hier jetzt §0 verwenden?\n"
+#~ "\n"
+#~ "**Robo**: Vermutlich, zum Beispiel mit §1."
+
+#~ msgid "We now have §0. Knowing what §1 means, try §2 with §3"
+#~ msgstr "**Robo**:  Mmm … §0 sieht immer noch suboptimal aus. Aber wir wissen ja, was §1 bedeutet – probier mal ein §2 mit §3!"
+
+#~ msgid ""
+#~ "With §0, you introduce an intermediate result.\n"
+#~ "You must then prove this intermediate result\n"
+#~ "before you can continue with the actual proof.\n"
+#~ "\n"
+#~ "## Friends and relatives\n"
+#~ "§1 works in exactly the same way, except that you can continue with the main proof first and\n"
+#~ "only have to prove your intermediate result at the very end."
+#~ msgstr ""
+#~ "Mit §0 führst du ein Zwischenresultat ein.\n"
+#~ "Anschließend musst du zuerst dieses Zwischenresultat beweisen, bevor du den eigentlichen Beweis fortsetzen kannst.\n"
+#~ "\n"
+#~ "## Freunde und Verwandte\n"
+#~ "§1 funktioniert genauso, außer dass du zunächst den Hauptbeweis fortsetzen kannst und erst ganz am Ende dein Zwischenresultat beweisen musst."
+
+#, fuzzy
+#~ msgid "[Hint 7xd8e] Remember §0"
+#~ msgstr "**Robo**: Vertausch erst einmal mit §0 die beiden Seiten der Gleichung."
+
+#~ msgid "[Hint cssuple] Perhaps, §0 is useful here."
+#~ msgstr "**Robo**:  Ich vermute, hier müssen wir die andere Eigenschaft des Supremums benutzen.  Es ist ja nicht einfach irgendeine obere Schranke, sondern die *kleinste* solche Schranke.  Die Eigenschaft wird durch §0 erfasst."
+
+#, fuzzy
+#~ msgid "[Hint eymq5] Now §0 §1."
+#~ msgstr "**Robo**: Dieser letzte Schritt ist §0. Das ginge natürlich auch alles mit §1, wenn wir gerade nicht so viel Spaß am Spielen hätten.**Robo**: Dieser letzte Schritt ist §0. Das ginge natürlich auch alles mit §1, wenn wir gerade nicht so viele Spaß am Spielen hätten."
+
+#~ msgid ""
+#~ "[Hint grindRing] This goal is a polynomial identity that follows from the hypotheses by\n"
+#~ "algebraic manipulation. §0 can call §1 to close such goals, so just try §2."
+#~ msgstr ""
+#~ "**Du**: Soll ich es einfach wieder mit einer Bohne versuchen?\n"
+#~ "\n"
+#~ "Robo hat auch keine bessere Idee."
+
+#, fuzzy
+#~ msgid "[Hint itvIoo] Just §0 §1."
+#~ msgstr "**Robo**: Dieser letzte Schritt ist §0. Das ginge natürlich auch alles mit §1, wenn wir gerade nicht so viel Spaß am Spielen hätten.**Robo**: Dieser letzte Schritt ist §0. Das ginge natürlich auch alles mit §1, wenn wir gerade nicht so viele Spaß am Spielen hätten."
+
+#, fuzzy
+#~ msgid "[Hint ltssup] Unfold §0 in §1 to see §2."
+#~ msgstr "**Robo**: Vielleicht öffnest du zuerst mal §0 mit §1. Dann steht da §2 …"
+
+#, fuzzy
+#~ msgid "[Hint ux181] Remember §0."
+#~ msgstr "**Robo**: Vertausch erst einmal mit §0 die beiden Seiten der Gleichung."
+
+#~ msgid "mysterious"
+#~ msgstr "(mysteriöser Eintrag)"
+
+#~ msgid "try §0"
+#~ msgstr "**Robo**:  Genau. Jetzt kannst du nämlich §0 schreiben – zwei Summen sind insbesondere dann gleich, wenn über dieselbe Indexmenge summiert wird und auch die Ausdrücke, über die summiert wird, übereinstimmen."
+
+#~ msgid ""
+#~ "§0 and §1 alone don't help here. §2 will need some help. Try to untangle\n"
+#~ "the implications via §3"
+#~ msgstr ""
+#~ "**Du** (*zu Robo*):  Hier komme ich weder mit §0 noch mit §1 weiter.\n"
+#~ "\n"
+#~ "**Robo**:  Ich glaube, du musst §2 nur etwas auf die Sprünge helfen. Lös am besten erst einmal ganz kanonisch die beiden Implikationen mit §3 auf."
+
+#~ msgid ""
+#~ "§0 bedeutet naheliegenderweise, dass die Abbildung §1 surjektiv ist.\n"
+#~ "Mit §2 (bzw. §3) kann man leicht nachsehen, was das\n"
+#~ "in Quantorenschreibweise konkret bedeutet."
+#~ msgstr ""
+#~ "§0 bedeutet naheliegenderweise, dass die Abbildung §1 surjektiv ist.\n"
+#~ "Mit §2 (bzw. §3) kann man leicht nachsehen, was das in Quantorenschreibweise konkret bedeutet."
+
+#~ msgid ""
+#~ "§0 is defined as §1.\n"
+#~ "In other words: §2.\n"
+#~ "\n"
+#~ "You have to write §3  instead of §4,\n"
+#~ "as §5 is ambigous in Leanic."
+#~ msgstr ""
+#~ "§0 ist als §1 definiert. Das bedeutet im Klartext natürlich §2.\n"
+#~ "\n"
+#~ "Du musst leider §3  statt §4 schreiben, da §5 in Leansch mehrdeutig ist."
+
+#, fuzzy
+#~ msgid "§0 is the degree §1 monomial §2."
+#~ msgstr "§0 ist das geschlossene Intervall §1."
+
+#~ msgid ""
+#~ "§0 means that an element in §1 (“of type §2”) exists.\n"
+#~ "If §3 is given as an assumption, we obtain an element §4 with §5.\n"
+#~ "Conversely, if we already have an element §6 given or constructed,\n"
+#~ "we can prove §7 with §8.\n"
+#~ "\n"
+#~ "Similarly, for a subset §9, the statement §10 is defined as §11.\n"
+#~ "In this case, you can easily check this with §12."
+#~ msgstr ""
+#~ "§0 bedeutet, dass ein Element in §1 („vom Typ §2“) existiert.\n"
+#~ "Ist §3 als Annahme gegeben, erhalten wir ein Element §4 mit §5.\n"
+#~ "Haben wir umgekehrt bereits ein Element §6 gegeben oder konstruiert, so können wir §7 mit §8 beweisen.\n"
+#~ "\n"
+#~ "Analog ist für eine Teilmenge §9 die Aussage §10 definiert als als §11.\n"
+#~ "Das kannst du in diesem Fall leicht mit §12 überprüfen."
+
+#~ msgid ""
+#~ "§0 would lead you to your goal. Note that §1 is a tautology.\n"
+#~ "To apply §2 it has to be abstracted e.g. with\n"
+#~ "§3\n"
+#~ msgstr ""
+#~ "**Du**: Und jetzt §0?\n"
+#~ "\n"
+#~ "**Robo**: Ja, das würde zum Ziel führen. Aber eigentlich ist §1 ja eine Tautologie. Damit §2 sie erkennt, musst du sie nur entsprechend abstrahieren. Das ginge hier zum Beispiel mit:\n"
+#~ "§3\n"

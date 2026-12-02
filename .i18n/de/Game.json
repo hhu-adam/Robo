@@ -33,7 +33,7 @@
  "§0 ist die §1-Matrix (mit Werten in §2) mit einer §3 an Stelle §4 und Null überall sonst.\n\nDies ist eine spezialisierte Form der generellen §5, welche auch nicht-quadratisch sein kann und einen beliebigen Wert §6 aus einem beliebigen Ring annehmen kann.\nWir benutzen hier §7 einfach als Abkürzung.",
  "§0 is what is looked for": "**Robo**: §0 ist, wonach du suchst.",
  "§0 is useful. §1 says that each strictly monotone mapping\nis injective. To show that a mapping is monotone one can use e.g. §2 or §3,\nwhich says that for uneven §4, §5 is monotone.":
- "**Du**: Hmm, das ist etwas schwieriger…\n\n**Robo**: Ich habe gerade auch keine gute Idee.\n\nDa hört ihr jemanden aus der Menge flüstern: §0 …\n\n**Robo**:  Ah, ja.  Es gibt da dieses Lemma §1: jede strikt monotone Abbildung ist injektiv. Und es gibt auch jede Menge Lemmas, mit denen man zeigen kann, dass Abbildungen monoton sind. Zum Beispiel:\n\n§2  – die Summe zweier strikt monotoner Abbildungen ist wieder strikt monoton\n\n§3 – für ungerades §4 ist §5 strikt monoton\n\nWollen wir es damit einmal versuchen?",
+ "**Du**: Hmm, das ist etwas schwieriger…\n\n**Robo**: Ich habe gerade auch keine gute Idee.\n\nDa hört ihr jemanden aus der Menge flüstern: §0 …\n\n**Robo**: Ah, ja. Es gibt da dieses Lemma §1: jede strikt monotone Abbildung ist injektiv. Und es gibt auch jede Menge Lemmas, mit denen man zeigen kann, dass Abbildungen monoton sind. Zum Beispiel:\n\n- §2 – die Summe zweier strikt monotoner Abbildungen ist wieder strikt monoton\n- §3 – für ungerades §4 ist §5 strikt monoton\n\nIch schlage vor, du fängst mal mit §1 an!",
  "§0 is trivial": "**Du**: §0. Ist das nicht eine Trivialität? Warte mal!",
  "§0 is the “subset” consisting of *all* elements of type §1.\n\nWith §2, you convert an equation of the form §3 into the\nstatement §4.":
  "§0 ist die „Teil“menge, die aus *allen* Elementen vom Typ §1 besteht.\n\nMit §2 überführst du eine Gleichung der Form §3 in die Aussage §4.",
@@ -60,7 +60,6 @@
  "§0 ist die logische Negation von §1.\nSie ist intern als §2 definiert, wie du mit §3 leicht prüfen kannst. \nDaher kannst du eine Annahme der Form §7 mit §8 auf das Beweisziel §9 anwenden.\n\nAndere nützliche Taktiken sind:\n* §4\n* §5\n* §6",
  "§0 is the filter of neighborhoods of §1 inside the set §2:\nit consists of all sets that contain the intersection of s and a neighborhood of a.\n\nTwo special cases:\n\n* §3 is short for §4: the points near §5 that are\n  *greater* than x\n* §6 is short for §7: the points near x that are *not equal*\n  to x":
  "§1 ist der Filter der Umgebungen von §1 in §2.",
- "§0 is the exponential function §1.": "§0 ist das geschlossene Intervall §1.",
  "§0 is the empty subset.\nIn the Formaloverse §1 is something different than §2\n– one is a subset of ℕ, the other is a subset of ℝ!\n\nWith §3 you translate the equation §4 into the\nstatement §5.\n\n§6 is written as §7.":
  "§0 ist die leere Teilmenge.\nIm Formaloversum ist also §1 etwas anderes als §2 – das eine ist eine Teilmenge von ℕ, das andere eine Teilmenge von ℝ!\n\nMit §3 überführst du eine Gleichung der Form §4 in die Aussage §5.\n\nDu schreibst §6 als §7.",
  "§0 is the closed interval §1.": "§0 ist das abgeschlossene Intervall §1.",
@@ -185,6 +184,8 @@
  "**Du**:  Ich rate einfach mal … §5 bedeutet doch bestimmt, dass §3 eine obere Schranke von §0 ist.  Und §10 bedeutet, dass §0 „bounded above“, also von oben beschränkt ist.  Richtig?\n\n**Robo**:  Ja, richtig. Wir müssen vermutlich einfach noch einmal explizit sagen, dass §11 die gesuchte obere Schranke ist.",
  "[Hint umu4r] The grand plan is now to show that on the one hand, §0 is in the shade, and on the other hand, s is in the sun.\nWe start with the shade.  By our assumption §1, it suffices to show that s sits strictly between §2 and §3.\nProceed as follows:\n- §4 in view of §5, and in fact\n- §6.\n- §7, and a fortiori\n- §8\n":
  "**Robo**:  Prima!\nIch glaube, wir können jetzt einerseits zeigen, dass §0 im Schatten liegt, und andererseits dass §0 in der Sonne liegt.\nDas wird unser Widerspruch.\n\nWir fangen mit dem Schatten an.  Wegen §1 reicht es dazu ja zu zeigen, dass §0 echt zwischen §2 und §3 liegt.\nIch würde wie folgt vorgehen:\n- §4 wegen §5, und sogar:\n- §6\n- §7, also erst recht:\n- §8\nAlles klar?\n\n**Du**: Ich kanns ja mal versuchen.\n",
+ "[Hint u9e76] Now §0 is about a map §1.":
+ "**Robo**:  Jetzt ist §0 eine Aussage über eine Abbildung §1.",
  "[Hint u6qjy] Start with §0.": "**Robo**:  Ich würde wieder mit §0 anfangen.",
  "[Hint th0l6] Now construct the new prime.\nConsider the finite set §0,\ndefine the product of all of these,\nthen consider a “new prime” given by that product plus one.":
  "**Du**: Jetzt definiere ich mir also eine neue Primzahl?\n\n**Robo**:  Genau.  Führ hier am besten ein paar Namen ein – einen Namen für die endliche Menge §0, dann einen Namen für das Produkt über alle (Prim-)Zahlen darin, und dann einen Namen für die um eins größere „neue Primzahl“.",
@@ -225,6 +226,8 @@
  "**Robo**: Vertausch erst einmal mit §0 die beiden Seiten der Gleichung.",
  "[Hint rhhe1] Try to §0 with §1 at §2.":
  "**Robo**: Dieser letzte Schritt ist §0. Das ginge natürlich auch alles mit §1, wenn wir gerade nicht so viel Spaß am Spielen hätten.**Robo**: Dieser letzte Schritt ist §0. Das ginge natürlich auch alles mit §1, wenn wir gerade nicht so viele Spaß am Spielen hätten.",
+ "[Hint ragzs] Surjective means: every map §0 has a preimage.\nStart with §1.":
+ "**Du**:  Surjektiv heißt, jede Abbildung §0 hat ein Urbild. Also fange ich mal mit §1 an.",
  "[Hint r7n4x] Remember §0": "**Robo**:  Erinner dich an §0!",
  "[Hint qmdrx] Remember §0":
  "**Robo**: Vertausch erst einmal mit §0 die beiden Seiten der Gleichung.",
@@ -245,6 +248,8 @@
  "[Hint n5hjb] Try §0.":
  "**Robo**: Am besten machst du auch noch §0, damit du verstehst, was los ist.",
  "[Hint mwqb] Remember §0": "**Robo**:  Erinner dich an §0.",
+ "[Hint mr4el] Use §0 in combination with §1.":
+ "**Robo**:  Irgendeine Kombination von §0 und §1 sollte das jetzt zu Ende bringen.",
  "[Hint mnq1z] Great. Now show that, on the other hand, by construction, no prime can divide the “new prime”.":
  "**Du**:  Das hat ja immerhin geklappt.  Als zweiten Schritt formuliere ich also jetzt aus, dass die „neue Primzahl“ andererseits genau so konstruiert ist, dass keine Primzahl sie teilen kann.",
  "[Hint mhjv] Try §0":
@@ -253,6 +258,8 @@
  "**Du**:  Oh, was ist das denn jetzt?  Kannst du mit diesen Symbolen etwas anfangen?\n\n**Robo**:  Glaub schon.  Zunächst einmal ist §0 das offene Intervall zwischen §1 und §2, also §3.\n\nUnd §4 ist der Nachbarschaftsfilter der §5.\n\n**Du**:  Langsam.  Nachtkaffeefilter???\n\n**Robo**:  Nach-Bar-Schafts-Filter.  Aber egal.  Wenn dir Filter nichts sagen: es ist die Menge aller Nachbarschaften von §5.\n\n**Du**:  Du meinst: aller Umgebungen von §5, im topologischen Sinne?\n\n**Robo**:  Ja.  Die Menge aller Mengen, die eine offene Teilmenge um §5 enthalten.\n\n**Du**: Puhhh … Darf ich das §7en?\n\n**Robo**:  Kannst du gern probieren.  Aber da das Intervall, um das es hier geht, selbst offen ist, sollte im Zweifelsfall §8 weiterhelfen. ",
  "[Hint mcvid] Establish that §0 is in the shade, and that §1.":
  "**Robo**:  Bevor du jetzt weitermachst, würde ich erst einmal ein paar relativ offensichtliche Dinge festhalten:\nErstens, §0 ist ein Schattenpunkt. Und zweitens:  §1.",
+ "[Hint mc68k] The surjectivity of §0 gives preimages of *subsets* of\n§1. Introduce a name for the subset corresponding to §2 with §3.":
+ "**Robo**:  Die Surjektivität von §0 liefert dir Urbilder von *Teilmengen* von §1. Vielleicht sollten wir mit §3 der Teilmenge, die §2 entspricht, einen Namen geben?",
  "[Hint ltssup] Looks good.  Now unfold §0 in §1.":
  "**Robo**:  Das sieht gut aus.\nVermutlich musst du nur noch die Definition von §0 in §1 aufdröseln.\nUnd vergiss nicht, dass wir immer noch einen großen Vorrat an Kaffee haben.",
  "[Hint lt] Try to use the theorem §0 to discuss relations between §1 and §2\n§3\n":
@@ -267,10 +274,14 @@
  "**Robo**: §0 ist per Definition §1. §2 würde dieses Lemma auch kennen, aber mach das hier mal direkt mit §3.",
  "[Hint kqwz] prove §0":
  "**Robo**: Genau. Jetzt kannst du nämlich §0 schreiben – zwei Summen sind insbesondere dann gleich, wenn über dieselbe Indexmenge summiert wird und auch die Ausdrücke, über die summiert wird, übereinstimmen.",
+ "[Hint kq7tw] Use §0 in combination with §1 and §2.":
+ "**Robo**:  Irgendeine Kombination von §0, §1 und §2 sollte das jetzt zu Ende bringen.",
  "[Hint k7r2d] First, establish that, like any natural number greater than one,\nthe “new prime” must have a prime factor.":
  "**Robo**:  Ich würd jetzt als Erstes mal festhalten, dass unsere „neue Primzahl“, wie jede natürliche Zahl größer als eins, einen Primfaktor haben muss.",
  "[Hint k3t9w] Two goals are left: the set §0 is closed,\nand the supremum lies in the closure of §1.":
  "**Robo**:  Jetzt bleiben zwei Ziele:  §0 ist abgeschlossen, und das Supremum liegt im Abschluss von §1.",
+ "[Hint jx4gv] Consider the set §0.":
+ "**Robo**: Das wird wohl die Menge §0 sein, oder?",
  "[Hint jrxb] Try §0":
  "**Robo**: Am besten machst du auch noch §0, damit du verstehst, was los ist.",
  "[Hint ivIoo] One version of intermediate value theorem is §0,\nwhich says\n§1\nSuggestion:  state this inclusion with §2, use theorem to prove it,\nthen see what you can do with it.":
@@ -318,6 +329,8 @@
  "**Robo**:  Das hatten wir uns auch extra vorhin überlegt: §0.",
  "[Hint dkmw] Remind of previous result":
  "**Du**: Und das war ein Resultat, welches wir auf dem Weg gefunden haben.",
+ "[Hint d92p1] Use §0 now? First translate with\n§1.":
+ "**Du**: Also hier jetzt §0 verwenden?\n\n**Robo**: Erst übersetzen, mit §1.",
  "[Hint cssuple] The supremum is the *least* upper bound. New theorem: §0":
  "**Robo**:  Ich vermute, hier müssen wir die andere Eigenschaft des Supremums benutzen.  Es ist ja nicht einfach irgendeine obere Schranke, sondern die *kleinste* solche Schranke.  Diese Eigenschaft wird hier §0 genannt.",
  "[Hint cssupcl] §0 is a set that is bounded above, and on which §1 only takes values at most §2.\nNeed to show that f is also at most c at §3.\nUse new theorem §4. Formulate this separately with §5:\n§6":
@@ -346,6 +359,8 @@
  "**Robo**:  Ah.  Auch keine schlechte Idee.  Dann würde ich jetzt aber trotzdem als Nächstes §0 mit §1 einführen.",
  "[Hint 9al6z] §0 upgrades §1 to a statement about the closure.":
  "**Robo**: Jetzt könntest du zum Beispiel §0 anwenden.",
+ "[Hint 91b19] Changing §0 to §1 is not necessary here.\nEither way, it will help to establish that §2.":
+ "**Robo**:  Glaub nicht, dass es nötig war, §0 durch §1 auszudrücken. So oder so hilft es vermutlich, wenn du einmal §0 festhältst.",
  "[Hint 8riva] Better use §0":
  "**Robo**: Vertausch erst einmal mit §0 die beiden Seiten der Gleichung.",
  "[Hint 815af] You need to distinguish cases.":
@@ -458,8 +473,6 @@
  "**Robo**:  Denk daran, dass wir schon §0 bewiesen hatten.",
  "Use §0 as goal is in assumptions":
  "**Robo**: Ist doch genau wie eben: die Aussage, die zu beweisen ist, gehört selbst zu den Annahmen. Also wird §0 auch wieder funktionieren.",
- "Use §0 as e.g. §1":
- "**Du**: Also hier jetzt §0 verwenden?\n\n**Robo**: Vermutlich, zum Beispiel mit §1.",
  "Use §0 and the lemma §1.\nFor the latter, given §2 it concludes from the assumption §3 that §4":
  "**Du**: §0?\n\n**Robo**:  Das könnte funktionieren. Und wahrscheinlich wirst du das Lemma §1 brauchen. Für §2 zieht es aus der Annahme §3 den Schluss §4.",
  "Use §0 again": "**Robo**:  Und jetzt wieder §0.",
@@ -511,8 +524,7 @@
  "**Robo**: Du könntest mit §0 anfangen, oder du fängst an mit §1 und schaust dann, ob dich §2 weiterbringt.",
  "Try §0 with §1":
  "**Robo**: Vergiss aber nicht, dass §0 die Annahme §1 explizit braucht!",
- "Try §0 with a number and then §1. You can not use §2\ndirectly, as §3 cannot be applied inside of quantors. Try §4 with a number.":
- "**Robo**: Jetzt setzt du mit §0 eine Zahl ein, und danach hilft vermutlich das Lemma §1.\n\n**Du**: Könnte ich jetzt schon §2 anwenden?\n\n**Robo**: Nein, §3 kann nicht innerhalb von Quantoren umschreiben.\n\n**Du**: Aber wie würde ich das machen?\n\n**Robo**: Zeig ich dir später, nicht hier vor großem Publikum. Ich würde jetzt lieber mit §4 eine richtige Zahl angeben, und danach umschreiben.",
+ "Try §0 with a number.": "**Robo**: Jetzt setzt du mit §0 eine Zahl ein.",
  "Try §0 which states\n§1\n":
  "**Robo**:  Super.  Jetzt also zur Eindeutigkeit.  Ich glaube, da könnte das Lemma §0 helfen:\n\n§1\n",
  "Try §0 via §1":
@@ -529,8 +541,6 @@
  "**Robo**: Jetzt hast du §0 zur Verfügung, um das if-then-else zu reduzieren.",
  "Try §0 to focus on position §1.":
  "**Du**: Und jetzt?\n\n**Robo**: Mit §0 könntest du dich auf den Eintrag der Matrix an der Stelle §1 konzentrieren.",
- "Try §0 to fix skewed order":
- "**Du**: Hmm, jetzt ist das erstmal verdreht.\n\n**Robo**: Erinnere dich an §0!\n\n**Du**: Richtig, das brauchten wir ja schon bei diesem wilden Typen mit seinen Förderbändern.",
  "Try §0 to construct §1, Try §2 and §3":
  "**Du**:  Bei §0 konstruiere ich mir zunächst das Element §1, das ich verwenden möchte …\n\n**Robo**: … und dann wendest du §2 und §3 an.  Genau.",
  "Try §0 to approach injectivity §1":
@@ -891,7 +901,6 @@
  "**Robo**: Sehr gut.  Jetzt kannst du nämlich §0 anwenden.",
  "Now you have two goals.":
  "**Robo**: Schau mal, das ist Zauberpapier.\n  Jetzt haben wir auf einmal zwei Beweisziele.\n  Ich glaube, du weißt schon, wie man die jeweils erreicht.\n  Die Ziele stehen ja jeweils in den *Annahmen*.",
- "Now you can apply §0": "**Robo**: Gute Wahl! Jetzt kannst du §0 verwenden.",
  "Now try out §0": "**Robo**:  Gut.  Und jetzt §0.",
  "Now there is goal §0. This goal is part of the assumption":
  "**Robo**: Annahme: §0. Ziel: §0. Erinnerst du dich noch an `assumption`?",
@@ -1222,10 +1231,11 @@
  "**Lina**:  Genug von §0, jetzt bin ich wieder an der Reihe.",
  "Intro Cartan":
  "Ihr seid neben einem großen Zelt gelandet.\nVielleicht ein Zirkuszelt? Drinnen ist es recht dunkel.\nNur eine Bühne ist hell erleuchtet.\nDarauf steht ein Herr, der wie eine Mischung aus Professor und Magier aussieht, hält einen Monolog und führt anscheinend irgendetwas vor.\n\nIm Halbdunkel vor der Bühne stehen Stühle in langen Reihen.\nIhr habt das Zelt offenbar direkt an einem Ende der ersten Reihe betreten.\nDas andere Ende könnt ihr gar nicht erkennen, so lang ist die Reihe.\nUnd dahinter kommen viele weitere Reihen – auch in diese Richtung könnt ihr kein Ende erkennen.\nAber alle Sitze sind leer.\n\nIhr setzt auch also irgendwo in die erste Reihe, seht zur Bühne und spitzt die Ohren.",
- "Intro Cantor L11: Show that set of mapping §0 is uncountable":
+ "Intro Cantor L12: Show that set of mapping §0 is uncountable":
  "**Cantor**:  Einfacher?  Weiß nicht.  Aber eleganter!\n\nEr macht drei Saltos rückwärts und kommt dann mit einem weiteren Zettel für euch zurück.\n\n**Cantor**:  Schaut mal!  Jetzt könnt ihr mit demselben Argument zeigen, dass die Menge der Folgen natürlicher Zahlen, also die Menge der Abbildungen §0, überabzählbar ist!\n\nUnd dann im Flüsterton:\n\n**Cantor**:  Es gibt in diesem Zelt überabzählbar viele Plätze!",
- "Intro Cantor L10: Show that there are no surjective mappings §0 by interpreting\n§1 as §2. Sub set §3 can be seen as §4, which casts §5 on statement §6":
- "**Cantor**: Und jetzt nehmt ihr dieses schöne Diagonalargument und zeigt noch einmal, dass es keine surjektiven Abbildungen §0 gibt! Ihr müsst nur §1 auffassen als §2!\n\n**Du**: Was?\n\n**Robo**:  Eine Teilmenge §3 kann man mit der Abbildung §4 identifizieren, die §5 auf die Aussage §6 wirft. Für Formalosophen ist das dasselbe.",
+ "Intro Cantor L11": "**Cantor**:  Jetzt alles klar?",
+ "Intro Cantor L10: Use the diagonal argument to show once more that there are no\nsurjective mappings §0, by interpreting §1 as §2: a subset §3\ncan be identified with the map A → Prop sending §4 to §5. Here is an intermediate step.":
+ "**Cantor**: Und jetzt nehmt ihr dieses schöne Diagonalargument und zeigt noch einmal, dass es keine surjektiven Abbildungen §0 gibt! Ihr müsst nur §1 auffassen als §2!\n\n**Du**: Was?\n\n**Robo**:  Eine Teilmenge §3 kann man mit der Abbildung §2 identifizieren, die §4 auf die Aussage §5 wirft.\n\n**Cantor**:  Exaktemente!  Hier, ich gebe euch noch einen Zwischenschritt.",
  "Intro Cantor L09 - 2":
  "**Cantor**:  Passt auf!  Alles wird klar.  Hier ist der Schlüssel! Ihr müsst die Aussage von eben nur ein bisschen umformulieren.\n\nEr wirft euch einen neuen Zettel zu.",
  "Intro Cantor L08: Mapping defined on product §0 with diagonal":
@@ -1339,8 +1349,8 @@
  "**Du**:  Hier ist jetzt zu zeigen, dass §0 dasselbe ist wie zweimal die Anzahl der geraden Zahlen in §1.  Richtig?\n\n**Robo**:  Richtig.\n\n**Du**:  Und das ist so, weil … der Ausdruck in der Summe für ungerade §2 verschwindet, und für gerade §3 gleich §4 ist. Mmmm …\n\n**Robo**:  Mach doch wieder mit §5 ein paar Zwischenschritte.\nZuerst willst du die Summe auf die Menge der geraden Indizes einschränken, also auf:\n§6\nUnd danach willst du vermutlich\n§7\nals Zwischenschritt verwenden.",
  "Goal is in assumptions":
  "**Du**: Ah, und jetzt ist das Beweisziel in den Annahmen.",
- "Go back, keep §0 and try §1":
- "**Robo**: Dieser Lösungsweg scheint mir etwas zu schwierig.\n  Ich würde nochmal zurückgehen und §0 behalten, damit du schlussendlich §1 benutzen kannst.",
+ "Go back, keep §0.":
+ "**Robo**: Dieser Lösungsweg scheint mir etwas zu schwierig.\nIch würde nochmal zurückgehen und §0 behalten.",
  "Given assumptions that §0 and §1 are true, prove that 'A and B' is true.\nYou cannot just try §2. Use §3 to divide goal into two. Remind that the tactic\nis not called §4. Try §5":
  "**Du**: Also, wir haben zwei Annahmen: §0 gilt, und §1 gilt auch. Und beweisen sollen wir dass „§0 und §1“ gilt. Ich glaube, diese Formalospinner treiben mich noch in den Wahnsinn.\n\n**Robo**: Ganz ruhig.  Du musst das Beweisziel einfach in zwei Teile zerlegen. Probier mal §3.\n\n**Du**: Du meinst wohl §4??\n\n**Robo**: Nein, §5. Ich weiß, das ist verwirrend, aber die nennen das hier so.",
  "For §0, §1 means that §2 is contained in §3.\n\nWith §4, you can rewrite §5 as §6.\n\nIf §7 is the proof goal, you can also directly use §8\nto select an element §9 with §10 (and then show §11).\n\nIf §12 is an assumption and an element §13 with §14 is given,\nyou can use §15 to obtain the statement §16.\n\nYou write §17 as §18.":
@@ -1715,10 +1725,12 @@
  "Ihr bekommt eine große Runde Applaus.\n\nDanach werdet ihr verabschiedet.\nFür den Rückweg könnt ihr leider keine Transportkapsel benutzen.\nDie funktionieren nämlich nur in eine Richtung.\nZurück zum Raumschiff geht es also zu Fuß:\nerst die Treppen runter, dann draußen vom Bürohaus zum Schlafturm, und schließlich mit einem ganz gewöhnlichen Fahrstuhl nach oben.",
  "Conclusion Cia L01":
  "**Du**: Das war ja nun nicht so schwer …  Wer die wohl gesendet hat?  Und warum?\n\n**Robo**:  Das war sicher eine Nachricht von Ritha …\n\nRobo schaut in die Ferne.\n\n**Robo**:  Ich glaube, sie wollte uns ermuntern, weiter zu fliegen.\n\n**Du**: Aber wohin?\n\n**Robo**:  Oh, schau mal, noch eine Nachricht:\n\n*Liebe Erdwesen,*\n\n*es war uns ein Vergnügen, euch kennenzulernen! Es tut uns aufrichtig leid, dass ihr euch in unser Formaloversum verirrt habt und nicht wieder nach Hause findet.  Aber wir haben noch eine gute Nachricht: Ihr seid nicht die einzigen! Fliegt nur rasch weiter zum Planeten Zulip. Dort werdet ihr viele weitere Erdwesen finden, die sich ins Formaloversum verirrt haben. Zulip ist groß, gewiss werdet auch ihr dort ein neues Zuhause finden.  Hier die Koordinaten:*\n\n[248-4804-180 | 844-1001-553](https://leanprover.zulipchat.com/#narrow/channel/113489-new-members/)\n\n*Mit den aufrichtigsten Grüßen*\n\n*– Eure Formalosophen*\n\n**Robo**:  Na dann – los!\n\n[Nicht wundern:  Wenn ihr den Koordinaten folgt, beschleunigt das Raumschiff auf Überlichtgeschwindigkeit und ihr verliert vorübergehend den Kontakt zum Server. Das macht aber nichts.  Ihr werdet sicher auf Zulip ankommen.]",
- "Conclusion Cantor L11":
+ "Conclusion Cantor L12":
  "**Robo**:  Vielen Dank für die Vorstellung!\n\n**Du**:  Aber schade, dass es so wenige Zuschauer gibt!\n\n**Cantor**:  Zauberei ist eben nicht für jedermann.  Gute Weiterreise!",
- "Conclusion Cantor L10":
+ "Conclusion Cantor L11":
  "**Du**:  Ich weiß nicht, ob das wirklich einfacher war …",
+ "Conclusion Cantor L10: We will surely need this in a moment. I'll save it as\n§0.":
+ "**Robo**:  Das brauchen wir bestimmt gleich.  Ich speicher das mal als §0.",
  "Conclusion Cantor L09 - 2": "**Cantor**:  Bravo!",
  "Conclusion Cantor L08":
  "**Cantor**:  Sehr schön!\n\nEr klatscht.\n\n**Du**:  Also ich verstehe gerade gar nichts mehr.",

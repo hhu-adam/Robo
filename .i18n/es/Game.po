@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Game v4.31.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-16\n"
+"POT-Creation-Date: 2026-12-02\n"
 "PO-Revision-Date: 2026-07-13 16:00+0200\n"
 "Last-Translator: \n"
 "Language-Team: none\n"
@@ -13,15 +13,15 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Generator: Claude Code (pretraducción)\n"
 
-#: GameServer/RpcHandlers.lean:169
+#: GameServer/RpcHandlers.lean:33
 msgid "level completed! 🎉"
 msgstr "– ¡Problema resuelto! –"
 
-#: GameServer/RpcHandlers.lean:177
+#: GameServer/RpcHandlers.lean:41
 msgid "level completed with warnings… 🎭"
 msgstr "– ¡Problema resuelto! Pero no del todo como estaba previsto … –"
 
-#: GameServer/RpcHandlers.lean:190
+#: GameServer/RpcHandlers.lean:54
 msgid "intermediate goal solved! 🎉"
 msgstr "– ¡Objetivo intermedio conseguido! –"
 
@@ -4471,47 +4471,25 @@ msgid "Remind about §0"
 msgstr "**Tú**: Vaya. Un §0 a la izquierda del todo. Qué sorpresa …"
 
 #. §0: `Odd`
-#. §1: `not_odd_iff_even`
 #: Game/Levels/Quantus/L09_PushNeg.lean:27
-#: Game/Levels/Quantus/L09_PushNeg.lean:38
-msgid "Go back, keep §0 and try §1"
+#, fuzzy
+msgid "Go back, keep §0."
 msgstr ""
 "**Glifo**: Este camino me parece un poco demasiado complicado.\n"
-"  Yo volvería atrás y conservaría §0, para que al final puedas usar §1."
+"Yo volvería atrás y conservaría §0."
 
 #. §0: `use`
-#. §1: `not_odd_iff_even`
-#. §2: `not_odd_iff_even`
-#. §3: `rw`
-#. §4: `use`
-#: Game/Levels/Quantus/L09_PushNeg.lean:53
-msgid ""
-"Try §0 with a number and then §1. You can not use §2\n"
-"directly, as §3 cannot be applied inside of quantors. Try §4 with a number."
-msgstr ""
-"**Glifo**: Ahora introduces un número con §0, y después probablemente te ayude el lema §1.\n"
-"\n"
-"**Tú**: ¿Podría aplicar ya §2?\n"
-"\n"
-"**Glifo**: No, §3 no puede reescribir dentro de cuantificadores.\n"
-"\n"
-"**Tú**: ¿Y cómo lo haría entonces?\n"
-"\n"
-"**Glifo**: Te lo enseño más tarde, no aquí con público. Yo ahora preferiría dar un número concreto con §4, y reescribiría después."
-
-#. §0: `not_odd_iff_even`
-#: Game/Levels/Quantus/L09_PushNeg.lean:58
-#: Game/Levels/Quantus/L09_PushNeg.lean:62
-#: Game/Levels/Quantus/L09_PushNeg.lean:65
-msgid "Now you can apply §0"
-msgstr "**Glifo**: ¡Buena elección! Ahora ya puedes usar §0."
+#: Game/Levels/Quantus/L09_PushNeg.lean:30
+#, fuzzy
+msgid "Try §0 with a number."
+msgstr "**Glifo**: Ahora introduces un número con §0."
 
 #. §0: `push Not`
-#: Game/Levels/Quantus/L09_PushNeg.lean:74
+#: Game/Levels/Quantus/L09_PushNeg.lean:39
 msgid "[Doc.Theorem] can use §0 instead"
 msgstr "En lugar de este teorema puedes usar §0."
 
-#: Game/Levels/Quantus/L09_PushNeg.lean:97
+#: Game/Levels/Quantus/L09_PushNeg.lean:62
 msgid "Conclusion Quantus L09"
 msgstr ""
 "Las formalósofas están entusiasmadas. Cuando se apagan los aplausos, esta vez eres tú quien tiene una pregunta.\n"
@@ -5861,48 +5839,114 @@ msgstr ""
 #. §1: `Set A`
 #. §2: `A → Prop`
 #. §3: `S : Set A`
-#. §4: `A → Prop`
-#. §5: `a : A`
-#. §6: `a ∈ S`
-#: Game/Levels/Cantor/L10_CantorPowerset.lean:23
+#. §4: `a : A`
+#. §5: `a ∈ S`
+#: Game/Levels/Cantor/L10_SurjectiveMem.lean:28
+#, fuzzy
 msgid ""
-"Intro Cantor L10: Show that there are no surjective mappings §0 by interpreting\n"
-"§1 as §2. Sub set §3 can be seen as §4, which casts §5 on statement §6"
+"Intro Cantor L10: Use the diagonal argument to show once more that there are no\n"
+"surjective mappings §0, by interpreting §1 as §2: a subset §3\n"
+"can be identified with the map A → Prop sending §4 to §5. Here is an intermediate step."
 msgstr ""
 "**Cantor**: ¡Y ahora coged este precioso argumento diagonal y demostrad otra vez que no existen aplicaciones sobreyectivas §0! ¡Solo tenéis que interpretar §1 como §2!\n"
 "\n"
 "**Tú**: ¿Qué?\n"
 "\n"
-"**Glifo**: Un subconjunto §3 se puede identificar con la aplicación §4 que lleva §5 al enunciado §6. Para los formalósofos es lo mismo."
+"**Glifo**: Un subconjunto §3 se puede identificar con la aplicación §2 que lleva §4 al enunciado §5.\n"
+"\n"
+"**Cantor**: ¡Exactamente! Tomad, os doy además un paso intermedio."
 
-#: Game/Levels/Cantor/L10_CantorPowerset.lean:31
-msgid "Conclusion Cantor L10"
+#. §0: `p : A → Prop`
+#. §1: `intro`
+#: Game/Levels/Cantor/L10_SurjectiveMem.lean:40
+#, fuzzy
+msgid ""
+"[Hint ragzs] Surjective means: every map §0 has a preimage.\n"
+"Start with §1."
+msgstr "**Tú**: Sobreyectiva significa que toda aplicación §0 tiene una preimagen. Así que empiezo con §1."
+
+#. §0: `«{f}»`
+#. §1: `«{A}»`
+#. §2: `«{p}»`
+#. §3: `let`
+#: Game/Levels/Cantor/L10_SurjectiveMem.lean:47
+#, fuzzy
+msgid ""
+"[Hint mc68k] The surjectivity of §0 gives preimages of *subsets* of\n"
+"§1. Introduce a name for the subset corresponding to §2 with §3."
+msgstr "**Glifo**: La sobreyectividad de §0 te da preimágenes de *subconjuntos* de §1. ¿Quizá deberíamos usar §3 para darle un nombre al subconjunto que corresponde a §2?"
+
+#. §0: `{ x | «{p}» x }`
+#: Game/Levels/Cantor/L10_SurjectiveMem.lean:52
+#, fuzzy
+msgid "[Hint jx4gv] Consider the set §0."
+msgstr "**Glifo**: Será el conjunto §0, ¿no?"
+
+#. §0: `simp`
+#. §1: `«{ha}»`
+#: Game/Levels/Cantor/L10_SurjectiveMem.lean:60
+#, fuzzy
+msgid "[Hint mr4el] Use §0 in combination with §1."
+msgstr "**Glifo**: Alguna combinación de §0 y §1 debería terminar esto ahora."
+
+#. §0: `simp`
+#. §1: `«{S}»`
+#. §2: `«{ha}»`
+#: Game/Levels/Cantor/L10_SurjectiveMem.lean:69
+#, fuzzy
+msgid "[Hint kq7tw] Use §0 in combination with §1 and §2."
+msgstr "**Glifo**: Alguna combinación de §0, §1 y §2 debería terminar esto ahora."
+
+#. §0: `surjective_mem_of_surjective`
+#: Game/Levels/Cantor/L10_SurjectiveMem.lean:77
+#, fuzzy
+msgid ""
+"Conclusion Cantor L10: We will surely need this in a moment. I'll save it as\n"
+"§0."
+msgstr "**Glifo**: Seguro que esto lo necesitamos enseguida. Lo guardo como §0."
+
+#: Game/Levels/Cantor/L11_CantorPowerset.lean:12
+#, fuzzy
+msgid "Intro Cantor L11"
+msgstr "**Cantor**: ¿Ahora está todo claro?"
+
+#: Game/Levels/Cantor/L11_CantorPowerset.lean:19
+msgid "Conclusion Cantor L11"
 msgstr "**Tú**: No sé si esto ha sido realmente más fácil…"
 
 #. §0: `cantor_diagonal`
-#. §1: `apply cantor_diagonal at «{hf}»`
-#: Game/Levels/Cantor/L10_CantorPowerset.lean:46
-#: Game/Levels/Cantor/L10_CantorPowerset.lean:57
-msgid "Use §0 as e.g. §1"
+#. §1: `surjective_mem_of_surjective`
+#: Game/Levels/Cantor/L11_CantorPowerset.lean:35
+#, fuzzy
+msgid ""
+"[Hint d92p1] Use §0 now? First translate with\n"
+"§1."
 msgstr ""
-"**Tú**: Entonces, ¿aquí hay que usar §0?\n"
+"**Tú**: Entonces, ¿aquí hay que usar ahora §0?\n"
 "\n"
-"**Glifo**: Probablemente. Por ejemplo, con §1."
+"**Glifo**: Primero hay que traducir, con §1."
 
 #. §0: `cantor_diagonal`
-#: Game/Levels/Cantor/L10_CantorPowerset.lean:65
-#: Game/Levels/Cantor/L10_CantorPowerset.lean:72
+#: Game/Levels/Cantor/L11_CantorPowerset.lean:44
+#: Game/Levels/Cantor/L11_CantorPowerset.lean:51
 msgid "[Hint mhjv] Try §0"
 msgstr "**Cantor**: ¡No, no! ¡Queríamos usar mi precioso teorema §0!"
 
+#. §0: `«{hf}»`
+#. §1: `«{A}» → «{A}» → Prop`
+#: Game/Levels/Cantor/L11_CantorPowerset.lean:56
+#, fuzzy
+msgid "[Hint u9e76] Now §0 is about a map §1."
+msgstr "**Glifo**: Ahora §0 es un enunciado sobre una aplicación §1."
+
 #. §0: `¬ .`
-#: Game/Levels/Cantor/L10_CantorPowerset.lean:79
+#: Game/Levels/Cantor/L11_CantorPowerset.lean:62
 msgid "Does §0 have no fixed points?"
 msgstr "**Cantor**: ¿No habíais pensado ya que §0 no tiene puntos fijos?"
 
 #. §0: `ℕ → ℕ`
-#: Game/Levels/Cantor/L11_SequenceUncountable.lean:25
-msgid "Intro Cantor L11: Show that set of mapping §0 is uncountable"
+#: Game/Levels/Cantor/L12_SequenceUncountable.lean:25
+msgid "Intro Cantor L12: Show that set of mapping §0 is uncountable"
 msgstr ""
 "**Cantor**: ¿Más fácil? No lo sé. ¡Pero más elegante!\n"
 "\n"
@@ -5914,8 +5958,8 @@ msgstr ""
 "\n"
 "**Cantor**: ¡En esta carpa hay una cantidad no numerable de asientos!"
 
-#: Game/Levels/Cantor/L11_SequenceUncountable.lean:36
-msgid "Conclusion Cantor L11"
+#: Game/Levels/Cantor/L12_SequenceUncountable.lean:36
+msgid "Conclusion Cantor L12"
 msgstr ""
 "**Glifo**: ¡Muchas gracias por la función!\n"
 "\n"
@@ -5925,18 +5969,18 @@ msgstr ""
 
 #. §0: `n ↦ n + 1`
 #. §1: `succ`
-#: Game/Levels/Cantor/L11_SequenceUncountable.lean:52
+#: Game/Levels/Cantor/L12_SequenceUncountable.lean:52
 msgid "The name of mapping §0 is §1"
 msgstr ""
 "**Tú**: ¿Cómo se llamaba la aplicación §0?\n"
 "\n"
 "**Glifo**: §1"
 
-#: Game/Levels/Cantor.lean:19
+#: Game/Levels/Cantor.lean:20
 msgid "Cantor"
 msgstr "Cantor"
 
-#: Game/Levels/Cantor.lean:39
+#: Game/Levels/Cantor.lean:40
 msgid "Intro Cantor"
 msgstr ""
 "Habéis aterrizado junto a una gran carpa.\n"
@@ -6216,7 +6260,7 @@ msgstr ""
 #. §2: `j ≠ «{i}»`
 #. §3: `j = «{i}»`
 #. §4: `have h : {«{i}»} ⊆ univ`
-#: Game/Levels/Robotswana/L05_EBasisDiagSum.lean:94
+#: Game/Levels/Robotswana/L05_EBasisDiagSum.lean:95
 msgid "Explain §0 and values of §1 for all §2 i.e. §3. Try §4"
 msgstr ""
 "**Tú**: Aquí §0 era la matriz identidad, ¿verdad?\n"
@@ -6228,25 +6272,25 @@ msgstr ""
 "**Glifo**: ¿Tú crees? Déjame pensar… ¿Puedes demostrar primero §4?"
 
 #. §0: `sum_subset`
-#: Game/Levels/Robotswana/L05_EBasisDiagSum.lean:98
+#: Game/Levels/Robotswana/L05_EBasisDiagSum.lean:99
 msgid "Now §0 can be applied"
 msgstr "**Glifo**: Muy bien. Ahora sí que puedes aplicar §0."
 
 #. §0: `1 «{i}» «{i}»`
 #. §1: `1 • _`
-#: Game/Levels/Robotswana/L05_EBasisDiagSum.lean:102
+#: Game/Levels/Robotswana/L05_EBasisDiagSum.lean:103
 msgid "Explain simplification of §0 and §1"
 msgstr "**Tú**: ¡Gracias, eso ayuda! Este paso debería ser fácil: una suma sobre un único elemento; donde §0 vuelve a ser uno, ¡y §1 también se simplifica!"
 
 #. §0: `simp`
-#: Game/Levels/Robotswana/L05_EBasisDiagSum.lean:104
+#: Game/Levels/Robotswana/L05_EBasisDiagSum.lean:105
 msgid "§0 is always available"
 msgstr "**Glifo**: Siempre puedes probar con §0…"
 
 #. §0: `«{h₂}»`
 #. §1: `«{i}» ≠ «{x}»`
 #. §2: `have h₃ : «{i}» ≠ «{x}»`
-#: Game/Levels/Robotswana/L05_EBasisDiagSum.lean:114
+#: Game/Levels/Robotswana/L05_EBasisDiagSum.lean:115
 msgid "Explain that §0 states §1. Try §2"
 msgstr ""
 "**Tú**: Pero ¿y aquí qué hago? Al fin y al cabo, §0 dice básicamente que se tiene §1.\n"
@@ -6257,31 +6301,31 @@ msgstr ""
 #. §1: `if «{i}» = «{x}» then _ else _`
 #. §2: `«{i}» = «{x}»`
 #. §3: `«{i}» ≠ «{x}»`
-#: Game/Levels/Robotswana/L05_EBasisDiagSum.lean:123
+#: Game/Levels/Robotswana/L05_EBasisDiagSum.lean:124
+#: Game/Levels/Robotswana/L05_EBasisDiagSum.lean:131
 msgid "Explain that §0 is defined as §1 and that either §2 or §3 is needed"
 msgstr ""
 "**Glifo**: Al revés sería más útil, ¡ya que §0 está definido como §1!\n"
 "\n"
 "**Tú**: Tienes razón: enseguida voy a necesitar §2 o §3. Deja que lo cambie."
 
+#. §0: `E`
+#. §1: `single`
+#. §2: `i ≠ x`
+#: Game/Levels/Robotswana/L05_EBasisDiagSum.lean:127
+msgid ""
+"[Hint 91b19] Changing §0 to §1 is not necessary here.\n"
+"Either way, it will help to establish that §2."
+msgstr ""
+
 #. §0: `«{h₂}»`
-#: Game/Levels/Robotswana/L05_EBasisDiagSum.lean:126
+#: Game/Levels/Robotswana/L05_EBasisDiagSum.lean:138
 msgid "Try to simplify §0."
 msgstr "**Tú**: Para empezar yo miraría a ver si §0 se simplifica."
 
-#. §0: `symm`
-#: Game/Levels/Robotswana/L05_EBasisDiagSum.lean:136
-msgid "Try §0 to fix skewed order"
-msgstr ""
-"**Tú**: Hmm, ahora está del revés.\n"
-"\n"
-"**Glifo**: ¡Acuérdate de §0!\n"
-"\n"
-"**Tú**: Es verdad, eso ya lo necesitamos con aquel tipo tan raro de las cintas transportadoras."
-
 #. §0: `1 «{i}» «{x}»`
 #. §1: `Matrix.one_apply`
-#: Game/Levels/Robotswana/L05_EBasisDiagSum.lean:146
+#: Game/Levels/Robotswana/L05_EBasisDiagSum.lean:148
 msgid "Apply definition §0 by §1"
 msgstr ""
 "**Tú**: ¿Y ahora cómo despliego la definición de §0?\n"
@@ -6290,7 +6334,7 @@ msgstr ""
 
 #. §0: `rw`
 #. §1: `if_neg`
-#: Game/Levels/Robotswana/L05_EBasisDiagSum.lean:149
+#: Game/Levels/Robotswana/L05_EBasisDiagSum.lean:151
 msgid "Try §0 and §1"
 msgstr "**Glifo**: Y como es falso, con §0 y §1 puedes continuar."
 
@@ -8202,6 +8246,7 @@ msgstr "**Glifo**: Recuerda que tus \"tuplas\" §0 y §1 son en realidad dos apl
 #. §4: `n`
 #. §5: `x ↦ x ^ n`
 #: Game/Levels/Mono/L05_StrictMono.lean:34
+#, fuzzy
 msgid ""
 "§0 is useful. §1 says that each strictly monotone mapping\n"
 "is injective. To show that a mapping is monotone one can use e.g. §2 or §3,\n"
@@ -8215,41 +8260,46 @@ msgstr ""
 "\n"
 "**Glifo**: Ah, sí. Existe este lema §1: toda aplicación estrictamente monótona es inyectiva. Y también hay un montón de lemas con los que se puede demostrar que ciertas aplicaciones son monótonas. Por ejemplo:\n"
 "\n"
-"§2 – la suma de dos aplicaciones estrictamente monótonas vuelve a ser estrictamente monótona\n"
+"- §2 – la suma de dos aplicaciones estrictamente monótonas vuelve a ser estrictamente monótona\n"
+"- §3 – para §4 impar, §5 es estrictamente monótona\n"
 "\n"
-"§3 – para §4 impar, §5 es estrictamente monótona\n"
-"\n"
-"¿Lo intentamos con eso?"
+"¡Te propongo que empieces con §1!"
 
 #. §0: `apply`
 #: Game/Levels/Mono/L05_StrictMono.lean:38
 msgid "§0 is what is looked for"
 msgstr "**Glifo**: §0 es lo que andas buscando."
 
-#: Game/Levels/Mono/L05_StrictMono.lean:42
-#: Game/Levels/Mono/L05_StrictMono.lean:46
+#: Game/Levels/Mono/L05_StrictMono.lean:43
+msgid ""
+"[Hint that does not get triggered]\n"
+"This looks bad.  Try something else."
+msgstr ""
+
+#: Game/Levels/Mono/L05_StrictMono.lean:49
+#: Game/Levels/Mono/L05_StrictMono.lean:53
 msgid "Try again from the beginning"
 msgstr "**Glifo**: Me parece que este camino es demasiado lioso. ¡Mejor vuelve a empezar desde el principio!"
 
 #. §0: `Odd 3`
-#: Game/Levels/Mono/L05_StrictMono.lean:56
+#: Game/Levels/Mono/L05_StrictMono.lean:63
 msgid "§0 is trivial"
 msgstr "**Tú**: §0. ¿No es eso una trivialidad? ¡Espera un momento!"
 
-#: Game/Levels/Mono/L05_StrictMono.lean:59
+#: Game/Levels/Mono/L05_StrictMono.lean:66
 msgid "The next part is elementary"
 msgstr "**Tú**: ¡Ja! Seguro que lo demás es muy básico."
 
 #. §0: `unfold`
 #. §1: `StrictMono`
-#: Game/Levels/Mono/L05_StrictMono.lean:67
+#: Game/Levels/Mono/L05_StrictMono.lean:74
 msgid "Use §0 to look into definition of §1"
 msgstr ""
 "**Tú**: ¿O no…?\n"
 "\n"
 "**Glifo**: Que sí, que sí. Usa §0 para mirar dentro de la definición de §1."
 
-#: Game/Levels/Mono/L05_StrictMono.lean:71
+#: Game/Levels/Mono/L05_StrictMono.lean:78
 msgid "[Doc.Theorem] StrictMono.injective"
 msgstr "Toda aplicación estrictamente monótona (entre dominios y codominios adecuados) es inyectiva."
 
@@ -8258,7 +8308,7 @@ msgstr "Toda aplicación estrictamente monótona (entre dominios y codominios ad
 #. §2: `h_odd : Odd n`
 #. §3: `Odd.strictMono_pow h_odd`
 #. §4: `h_odd.strictMono_pow`
-#: Game/Levels/Mono/L05_StrictMono.lean:74
+#: Game/Levels/Mono/L05_StrictMono.lean:81
 msgid ""
 "[Doc.Theorem] Odd.strictMono_pow\n"
 "for odd §0, §1 is strictly monotonous\n"
@@ -8271,7 +8321,7 @@ msgstr ""
 #. §0: `f`
 #. §1: `g`
 #. §2: `f + g`
-#: Game/Levels/Mono/L05_StrictMono.lean:80
+#: Game/Levels/Mono/L05_StrictMono.lean:87
 msgid ""
 "[Doc.Theorem] StrictMono.add\n"
 "if §0 and §1 strictly monotonous, then also §2 strictly monotonous"
@@ -12024,21 +12074,291 @@ msgstr "¡Explora un universo desconocido con tu duende inteligente Glifo!"
 msgid "[Game] CaptionLong"
 msgstr "Este juego ilustra la demostración de teoremas con Lean mediante diversos temas de la etapa inicial del grado en Matemáticas."
 
-#~ msgid ""
-#~ "§0 is defined as §1.\n"
-#~ "In other words: §2.\n"
-#~ "\n"
-#~ "You have to write §3  instead of §4,\n"
-#~ "as §5 is ambigous in Leanic."
+#: Game.lean:51
+msgid "[Game] Prerequisites"
+msgstr ""
+
+#~ msgid "Conclusion Iso L02"
 #~ msgstr ""
-#~ "§0 se define como §1. Dicho llanamente, esto significa, naturalmente, §2.\n"
+#~ "Los isósofos se muestran muy satisfechos.\n"
 #~ "\n"
-#~ "Desafortunadamente, tienes que escribir §3 en lugar de §4, ya que §5 es ambiguo en leanés."
+#~ "**Glifo**: ¿Podemos ahora … encapsularnos otra vez?\n"
+#~ "\n"
+#~ "**Isósofo**: ¡Claro! Pero con orden, de uno en uno. Desde que usamos las cápsulas en ambos sentidos, vuelven a acumularse los accidentes.\n"
+#~ "\n"
+#~ "Glifo va y vuelve tres veces más. Después proseguís vuestro viaje."
+
+#~ msgid "Conclusion Luna L01"
+#~ msgstr "**Lina**: Lo reconozco: era un ejemplo trivial."
 
 #~ msgid ""
-#~ "§0 means that §1 is a polynomial in §2 indeterminates\n"
-#~ "§3, …, §4 with coefficients in §5."
-#~ msgstr "§0 significa que §1 es un polinomio en §2 indeterminadas §3, …, §4 con coeficientes en §5."
+#~ "Conclusion Luna L02: §0 is popular, even though §1 is quiet useless.\n"
+#~ "§2 is only really applicable over integers."
+#~ msgstr ""
+#~ "Lina pone los ojos en blanco.\n"
+#~ "\n"
+#~ "**Lina**: Rita es muy fan de §0. Y eso que §1 es bastante impotente. En cuanto sales de los números enteros, §2 ya no puede hacer nada de nada.\n"
+#~ "\n"
+#~ "**Rita**: ¡Impotente serás tú!\n"
+#~ "\n"
+#~ "Rita hace una mueca grosera."
+
+#~ msgid "Conclusion Luna L03: Alternatively §0 could have been used."
+#~ msgstr "**Lina**: Por cierto, también podríais haber dicho simplemente §0."
+
+#~ msgid "Conclusion Luna L04"
+#~ msgstr "**Lina**: Ya, vale, culpa mía."
+
+#~ msgid "Conclusion Luna L07"
+#~ msgstr "**Tú**: ¡Nada mal!"
+
+#~ msgid "Conclusion Luna L09"
+#~ msgstr "**Lina**: ¡Lo habéis hecho muy bien! ¡Qué pena que os tengáis que ir ya! Pero si os quedáis más tiempo, nos vais a trastocar por completo la rutina diaria."
+
+#~ msgid ""
+#~ "Conclusion Saturn L04: coefficients were in §0. Polynomes with coefficients in §1\n"
+#~ "are not considered rings. §2 does also work on half rings."
+#~ msgstr ""
+#~ "Otro 👍.\n"
+#~ "\n"
+#~ "**Tú**: Pero espera, ¡esta vez los coeficientes estaban en §0! ¡Si eso no es un anillo! Y los polinomios con coeficientes en §1 tampoco forman un anillo.\n"
+#~ "\n"
+#~ "**Glifo**: Puede ser. Pero §2 funciona incluso para los llamados semianillos.\n"
+#~ "\n"
+#~ "**Tú**: Ahh…\n"
+#~ "\n"
+#~ "El operador de radio anónimo quiere saber si estáis listos para el End Game o si preferís dar todavía unas cuantas vueltas más alrededor de su planeta.\n"
+#~ "\n"
+#~ "La respuesta de Glifo es clara: \"Estamos listos\"."
+
+#~ msgid "Conclusion Saturn L05"
+#~ msgstr ""
+#~ "\"Aprobado\", se limita a decir el operador de radio anónimo.\n"
+#~ "\n"
+#~ "**Glifo**: Creo que el propulsor ya se ha regenerado lo suficiente. ¡Larguémonos de aquí!"
+
+#~ msgid "Conlsuion Samarkand L08"
+#~ msgstr ""
+#~ "**Arapuka**: ¡Fantástico! Estoy tan emocionada que me pondría a dar saltos. Pero, claro, eso no puede ser. El patrón se iría al garete.\n"
+#~ "\n"
+#~ "**Glifo**: ¿Y cuánto tiempo te queda aún?\n"
+#~ "\n"
+#~ "**Arapuka**: Aquí, otros tres años, 22 días, 7 horas y 35 minutos.\n"
+#~ "\n"
+#~ "**Glifo**: Ohh…\n"
+#~ "\n"
+#~ "**Tú**: ¿Y cómo sabes adónde tienes que ir después exactamente para que el patrón encaje?\n"
+#~ "\n"
+#~ "**Arapuka**: ¡Ah!\n"
+#~ "\n"
+#~ "Una gran sonrisa se extiende por el rostro de Arapuka.\n"
+#~ "\n"
+#~ "**Arapuka**: ¡Precisamente en eso consiste el arte!"
+
+#~ msgid "Definitely use §0"
+#~ msgstr "**Rita**: Deberías probar §0."
+
+#~ msgid "Divide §0 with §1"
+#~ msgstr "**Glifo**: Vale. Así está mejor. Y ahora puedes dividir §0 en sus dos componentes con §1."
+
+#~ msgid "Equality of sets demands §0"
+#~ msgstr "**Glifo**: La igualdad entre conjuntos pide a gritos §0."
+
+#~ msgid "Explain surcetivity by §0"
+#~ msgstr ""
+#~ "**Glifo**: ¿Una aplicación es sobreyectiva si y solo si la aplicación inducida §0, que manda cada subconjunto a la preimagen de dicho subconjunto, es inyectiva? ¿Es eso siquiera cierto?\n"
+#~ "\n"
+#~ "**Tú**: Creo que sí. Eso ya lo he visto alguna vez.\n"
+#~ "\n"
+#~ "**Glifo**: ¡Pues venga, vamos allá!"
+
+#~ msgid ""
+#~ "Explain §0: §1 is a 'multivariate polynome' with variables indexed by §2 and\n"
+#~ "coefficients in §3.\n"
+#~ "Explain §4 as the set of elements §5 that lead to the variables §6 and §7"
+#~ msgstr ""
+#~ "**Tú**: Anda, ¿qué clase de bicho es este §0?\n"
+#~ "\n"
+#~ "**Glifo**: §1 es un \"polinomio en varias variables\", donde las variables van numeradas por §2 y los coeficientes están en §3.\n"
+#~ "\n"
+#~ "**Tú**: ¿Y qué es §4?\n"
+#~ "\n"
+#~ "**Glifo**: El conjunto estándar de dos elementos: §5. Así que las variables se llaman §6 y §7.\n"
+#~ "\n"
+#~ "**Tú**: Pero en realidad nada de esto importa aquí, ¿no? ¡El anillo de polinomios es conmutativo!\n"
+#~ "\n"
+#~ "**Glifo**: Así es."
+
+#~ msgid ""
+#~ "Given\n"
+#~ "\n"
+#~ "§0\n"
+#~ "\n"
+#~ "Show\n"
+#~ "§1\n"
+#~ msgstr ""
+#~ "**Tú**: Esto necesito volver a escribirlo. Nos dan:\n"
+#~ "\n"
+#~ "§0\n"
+#~ "\n"
+#~ "Y hay que demostrar:\n"
+#~ "\n"
+#~ "§1\n"
+#~ "\n"
+#~ "¿Glifo?\n"
+#~ "\n"
+#~ "Lina sonríe burlona.\n"
+
+#~ msgid "Go back, keep §0 and try §1"
+#~ msgstr ""
+#~ "**Glifo**: Este camino me parece un poco demasiado complicado.\n"
+#~ "  Yo volvería atrás y conservaría §0, para que al final puedas usar §1."
+
+#~ msgid ""
+#~ "Goal says that §0 is right inverse of §1 iff §2 is left inverse of §3.\n"
+#~ "Try §4. It has to be written as §5 instead of §6\n"
+#~ "because §7 is ambigous in Leanic."
+#~ msgstr ""
+#~ "**Tú**: Supongo que esto quiere decir que §0 es una inversa por la derecha de §1 si y solo si §2 es una inversa por la izquierda de §3.\n"
+#~ "\n"
+#~ "**Glifo**: Exacto. Pero, si no me equivoco, en leanés esto no es tanto un teorema como la definición misma de §4. Y, para colmo, hay que escribir de verdad §5 en lugar de simplemente §6, porque §7 es ambiguo en leanés."
+
+#~ msgid "Increase readability of §0. Try §1"
+#~ msgstr "**Glifo**: Y ahora intenta hacer que la hipótesis §0 sea un poco más legible. ¿Por qué no pruebas §1?"
+
+#~ msgid ""
+#~ "Intro Cantor L10: Show that there are no surjective mappings §0 by interpreting\n"
+#~ "§1 as §2. Sub set §3 can be seen as §4, which casts §5 on statement §6"
+#~ msgstr ""
+#~ "**Cantor**: ¡Y ahora coged este precioso argumento diagonal y demostrad otra vez que no existen aplicaciones sobreyectivas §0! ¡Solo tenéis que interpretar §1 como §2!\n"
+#~ "\n"
+#~ "**Tú**: ¿Qué?\n"
+#~ "\n"
+#~ "**Glifo**: Un subconjunto §3 se puede identificar con la aplicación §4 que lleva §5 al enunciado §6. Para los formalósofos es lo mismo."
+
+#~ msgid "Intro Luna"
+#~ msgstr ""
+#~ "Glifo ha descubierto una pequeña luna, hacia la que ponéis rumbo. Su superficie es completamente lisa, pero en un punto tiene una pequeña abertura de la que parte una escalera hacia el interior. Aterrizáis y bajáis por ella con curiosidad.\n"
+#~ "\n"
+#~ "Al llegar abajo te encuentras en la vivienda más ordenada que has visto en tu vida. Una niña pequeña os recibe.\n"
+#~ "\n"
+#~ "**Lina**: Soy Lina, la única habitante de Luna.\n"
+#~ "\n"
+#~ "Entonces repara en Glifo.\n"
+#~ "\n"
+#~ "**Lina**: Bueno, en realidad aquí también somos dos…\n"
+#~ "\n"
+#~ "Se da la vuelta y grita algo, y llega rodando un duende inteligente.\n"
+#~ "\n"
+#~ "**Lina**: ¡Esta es Rita!\n"
+#~ "\n"
+#~ "Salta a la vista que a Glifo le parece una monada.\n"
+#~ "\n"
+#~ "**Lina**: ¡Pero no os quedéis ahí plantados de cualquier manera, por favor! Guardad los zapatos y los cascos allí y allí, y luego colocaos en los puntos marcados para visitantes. Que si no, me acabo haciendo un lío."
+
+#~ msgid "Intro Luna L01: Know that §0"
+#~ msgstr ""
+#~ "Te sientes un poco abrumado, pero aun así intentas entablar conversación.\n"
+#~ "\n"
+#~ "**Tú**: Está bien, nos esforzaremos por no estropear nada. ¿Es muy difícil mantener las cosas ordenadas aquí?\n"
+#~ "\n"
+#~ "**Lina**: Bueno, por ejemplo, hay que saber que §0."
+
+#~ msgid "Intro Luna L02: For integers §0 or §1 means §2"
+#~ msgstr "**Lina**: Por poner otro ejemplo, uno también debe saber que para los números enteros §0 o §1 no significa otra cosa que §2."
+
+#~ msgid "Intro Luna L03"
+#~ msgstr "**Lina**: ¡Venga, probad con esto!"
+
+#~ msgid "Intro Luna L04"
+#~ msgstr "**Lina**: Aquí tengo algo más."
+
+#~ msgid "Intro Luna L05"
+#~ msgstr "**Lina**: ¡Otra vez la misma pregunta, pero ahora en ℝ!"
+
+#~ msgid "Intro Luna L06"
+#~ msgstr "**Rita**: ¿Puedo yo también? Tomad."
+
+#~ msgid "Intro Luna L07: Enough of §0"
+#~ msgstr "**Lina**: Basta ya de §0, que ahora me toca a mí."
+
+#~ msgid "Intro Luna L08"
+#~ msgstr "**Rita**: ¡Ahora me toca a mí!"
+
+#~ msgid "Intro Luna L09"
+#~ msgstr "**Lina**: Ahora es mi turno."
+
+#~ msgid "Intro Luna L10: Use §0 again"
+#~ msgstr ""
+#~ "**Rita** (*a Lina*): Por favor, déjame hacer una pregunta más…\n"
+#~ "\n"
+#~ "**Lina**: Vale, una sola… ¡Pero no otra vez sobre §0!\n"
+#~ "\n"
+#~ "Rita abre mucho los ojos y mira a Lina suplicante.\n"
+#~ "\n"
+#~ "**Lina**: Si es *absolutamente* necesario. ¡Pero date prisa! ¡De verdad que ya no tenemos más tiempo!"
+
+#~ msgid "Intro Saturn L03"
+#~ msgstr "Otro mensaje de radio."
+
+#~ msgid ""
+#~ "It is clear which §0 can be used. Start with §1 and continue with §2 e.g.\n"
+#~ "§3\n"
+#~ msgstr ""
+#~ "**Tú**: Bueno, está bastante claro qué §0 se podría usar aquí.\n"
+#~ "\n"
+#~ "**Glifo**: Si tan claro lo tienes, ve empezando con §1.\n"
+#~ "Y después te va a venir muy bien §2. Por ejemplo, así:\n"
+#~ "§3\n"
+
+#~ msgid "Luna"
+#~ msgstr "Luna"
+
+#~ msgid "Now try §0!"
+#~ msgstr ""
+#~ "**Tú**: ¿Y ahora?\n"
+#~ "\n"
+#~ "**Lina** (*triunfante*): ¡§0!"
+
+#~ msgid "Now you can apply §0"
+#~ msgstr "**Glifo**: ¡Buena elección! Ahora ya puedes usar §0."
+
+#~ msgid "Observe equality"
+#~ msgstr "**Glifo**: ¡Los dos lados son iguales por definición!"
+
+#~ msgid "Remind former result for §0. Try §1"
+#~ msgstr ""
+#~ "**Tú**: ¡Pero si acabamos de comprobar que se cumple §0!\n"
+#~ "\n"
+#~ "**Glifo**: ¡Soy bueno buscando resultados! Eso era §1."
+
+#~ msgid "Remind missed argument with §0"
+#~ msgstr ""
+#~ "**Tú**: ¿Y ahora de dónde sale este objetivo?\n"
+#~ "\n"
+#~ "**Glifo**: Al principio del todo, en §0, seguramente omitiste este argumento. Ahora aún estás a tiempo de remediarlo."
+
+#~ msgid ""
+#~ "Remind that §0 is an interval which is closed to both sides. You could write §1\n"
+#~ "as §2 or §3, because we are in the natual numbers. Therfore, the\n"
+#~ "goal is: §4"
+#~ msgstr ""
+#~ "**Tú**: ¿Y qué es §0?\n"
+#~ "\n"
+#~ "**Rita**: Pues el **I**ntervalo que está **c**errado por la izquierda y **c**errado por la derecha.\n"
+#~ "\n"
+#~ "**Glifo**: Tú probablemente escribirías §1 como §2, o como §3, porque aquí volvemos a estar en los números naturales. Así que hay que demostrar:\n"
+#~ "\n"
+#~ "§4"
+
+#~ msgid "Remind: §0 sees through local definitions"
+#~ msgstr "**Glifo**: Te recuerdo que §0 ve a través de las definiciones locales."
+
+#~ msgid "Rewrite §0 as sum of basis elements"
+#~ msgstr "**Tú**: Y ahora escribimos §0 como suma de elementos de la base."
+
+#~ msgid "Ritha gives signs to try omega"
+#~ msgstr "Rita vuelve a hacer algún tipo de seña."
 
 #~ msgid ""
 #~ "The tactic §0 begins a case distinction as to whether §1 is true or false.\n"
@@ -12074,6 +12394,78 @@ msgstr "Este juego ilustra la demostración de teoremas con Lean mediante divers
 #~ "esta táctica cierra la demostración cuando encuentra dos hipótesis claramente contradictorias.\n"
 #~ "* Si el objetivo es de la forma §6, puedes comenzar con §7 una demostración por contraposición."
 
+#~ msgid "Try omega"
+#~ msgstr "Rita parece querer haceros alguna señal con los ojos."
+
+#~ msgid "Try out §0"
+#~ msgstr "**Rita** *(susurrando)*: ¡Probad con §0!"
+
+#~ msgid "Try proof by conradiction. For this employ §0"
+#~ msgstr "**Glifo**: Claro, eso está hecho. No es más que una típica demostración por contradicción: si solo hay un número finito de primos, entonces el producto de todos los primos más uno no es divisible por ningún primo. Por otro lado, se tiene: §0. Contradicción."
+
+#~ msgid "Try using §0 and if nothing else helps, §1"
+#~ msgstr "**Glifo**: A lo mejor §0 vuelve a ser de ayuda aquí. Y si no hay manera, prueba con §1."
+
+#~ msgid "Try using §0 here"
+#~ msgstr "**Glifo**: ¿§0?"
+
+#~ msgid "Try §0 afterwards"
+#~ msgstr "**Glifo**: Añade otro §0 justo después."
+
+#~ msgid "Try §0 to fix skewed order"
+#~ msgstr ""
+#~ "**Tú**: Hmm, ahora está del revés.\n"
+#~ "\n"
+#~ "**Glifo**: ¡Acuérdate de §0!\n"
+#~ "\n"
+#~ "**Tú**: Es verdad, eso ya lo necesitamos con aquel tipo tan raro de las cintas transportadoras."
+
+#~ msgid ""
+#~ "Try §0 with a number and then §1. You can not use §2\n"
+#~ "directly, as §3 cannot be applied inside of quantors. Try §4 with a number."
+#~ msgstr ""
+#~ "**Glifo**: Ahora introduces un número con §0, y después probablemente te ayude el lema §1.\n"
+#~ "\n"
+#~ "**Tú**: ¿Podría aplicar ya §2?\n"
+#~ "\n"
+#~ "**Glifo**: No, §3 no puede reescribir dentro de cuantificadores.\n"
+#~ "\n"
+#~ "**Tú**: ¿Y cómo lo haría entonces?\n"
+#~ "\n"
+#~ "**Glifo**: Te lo enseño más tarde, no aquí con público. Yo ahora preferiría dar un número concreto con §4, y reescribiría después."
+
+#~ msgid "Try §0, §1"
+#~ msgstr ""
+#~ "**Tú**: ¿Podría distinguir entre varios casos?\n"
+#~ "\n"
+#~ "**Glifo**: Sí, podrías intentarlo. Por ejemplo, primero §0 y luego §1."
+
+#~ msgid ""
+#~ "Use assumption §0. E.g. apply §1 onto §2 or §3.\n"
+#~ "Formulate §4 using §5"
+#~ msgstr "**Glifo**: Seguro que tienes que aprovechar de alguna manera la hipótesis §0. ¡Podrías, por ejemplo, aplicar §1 a la desigualdad §2 o a §3! (La desigualdad §4, lo mejor es que la formules con §5.)"
+
+#~ msgid "Use the result §0"
+#~ msgstr "**Glifo**: El resultado que querías aplicar aquí se llama §0."
+
+#~ msgid "Use §0 as e.g. §1"
+#~ msgstr ""
+#~ "**Tú**: Entonces, ¿aquí hay que usar §0?\n"
+#~ "\n"
+#~ "**Glifo**: Probablemente. Por ejemplo, con §1."
+
+#~ msgid "We now have §0. Knowing what §1 means, try §2 with §3"
+#~ msgstr "**Glifo**: Mmm… §0 sigue teniendo una pinta subóptima. Pero ya sabemos lo que significa §1: ¡prueba un §2 con §3!"
+
+#~ msgid ""
+#~ "Wird typischerweise mit §0 verwendet, um in einem Beweis die drei Fälle §1, §2 und §3 zu unterscheiden:\n"
+#~ "\n"
+#~ "§4"
+#~ msgstr ""
+#~ "Se usa típicamente con §0 para distinguir en una demostración los casos §1, §2 y §3:\n"
+#~ "\n"
+#~ "§4"
+
 #~ msgid ""
 #~ "With §0, you introduce an intermediate result.\n"
 #~ "You must then prove this intermediate result\n"
@@ -12089,119 +12481,6 @@ msgstr "Este juego ilustra la demostración de teoremas con Lean mediante divers
 #~ "## Amigos y familiares\n"
 #~ "§1 funciona exactamente igual, salvo que puedes continuar primero con la demostración principal y no tienes que demostrar tu resultado intermedio hasta el final."
 
-#~ msgid "Intro Saturn L03"
-#~ msgstr "Otro mensaje de radio."
-
-#~ msgid ""
-#~ "Explain §0: §1 is a 'multivariate polynome' with variables indexed by §2 and\n"
-#~ "coefficients in §3.\n"
-#~ "Explain §4 as the set of elements §5 that lead to the variables §6 and §7"
-#~ msgstr ""
-#~ "**Tú**: Anda, ¿qué clase de bicho es este §0?\n"
-#~ "\n"
-#~ "**Glifo**: §1 es un \"polinomio en varias variables\", donde las variables van numeradas por §2 y los coeficientes están en §3.\n"
-#~ "\n"
-#~ "**Tú**: ¿Y qué es §4?\n"
-#~ "\n"
-#~ "**Glifo**: El conjunto estándar de dos elementos: §5. Así que las variables se llaman §6 y §7.\n"
-#~ "\n"
-#~ "**Tú**: Pero en realidad nada de esto importa aquí, ¿no? ¡El anillo de polinomios es conmutativo!\n"
-#~ "\n"
-#~ "**Glifo**: Así es."
-
-#~ msgid ""
-#~ "Conclusion Saturn L04: coefficients were in §0. Polynomes with coefficients in §1\n"
-#~ "are not considered rings. §2 does also work on half rings."
-#~ msgstr ""
-#~ "Otro 👍.\n"
-#~ "\n"
-#~ "**Tú**: Pero espera, ¡esta vez los coeficientes estaban en §0! ¡Si eso no es un anillo! Y los polinomios con coeficientes en §1 tampoco forman un anillo.\n"
-#~ "\n"
-#~ "**Glifo**: Puede ser. Pero §2 funciona incluso para los llamados semianillos.\n"
-#~ "\n"
-#~ "**Tú**: Ahh…\n"
-#~ "\n"
-#~ "El operador de radio anónimo quiere saber si estáis listos para el End Game o si preferís dar todavía unas cuantas vueltas más alrededor de su planeta.\n"
-#~ "\n"
-#~ "La respuesta de Glifo es clara: \"Estamos listos\"."
-
-#~ msgid "Conclusion Saturn L05"
-#~ msgstr ""
-#~ "\"Aprobado\", se limita a decir el operador de radio anónimo.\n"
-#~ "\n"
-#~ "**Glifo**: Creo que el propulsor ya se ha regenerado lo suficiente. ¡Larguémonos de aquí!"
-
-#~ msgid "Intro Luna L01: Know that §0"
-#~ msgstr ""
-#~ "Te sientes un poco abrumado, pero aun así intentas entablar conversación.\n"
-#~ "\n"
-#~ "**Tú**: Está bien, nos esforzaremos por no estropear nada. ¿Es muy difícil mantener las cosas ordenadas aquí?\n"
-#~ "\n"
-#~ "**Lina**: Bueno, por ejemplo, hay que saber que §0."
-
-#~ msgid "Try using §0 here"
-#~ msgstr "**Glifo**: ¿§0?"
-
-#~ msgid "Conclusion Luna L01"
-#~ msgstr "**Lina**: Lo reconozco: era un ejemplo trivial."
-
-#~ msgid "Intro Luna L02: For integers §0 or §1 means §2"
-#~ msgstr "**Lina**: Por poner otro ejemplo, uno también debe saber que para los números enteros §0 o §1 no significa otra cosa que §2."
-
-#~ msgid "Try out §0"
-#~ msgstr "**Rita** *(susurrando)*: ¡Probad con §0!"
-
-#~ msgid ""
-#~ "Conclusion Luna L02: §0 is popular, even though §1 is quiet useless.\n"
-#~ "§2 is only really applicable over integers."
-#~ msgstr ""
-#~ "Lina pone los ojos en blanco.\n"
-#~ "\n"
-#~ "**Lina**: Rita es muy fan de §0. Y eso que §1 es bastante impotente. En cuanto sales de los números enteros, §2 ya no puede hacer nada de nada.\n"
-#~ "\n"
-#~ "**Rita**: ¡Impotente serás tú!\n"
-#~ "\n"
-#~ "Rita hace una mueca grosera."
-
-#~ msgid "Intro Luna L03"
-#~ msgstr "**Lina**: ¡Venga, probad con esto!"
-
-#~ msgid ""
-#~ "Wird typischerweise mit §0 verwendet, um in einem Beweis die drei Fälle §1, §2 und §3 zu unterscheiden:\n"
-#~ "\n"
-#~ "§4"
-#~ msgstr ""
-#~ "Se usa típicamente con §0 para distinguir en una demostración los casos §1, §2 y §3:\n"
-#~ "\n"
-#~ "§4"
-
-#~ msgid "Try §0, §1"
-#~ msgstr ""
-#~ "**Tú**: ¿Podría distinguir entre varios casos?\n"
-#~ "\n"
-#~ "**Glifo**: Sí, podrías intentarlo. Por ejemplo, primero §0 y luego §1."
-
-#~ msgid "Now try §0!"
-#~ msgstr ""
-#~ "**Tú**: ¿Y ahora?\n"
-#~ "\n"
-#~ "**Lina** (*triunfante*): ¡§0!"
-
-#~ msgid "Conclusion Luna L03: Alternatively §0 could have been used."
-#~ msgstr "**Lina**: Por cierto, también podríais haber dicho simplemente §0."
-
-#~ msgid "Intro Luna L04"
-#~ msgstr "**Lina**: Aquí tengo algo más."
-
-#~ msgid "Try omega"
-#~ msgstr "Rita parece querer haceros alguna señal con los ojos."
-
-#~ msgid "Conclusion Luna L04"
-#~ msgstr "**Lina**: Ya, vale, culpa mía."
-
-#~ msgid "Intro Luna L05"
-#~ msgstr "**Lina**: ¡Otra vez la misma pregunta, pero ahora en ℝ!"
-
 #~ msgid ""
 #~ "§0 and §1 alone don't help here. §2 will need some help. Try to untangle\n"
 #~ "the implications via §3"
@@ -12210,200 +12489,21 @@ msgstr "Este juego ilustra la demostración de teoremas con Lean mediante divers
 #~ "\n"
 #~ "**Glifo**: Creo que solo tienes que darle un empujoncito a §2. Lo mejor es que primero resuelvas las dos implicaciones con §3, como normalmente."
 
-#~ msgid "Increase readability of §0. Try §1"
-#~ msgstr "**Glifo**: Y ahora intenta hacer que la hipótesis §0 sea un poco más legible. ¿Por qué no pruebas §1?"
-
-#~ msgid "We now have §0. Knowing what §1 means, try §2 with §3"
-#~ msgstr "**Glifo**: Mmm… §0 sigue teniendo una pinta subóptima. Pero ya sabemos lo que significa §1: ¡prueba un §2 con §3!"
-
-#~ msgid "Divide §0 with §1"
-#~ msgstr "**Glifo**: Vale. Así está mejor. Y ahora puedes dividir §0 en sus dos componentes con §1."
-
-#~ msgid "Intro Luna L06"
-#~ msgstr "**Rita**: ¿Puedo yo también? Tomad."
-
 #~ msgid ""
-#~ "Remind that §0 is an interval which is closed to both sides. You could write §1\n"
-#~ "as §2 or §3, because we are in the natual numbers. Therfore, the\n"
-#~ "goal is: §4"
+#~ "§0 is defined as §1.\n"
+#~ "In other words: §2.\n"
+#~ "\n"
+#~ "You have to write §3  instead of §4,\n"
+#~ "as §5 is ambigous in Leanic."
 #~ msgstr ""
-#~ "**Tú**: ¿Y qué es §0?\n"
+#~ "§0 se define como §1. Dicho llanamente, esto significa, naturalmente, §2.\n"
 #~ "\n"
-#~ "**Rita**: Pues el **I**ntervalo que está **c**errado por la izquierda y **c**errado por la derecha.\n"
-#~ "\n"
-#~ "**Glifo**: Tú probablemente escribirías §1 como §2, o como §3, porque aquí volvemos a estar en los números naturales. Así que hay que demostrar:\n"
-#~ "\n"
-#~ "§4"
-
-#~ msgid "Equality of sets demands §0"
-#~ msgstr "**Glifo**: La igualdad entre conjuntos pide a gritos §0."
-
-#~ msgid "Try §0 afterwards"
-#~ msgstr "**Glifo**: Añade otro §0 justo después."
-
-#~ msgid "Ritha gives signs to try omega"
-#~ msgstr "Rita vuelve a hacer algún tipo de seña."
-
-#~ msgid "Intro Luna L07: Enough of §0"
-#~ msgstr "**Lina**: Basta ya de §0, que ahora me toca a mí."
-
-#~ msgid ""
-#~ "Given\n"
-#~ "\n"
-#~ "§0\n"
-#~ "\n"
-#~ "Show\n"
-#~ "§1\n"
-#~ msgstr ""
-#~ "**Tú**: Esto necesito volver a escribirlo. Nos dan:\n"
-#~ "\n"
-#~ "§0\n"
-#~ "\n"
-#~ "Y hay que demostrar:\n"
-#~ "\n"
-#~ "§1\n"
-#~ "\n"
-#~ "¿Glifo?\n"
-#~ "\n"
-#~ "Lina sonríe burlona.\n"
-
-#~ msgid "Conclusion Luna L07"
-#~ msgstr "**Tú**: ¡Nada mal!"
-
-#~ msgid "Intro Luna L08"
-#~ msgstr "**Rita**: ¡Ahora me toca a mí!"
-
-#~ msgid "Definitely use §0"
-#~ msgstr "**Rita**: Deberías probar §0."
-
-#~ msgid "Intro Luna L09"
-#~ msgstr "**Lina**: Ahora es mi turno."
-
-#~ msgid ""
-#~ "It is clear which §0 can be used. Start with §1 and continue with §2 e.g.\n"
-#~ "§3\n"
-#~ msgstr ""
-#~ "**Tú**: Bueno, está bastante claro qué §0 se podría usar aquí.\n"
-#~ "\n"
-#~ "**Glifo**: Si tan claro lo tienes, ve empezando con §1.\n"
-#~ "Y después te va a venir muy bien §2. Por ejemplo, así:\n"
-#~ "§3\n"
-
-#~ msgid "Conclusion Luna L09"
-#~ msgstr "**Lina**: ¡Lo habéis hecho muy bien! ¡Qué pena que os tengáis que ir ya! Pero si os quedáis más tiempo, nos vais a trastocar por completo la rutina diaria."
-
-#~ msgid "Intro Luna L10: Use §0 again"
-#~ msgstr ""
-#~ "**Rita** (*a Lina*): Por favor, déjame hacer una pregunta más…\n"
-#~ "\n"
-#~ "**Lina**: Vale, una sola… ¡Pero no otra vez sobre §0!\n"
-#~ "\n"
-#~ "Rita abre mucho los ojos y mira a Lina suplicante.\n"
-#~ "\n"
-#~ "**Lina**: Si es *absolutamente* necesario. ¡Pero date prisa! ¡De verdad que ya no tenemos más tiempo!"
-
-#~ msgid "Try using §0 and if nothing else helps, §1"
-#~ msgstr "**Glifo**: A lo mejor §0 vuelve a ser de ayuda aquí. Y si no hay manera, prueba con §1."
-
-#~ msgid ""
-#~ "Use assumption §0. E.g. apply §1 onto §2 or §3.\n"
-#~ "Formulate §4 using §5"
-#~ msgstr "**Glifo**: Seguro que tienes que aprovechar de alguna manera la hipótesis §0. ¡Podrías, por ejemplo, aplicar §1 a la desigualdad §2 o a §3! (La desigualdad §4, lo mejor es que la formules con §5.)"
-
-#~ msgid "Luna"
-#~ msgstr "Luna"
-
-#~ msgid "Intro Luna"
-#~ msgstr ""
-#~ "Glifo ha descubierto una pequeña luna, hacia la que ponéis rumbo. Su superficie es completamente lisa, pero en un punto tiene una pequeña abertura de la que parte una escalera hacia el interior. Aterrizáis y bajáis por ella con curiosidad.\n"
-#~ "\n"
-#~ "Al llegar abajo te encuentras en la vivienda más ordenada que has visto en tu vida. Una niña pequeña os recibe.\n"
-#~ "\n"
-#~ "**Lina**: Soy Lina, la única habitante de Luna.\n"
-#~ "\n"
-#~ "Entonces repara en Glifo.\n"
-#~ "\n"
-#~ "**Lina**: Bueno, en realidad aquí también somos dos…\n"
-#~ "\n"
-#~ "Se da la vuelta y grita algo, y llega rodando un duende inteligente.\n"
-#~ "\n"
-#~ "**Lina**: ¡Esta es Rita!\n"
-#~ "\n"
-#~ "Salta a la vista que a Glifo le parece una monada.\n"
-#~ "\n"
-#~ "**Lina**: ¡Pero no os quedéis ahí plantados de cualquier manera, por favor! Guardad los zapatos y los cascos allí y allí, y luego colocaos en los puntos marcados para visitantes. Que si no, me acabo haciendo un lío."
+#~ "Desafortunadamente, tienes que escribir §3 en lugar de §4, ya que §5 es ambiguo en leanés."
 
 #~ msgid "§0 is useful here"
 #~ msgstr "**Glifo**: Aquí seguro que te viene muy bien §0."
 
-#~ msgid "Use the result §0"
-#~ msgstr "**Glifo**: El resultado que querías aplicar aquí se llama §0."
-
-#~ msgid "Rewrite §0 as sum of basis elements"
-#~ msgstr "**Tú**: Y ahora escribimos §0 como suma de elementos de la base."
-
-#~ msgid "Remind former result for §0. Try §1"
-#~ msgstr ""
-#~ "**Tú**: ¡Pero si acabamos de comprobar que se cumple §0!\n"
-#~ "\n"
-#~ "**Glifo**: ¡Soy bueno buscando resultados! Eso era §1."
-
-#~ msgid "Observe equality"
-#~ msgstr "**Glifo**: ¡Los dos lados son iguales por definición!"
-
-#~ msgid "Remind missed argument with §0"
-#~ msgstr ""
-#~ "**Tú**: ¿Y ahora de dónde sale este objetivo?\n"
-#~ "\n"
-#~ "**Glifo**: Al principio del todo, en §0, seguramente omitiste este argumento. Ahora aún estás a tiempo de remediarlo."
-
-#~ msgid "Try proof by conradiction. For this employ §0"
-#~ msgstr "**Glifo**: Claro, eso está hecho. No es más que una típica demostración por contradicción: si solo hay un número finito de primos, entonces el producto de todos los primos más uno no es divisible por ningún primo. Por otro lado, se tiene: §0. Contradicción."
-
-#~ msgid "Remind: §0 sees through local definitions"
-#~ msgstr "**Glifo**: Te recuerdo que §0 ve a través de las definiciones locales."
-
 #~ msgid ""
-#~ "Goal says that §0 is right inverse of §1 iff §2 is left inverse of §3.\n"
-#~ "Try §4. It has to be written as §5 instead of §6\n"
-#~ "because §7 is ambigous in Leanic."
-#~ msgstr ""
-#~ "**Tú**: Supongo que esto quiere decir que §0 es una inversa por la derecha de §1 si y solo si §2 es una inversa por la izquierda de §3.\n"
-#~ "\n"
-#~ "**Glifo**: Exacto. Pero, si no me equivoco, en leanés esto no es tanto un teorema como la definición misma de §4. Y, para colmo, hay que escribir de verdad §5 en lugar de simplemente §6, porque §7 es ambiguo en leanés."
-
-#~ msgid "Explain surcetivity by §0"
-#~ msgstr ""
-#~ "**Glifo**: ¿Una aplicación es sobreyectiva si y solo si la aplicación inducida §0, que manda cada subconjunto a la preimagen de dicho subconjunto, es inyectiva? ¿Es eso siquiera cierto?\n"
-#~ "\n"
-#~ "**Tú**: Creo que sí. Eso ya lo he visto alguna vez.\n"
-#~ "\n"
-#~ "**Glifo**: ¡Pues venga, vamos allá!"
-
-#~ msgid "Conlsuion Samarkand L08"
-#~ msgstr ""
-#~ "**Arapuka**: ¡Fantástico! Estoy tan emocionada que me pondría a dar saltos. Pero, claro, eso no puede ser. El patrón se iría al garete.\n"
-#~ "\n"
-#~ "**Glifo**: ¿Y cuánto tiempo te queda aún?\n"
-#~ "\n"
-#~ "**Arapuka**: Aquí, otros tres años, 22 días, 7 horas y 35 minutos.\n"
-#~ "\n"
-#~ "**Glifo**: Ohh…\n"
-#~ "\n"
-#~ "**Tú**: ¿Y cómo sabes adónde tienes que ir después exactamente para que el patrón encaje?\n"
-#~ "\n"
-#~ "**Arapuka**: ¡Ah!\n"
-#~ "\n"
-#~ "Una gran sonrisa se extiende por el rostro de Arapuka.\n"
-#~ "\n"
-#~ "**Arapuka**: ¡Precisamente en eso consiste el arte!"
-
-#~ msgid "Conclusion Iso L02"
-#~ msgstr ""
-#~ "Los isósofos se muestran muy satisfechos.\n"
-#~ "\n"
-#~ "**Glifo**: ¿Podemos ahora … encapsularnos otra vez?\n"
-#~ "\n"
-#~ "**Isósofo**: ¡Claro! Pero con orden, de uno en uno. Desde que usamos las cápsulas en ambos sentidos, vuelven a acumularse los accidentes.\n"
-#~ "\n"
-#~ "Glifo va y vuelve tres veces más. Después proseguís vuestro viaje."
+#~ "§0 means that §1 is a polynomial in §2 indeterminates\n"
+#~ "§3, …, §4 with coefficients in §5."
+#~ msgstr "§0 significa que §1 es un polinomio en §2 indeterminadas §3, …, §4 con coeficientes en §5."
