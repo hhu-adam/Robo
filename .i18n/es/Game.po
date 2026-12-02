@@ -13,18 +13,6 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Generator: Claude Code (pretraducción)\n"
 
-#: GameServer/RpcHandlers.lean:33
-msgid "level completed! 🎉"
-msgstr "– ¡Problema resuelto! –"
-
-#: GameServer/RpcHandlers.lean:41
-msgid "level completed with warnings… 🎭"
-msgstr "– ¡Problema resuelto! Pero no del todo como estaba previsto … –"
-
-#: GameServer/RpcHandlers.lean:54
-msgid "intermediate goal solved! 🎉"
-msgstr "– ¡Objetivo intermedio conseguido! –"
-
 #. §0: `f`
 #. §1: ```
 #. ∀ a b, f a = f b → a = b
@@ -12075,8 +12063,18 @@ msgid "[Game] CaptionLong"
 msgstr "Este juego ilustra la demostración de teoremas con Lean mediante diversos temas de la etapa inicial del grado en Matemáticas."
 
 #: Game.lean:51
+#, fuzzy
 msgid "[Game] Prerequisites"
-msgstr ""
+msgstr "Álgebra lineal, cálculo, teoría de conjuntos, lógica"
+
+#~ msgid "level completed! 🎉"
+#~ msgstr "– ¡Problema resuelto! –"
+
+#~ msgid "level completed with warnings… 🎭"
+#~ msgstr "– ¡Problema resuelto! Pero no del todo como estaba previsto … –"
+
+#~ msgid "intermediate goal solved! 🎉"
+#~ msgstr "– ¡Objetivo intermedio conseguido! –"
 
 #~ msgid "Conclusion Iso L02"
 #~ msgstr ""

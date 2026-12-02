@@ -12,18 +12,6 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "X-Generator: Poedit 3.9\n"
 
-#: GameServer/RpcHandlers.lean:33
-msgid "level completed! 🎉"
-msgstr "– 关卡完成！ –"
-
-#: GameServer/RpcHandlers.lean:41
-msgid "level completed with warnings… 🎭"
-msgstr "– 关卡完成！但不完全是按预想的方式 –"
-
-#: GameServer/RpcHandlers.lean:54
-msgid "intermediate goal solved! 🎉"
-msgstr "– 中间目标证明完成！ –"
-
 #. §0: `f`
 #. §1: ```
 #. ∀ a b, f a = f b → a = b
@@ -12078,8 +12066,18 @@ msgid "[Game] CaptionLong"
 msgstr "本游戏通过数学本科入门阶段的若干主题，展示如何在 Lean 中进行定理证明。"
 
 #: Game.lean:51
+#, fuzzy
 msgid "[Game] Prerequisites"
-msgstr ""
+msgstr "线性代数、微积分、集合论、逻辑"
+
+#~ msgid "level completed! 🎉"
+#~ msgstr "– 关卡完成！ –"
+
+#~ msgid "level completed with warnings… 🎭"
+#~ msgstr "– 关卡完成！但不完全是按预想的方式 –"
+
+#~ msgid "intermediate goal solved! 🎉"
+#~ msgstr "– 中间目标证明完成！ –"
 
 #~ msgid "Conclusion Iso L02"
 #~ msgstr ""

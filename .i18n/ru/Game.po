@@ -14,18 +14,6 @@ msgstr ""
 "X-Generator: Poedit 3.9\n"
 "X-Poedit-SearchPath-0: .\n"
 
-#: GameServer/RpcHandlers.lean:33
-msgid "level completed! 🎉"
-msgstr "– Задание выполнено! –"
-
-#: GameServer/RpcHandlers.lean:41
-msgid "level completed with warnings… 🎭"
-msgstr "– Задание выполнено!  Но не совсем так, как задумывалось. –"
-
-#: GameServer/RpcHandlers.lean:54
-msgid "intermediate goal solved! 🎉"
-msgstr "– Промежуточная цель достигнута! –"
-
 #. §0: `f`
 #. §1: ```
 #. ∀ a b, f a = f b → a = b
@@ -12077,8 +12065,18 @@ msgid "[Game] CaptionLong"
 msgstr "Игра иллюстрирует доказательства в Lean на темах из стандартного курса бакалавриата по математике."
 
 #: Game.lean:51
+#, fuzzy
 msgid "[Game] Prerequisites"
-msgstr ""
+msgstr "Линейная алгебра, математический анализ, теория множеств, логика"
+
+#~ msgid "level completed! 🎉"
+#~ msgstr "– Задание выполнено! –"
+
+#~ msgid "level completed with warnings… 🎭"
+#~ msgstr "– Задание выполнено!  Но не совсем так, как задумывалось. –"
+
+#~ msgid "intermediate goal solved! 🎉"
+#~ msgstr "– Промежуточная цель достигнута! –"
 
 #~ msgid "Conclusion Iso L02"
 #~ msgstr ""
