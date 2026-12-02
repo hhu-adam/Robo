@@ -5,12 +5,14 @@ import Game.Doc
 -- must be imported *before* the custom modifications!
 import Game.Metadata.FromMathlib
 
+import Game.Metadata.DelaboratorFunOnProd
+-- import Game.Metadata.ExtendedBinder
+import Game.Metadata.MatrixNotation
+-- import Game.Metadata.SetBuilder    -- Marcus: This file is just comment!? So I removed it.
 import Game.Metadata.Tactic
 import Game.Metadata.Tactic.simp_list
-import Game.Metadata.MatrixNotation
 import Game.Metadata.DelaboratorNatSucc
 import Game.Metadata.DelaboratorNhdsWithin
-
 
 /-- subset.def versus subset_iff --/
 /- mathlib has three lemmas of this kind
@@ -25,10 +27,5 @@ import Game.Metadata.DelaboratorNhdsWithin
   Current workaround:
 -/
 alias Set.subset_iff := Set.subset_def
-
-
--- import Game.Metadata.Delaborator
--- import Game.Metadata.DelaboratorFunOnProd
--- import Game.Metadata.SetBuilder    -- Marcus: This file is just comment!? So I removed it.
 
 #min_imports
