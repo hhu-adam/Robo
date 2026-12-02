@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Game v4.31.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-27\n"
+"POT-Creation-Date: 2026-12-02\n"
 "PO-Revision-Date: 2026-07-13 16:00+0200\n"
 "Last-Translator: \n"
 "Language-Team: none\n"
@@ -12,18 +12,6 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Generator: Claude Code (pretraducción)\n"
-
-#: GameServer/RpcHandlers.lean:33
-msgid "level completed! 🎉"
-msgstr "– ¡Problema resuelto! –"
-
-#: GameServer/RpcHandlers.lean:41
-msgid "level completed with warnings… 🎭"
-msgstr "– ¡Problema resuelto! Pero no del todo como estaba previsto … –"
-
-#: GameServer/RpcHandlers.lean:54
-msgid "intermediate goal solved! 🎉"
-msgstr "– ¡Objetivo intermedio conseguido! –"
 
 #. §0: `f`
 #. §1: ```
@@ -9010,6 +8998,20 @@ msgstr "¡Explora un universo desconocido con tu duende inteligente Glifo!"
 #: Game.lean:41
 msgid "[Game] CaptionLong"
 msgstr "Este juego ilustra la demostración de teoremas con Lean mediante diversos temas de la etapa inicial del grado en Matemáticas."
+
+#: Game.lean:42
+#, fuzzy
+msgid "[Game] Prerequisites"
+msgstr "Álgebra lineal, cálculo, teoría de conjuntos, lógica"
+
+#~ msgid "level completed! 🎉"
+#~ msgstr "– ¡Problema resuelto! –"
+
+#~ msgid "level completed with warnings… 🎭"
+#~ msgstr "– ¡Problema resuelto! Pero no del todo como estaba previsto … –"
+
+#~ msgid "intermediate goal solved! 🎉"
+#~ msgstr "– ¡Objetivo intermedio conseguido! –"
 
 #~ msgid ""
 #~ "Intro Cantor L10: Show that there are no surjective mappings §0 by interpreting\n"

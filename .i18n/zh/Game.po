@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Game v4.29.1\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-27\n"
+"POT-Creation-Date: 2026-12-02\n"
 "PO-Revision-Date: \n"
 "Last-Translator: \n"
 "Language-Team: none\n"
@@ -11,18 +11,6 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "X-Generator: Poedit 3.9\n"
-
-#: GameServer/RpcHandlers.lean:33
-msgid "level completed! 🎉"
-msgstr "– 关卡完成！ –"
-
-#: GameServer/RpcHandlers.lean:41
-msgid "level completed with warnings… 🎭"
-msgstr "– 关卡完成！但不完全是按预想的方式 –"
-
-#: GameServer/RpcHandlers.lean:54
-msgid "intermediate goal solved! 🎉"
-msgstr "– 中间目标证明完成！ –"
 
 #. §0: `f`
 #. §1: ```
@@ -9018,6 +9006,20 @@ msgstr "和你的智能精灵司南一起探索一个陌生的宇宙！"
 #: Game.lean:41
 msgid "[Game] CaptionLong"
 msgstr "本游戏通过数学本科入门阶段的若干主题，展示如何在 Lean 中进行定理证明。"
+
+#: Game.lean:42
+#, fuzzy
+msgid "[Game] Prerequisites"
+msgstr "线性代数、微积分、集合论、逻辑"
+
+#~ msgid "level completed! 🎉"
+#~ msgstr "– 关卡完成！ –"
+
+#~ msgid "level completed with warnings… 🎭"
+#~ msgstr "– 关卡完成！但不完全是按预想的方式 –"
+
+#~ msgid "intermediate goal solved! 🎉"
+#~ msgstr "– 中间目标证明完成！ –"
 
 #~ msgid ""
 #~ "Intro Cantor L10: Show that there are no surjective mappings §0 by interpreting\n"

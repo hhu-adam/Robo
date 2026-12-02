@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Game v4.23.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-27\n"
+"POT-Creation-Date: 2026-12-02\n"
 "PO-Revision-Date: \n"
 "Last-Translator: \n"
 "Language-Team: none\n"
@@ -11,18 +11,6 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "X-Generator: Poedit 3.10\n"
-
-#: GameServer/RpcHandlers.lean:33
-msgid "level completed! 🎉"
-msgstr "– Problem solved! –"
-
-#: GameServer/RpcHandlers.lean:41
-msgid "level completed with warnings… 🎭"
-msgstr "– Problem solved.  But not quite as intended … –"
-
-#: GameServer/RpcHandlers.lean:54
-msgid "intermediate goal solved! 🎉"
-msgstr "– Intermediate goal achieved! –"
 
 #. §0: `f`
 #. §1: ```
@@ -8855,7 +8843,16 @@ msgstr "This game illustrates theorem proving in Lean using various topics from 
 
 #: Game.lean:42
 msgid "[Game] Prerequisites"
-msgstr "Linear Algebra, Analysis, Set Theory, Logic"
+msgstr "Linear Algebra, Calculus, Set Theory, Logic"
+
+#~ msgid "level completed! 🎉"
+#~ msgstr "– Problem solved! –"
+
+#~ msgid "level completed with warnings… 🎭"
+#~ msgstr "– Problem solved.  But not quite as intended … –"
+
+#~ msgid "intermediate goal solved! 🎉"
+#~ msgstr "– Intermediate goal achieved! –"
 
 #~ msgid ""
 #~ "Intro Cantor L10: Show that there are no surjective mappings §0 by interpreting\n"
