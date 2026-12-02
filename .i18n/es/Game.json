@@ -32,7 +32,7 @@
  "§0 es la matriz §1 (con valores en §2) con un §3 en la posición §4 y cero en el resto.\n\nSe trata de un caso particular de §5, que también puede no ser cuadrada y tomar un valor §6 arbitrario de un anillo cualquiera.\nAquí usamos §7 simplemente como abreviatura.",
  "§0 is what is looked for": "**Glifo**: §0 es lo que andas buscando.",
  "§0 is useful. §1 says that each strictly monotone mapping\nis injective. To show that a mapping is monotone one can use e.g. §2 or §3,\nwhich says that for uneven §4, §5 is monotone.":
- "**Tú**: Mmm, esto ya es un poco más difícil…\n\n**Glifo**: Pues yo ahora mismo tampoco tengo ninguna buena idea.\n\nEn ese momento oís susurrar a alguien entre la multitud: §0 …\n\n**Glifo**: Ah, sí. Existe este lema §1: toda aplicación estrictamente monótona es inyectiva. Y también hay un montón de lemas con los que se puede demostrar que ciertas aplicaciones son monótonas. Por ejemplo:\n\n§2 – la suma de dos aplicaciones estrictamente monótonas vuelve a ser estrictamente monótona\n\n§3 – para §4 impar, §5 es estrictamente monótona\n\n¿Lo intentamos con eso?",
+ "**Tú**: Mmm, esto ya es un poco más difícil…\n\n**Glifo**: Pues yo ahora mismo tampoco tengo ninguna buena idea.\n\nEn ese momento oís susurrar a alguien entre la multitud: §0 …\n\n**Glifo**: Ah, sí. Existe este lema §1: toda aplicación estrictamente monótona es inyectiva. Y también hay un montón de lemas con los que se puede demostrar que ciertas aplicaciones son monótonas. Por ejemplo:\n\n- §2 – la suma de dos aplicaciones estrictamente monótonas vuelve a ser estrictamente monótona\n- §3 – para §4 impar, §5 es estrictamente monótona\n\n¡Te propongo que empieces con §1!",
  "§0 is trivial": "**Tú**: §0. ¿No es eso una trivialidad? ¡Espera un momento!",
  "§0 is the “subset” consisting of *all* elements of type §1.\n\nWith §2, you convert an equation of the form §3 into the\nstatement §4.":
  "§0 es el \"sub\"conjunto que consta de *todos* los elementos de tipo §1.\n\nCon §2 transformas una igualdad de la forma §3 en el enunciado §4.",
@@ -323,8 +323,6 @@
  "**Glifo**: Ahora tienes a tu disposición §0 para reducir el if-then-else.",
  "Try §0 to focus on position §1.":
  "**Tú**: ¿Y ahora?\n\n**Glifo**: Con §0 podrías concentrarte en la entrada de la matriz en la posición §1.",
- "Try §0 to fix skewed order":
- "**Tú**: Hmm, ahora está del revés.\n\n**Glifo**: ¡Acuérdate de §0!\n\n**Tú**: Es verdad, eso ya lo necesitamos con aquel tipo tan raro de las cintas transportadoras.",
  "Try §0 to construct §1, Try §2 and §3":
  "**Tú**: Con §0, primero me construyo el elemento §1 que quiero utilizar…\n\n**Glifo**: … y luego aplicas §2 y §3. Exacto.",
  "Try §0 to approach injectivity §1":

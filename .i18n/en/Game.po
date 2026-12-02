@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Game v4.23.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-27\n"
+"POT-Creation-Date: 2026-12-02\n"
 "PO-Revision-Date: \n"
 "Last-Translator: \n"
 "Language-Team: none\n"
@@ -8145,30 +8145,30 @@ msgid ""
 "This looks bad.  Try something else."
 msgstr ""
 
-#: Game/Levels/Mono/L05_StrictMono.lean:42
-#: Game/Levels/Mono/L05_StrictMono.lean:46
+#: Game/Levels/Mono/L05_StrictMono.lean:49
+#: Game/Levels/Mono/L05_StrictMono.lean:53
 msgid "Try again from the beginning"
 msgstr "**Scribble**: I think this path is unnecessarily difficult. Better start again from the beginning!"
 
 #. §0: `Odd 3`
-#: Game/Levels/Mono/L05_StrictMono.lean:56
+#: Game/Levels/Mono/L05_StrictMono.lean:63
 msgid "§0 is trivial"
 msgstr "**You**: §0. Isn't that trivial? Wait a minute!"
 
-#: Game/Levels/Mono/L05_StrictMono.lean:59
+#: Game/Levels/Mono/L05_StrictMono.lean:66
 msgid "The next part is elementary"
 msgstr "**You**: Ha! And the rest is probably elementary."
 
 #. §0: `unfold`
 #. §1: `StrictMono`
-#: Game/Levels/Mono/L05_StrictMono.lean:67
+#: Game/Levels/Mono/L05_StrictMono.lean:74
 msgid "Use §0 to look into definition of §1"
 msgstr ""
 "**You**: Or is it …? \n"
 "\n"
 "**Scribble**: Yes, yes. Why don't you §0 the definition of §1, so you see what you're doing?"
 
-#: Game/Levels/Mono/L05_StrictMono.lean:71
+#: Game/Levels/Mono/L05_StrictMono.lean:78
 msgid "[Doc.Theorem] StrictMono.injective"
 msgstr "Every strictly monotonic map (between suitable domains and ranges) is injective."
 
@@ -8177,7 +8177,7 @@ msgstr "Every strictly monotonic map (between suitable domains and ranges) is in
 #. §2: `h_odd : Odd n`
 #. §3: `Odd.strictMono_pow h_odd`
 #. §4: `h_odd.strictMono_pow`
-#: Game/Levels/Mono/L05_StrictMono.lean:74
+#: Game/Levels/Mono/L05_StrictMono.lean:81
 msgid ""
 "[Doc.Theorem] Odd.strictMono_pow\n"
 "for odd §0, §1 is strictly monotonous\n"
@@ -8190,7 +8190,7 @@ msgstr ""
 #. §0: `f`
 #. §1: `g`
 #. §2: `f + g`
-#: Game/Levels/Mono/L05_StrictMono.lean:80
+#: Game/Levels/Mono/L05_StrictMono.lean:87
 msgid ""
 "[Doc.Theorem] StrictMono.add\n"
 "if §0 and §1 strictly monotonous, then also §2 strictly monotonous"
@@ -11927,6 +11927,10 @@ msgstr "Explore a different universe with your smart-elf Scribble!"
 #: Game.lean:50
 msgid "[Game] CaptionLong"
 msgstr "This game illustrates theorem proving in Lean using various topics from the first year of a typical bachelor's degree programme in mathematics."
+
+#: Game.lean:51
+msgid "[Game] Prerequisites"
+msgstr "Linear Algebra, Analysis, Set Theory, Logic"
 
 #~ msgid "Conclusion Cantor L09 - 1"
 #~ msgstr "**You**: Now I would like to solve the original problem again using this general form."

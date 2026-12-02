@@ -30,7 +30,7 @@
  "§0 是一个 §1 矩阵（取值于 §2），在 §4 位置是 §3，其余地方全是 0。\n\n这是更一般的 §5 的一个特例；后者也可以不是方阵，并且可以取自任意环的任意值 §6。\n这里我们只是把 §7 当作缩写来用。",
  "§0 is what is looked for": "**司南**：§0 就是你要找的。",
  "§0 is useful. §1 says that each strictly monotone mapping\nis injective. To show that a mapping is monotone one can use e.g. §2 or §3,\nwhich says that for uneven §4, §5 is monotone.":
- "**你**：嗯，这个有点更难了……\n\n**司南**：我现在也没什么好主意。\n\n这时你们听到人群里有人小声嘀咕：§0……\n\n**司南**：啊，对。这里有个引理 §1：每个严格单调的映射都是单射。还有一大堆引理可以用来证明映射是单调的。比如：\n\n§2 – 两个严格单调映射的和仍然严格单调\n\n§3 – 对于奇数 §4，§5 是严格单调的\n\n要不要用这个试试看？",
+ "**你**：嗯，这个有点更难了……\n\n**司南**：我现在也没什么好主意。\n\n这时你们听到人群里有人小声嘀咕：§0……\n\n**司南**：啊，对。这里有个引理 §1：每个严格单调的映射都是单射。还有一大堆引理可以用来证明映射是单调的。比如：\n\n- §2 – 两个严格单调映射的和仍然严格单调\n- §3 – 对于奇数 §4，§5 是严格单调的\n\n我建议你先从 §1 入手！",
  "§0 is trivial": "**你**：§0。这不是显然的吗？等等！",
  "§0 is the “subset” consisting of *all* elements of type §1.\n\nWith §2, you convert an equation of the form §3 into the\nstatement §4.":
  "§0 是由类型为 §1 的*所有*元素组成的“子”集合。\n\n用 §2 你可以把一个形如 §3 的等式转成命题 §4。",
@@ -271,8 +271,6 @@
  "Try §0 to reduce if-then-else": "**司南**：现在你可以用 §0 把 if-then-else 化简掉。",
  "Try §0 to focus on position §1.":
  "**你**：然后呢？\n\n**司南**：用 §0 的话，你可以把注意力集中到矩阵在 §1 位置的那个条目上。",
- "Try §0 to fix skewed order":
- "**你**：嗯，现在顺序反了。\n\n**司南**：想想 §0！\n\n**你**：对哦，我们之前在那个玩传送带的怪人那里就已经用过这个了。",
  "Try §0 to construct §1, Try §2 and §3":
  "**你**：对于 §0，我先构造出我想用的元素 §1……\n\n**司南**：……然后你用 §2 和 §3。没错。",
  "Try §0 to approach injectivity §1": "**司南**：单射性是更难的那部分。先用 §0 开个头。",
