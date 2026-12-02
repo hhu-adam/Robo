@@ -11,3 +11,6 @@ images/tmp-download/
 min_placeholders/
 .vscode/
 *.mo
+
+# Python
+__pycache__/
