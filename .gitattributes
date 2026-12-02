@@ -1,0 +1,13 @@
+# Merge translations entry by entry instead of line by line.
+# The drivers are configured per clone (worktrees share the configuration):
+#
+#   git config merge.po.name "gettext po merge"
+#   git config merge.po.driver "python3 .i18n/po-merge.py %O %A %B"
+#   git config merge.generated.name "keep ours; regenerate after merging"
+#   git config merge.generated.driver true
+#
+# Without this configuration git falls back to its usual line-based merge.
+# After a merge: lake build, .i18n/normalize-po.sh, regenerate the json files.
+.i18n/*/Game.po          merge=po
+.i18n/template/Game.pot  merge=generated
+.i18n/*/Game.json        merge=generated
