@@ -1064,7 +1064,7 @@ msgid "Two mappings with the same range and domain are equal if\n"
 "§0\n"
 "for mappings §1 is converted by §2\n"
 "into the equation\n"
-"§3."
+"§3"
 msgstr ""
 
 #. §0: `generalize`

@@ -168,7 +168,7 @@ for mappings `f g : X → Y` is converted by `funext x`
 into the equation
 ```
 f x = g x
-```.
+```
 -/
 TacticDoc funext
 
