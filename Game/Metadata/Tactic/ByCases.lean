@@ -4,7 +4,7 @@ import Lean.Meta.Tactic.Intro
 
 open Lean Meta Elab Tactic
 
-syntax (name := Robo.by_cases) "by_cases " (atomic(ident " : "))? term : tactic
+syntax (name := Robo.by_cases) (priority := high) "by_cases " (atomic(ident " : "))? term : tactic
 
 @[tactic Robo.by_cases] def evalByCases : Tactic := fun stx => withMainContext do
   let h ← mkFreshBinderNameForTactic <| (stx[1].getArgs.getD 0 (mkIdent `h) |>.getId)
