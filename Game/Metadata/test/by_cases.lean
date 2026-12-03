@@ -2,7 +2,7 @@ import Game.Metadata.Tactic.ByCases
 import Mathlib
 
 -- Note: In the game `tactic.hygienic` is always `false`
--- set_option tactic.hygienic false
+set_option tactic.hygienic false
 
 set_option hygiene false
 
@@ -38,3 +38,15 @@ example : A ∨ ¬ A := by
   . right
     fail_if_success exact h
     assumption
+
+-- An error in the proposition should be reported exactly once.
+/--
+error: Unknown identifier `i`
+---
+error: unsolved goals
+⊢ True
+-/
+#guard_msgs in
+example : True := by
+  by_cases h : Even i
+  all_goals trivial
