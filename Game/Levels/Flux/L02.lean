@@ -1,7 +1,7 @@
 import Game.Metadata
 import Mathlib.LinearAlgebra.AffineSpace.Slope
 
-World "Slope"
+World "Flux"
 Level 2
 
 Statement {x y : ℝ} (h : x ≠ y) :

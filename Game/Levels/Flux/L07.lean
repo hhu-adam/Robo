@@ -1,6 +1,6 @@
 import Game.Metadata
 
-World "Slope"
+World "Flux"
 Level 7
 
 open Topology Filter Metric Set

@@ -211,7 +211,7 @@ attribute [game_simp] gt_iff_lt Set.mem_setOf_eq
 -- Shade, L11_Boss:
 attribute [game_simp] gt_iff_lt Set.mem_setOf_eq
 
--- Slope, L06:
+-- Flux, L06:
 attribute [game_simp] nhdsWithin_univ eq_self
 
 -- Cauchy, L01:

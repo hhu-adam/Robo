@@ -1,7 +1,7 @@
 import Game.Metadata
 import Mathlib.Analysis.Calculus.Deriv.Slope
 
-World "Slope"
+World "Flux"
 Level 12
 
 open Topology Filter
