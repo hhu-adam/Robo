@@ -829,7 +829,7 @@ msgstr ""
 "You can break down an assumption of the form §19 into its components \n"
 "§21\n"
 "using\n"
-"§20."
+"§20"
 
 #. §0: `P : A → Prop`
 #. §1: `∀ a : A, P a`
@@ -1371,12 +1371,12 @@ msgid ""
 "§0\n"
 "for mappings §1 is converted by §2\n"
 "into the equation\n"
-"§3."
+"§3"
 msgstr ""
 "Two maps with the same range and the same domain are equal if they take the same values on all elements of the domain. The tactic §2 transforms a goal of the form \n"
 "§0\n"
 "for maps §1 into a goal of the form\n"
-"§3."
+"§3"
 
 #. §0: `generalize`
 #. §1: `generalize h : a = b`
@@ -1877,7 +1877,7 @@ msgstr ""
 "* §15: If §16 has arguments, e.g. §17 in \n"
 "§18 \n"
 "  or in \n"
-"§19, \n"
+"§19\n"
 "  §20 searches the goal from left to right for a matching expression and then replaces *all* occurrences *of the first* expression that it finds.\n"
 "With §21, you can replace all occurrences of the §22nd expression that is found instead. \n"
 "\n"
@@ -6558,7 +6558,7 @@ msgid ""
 "§2\n"
 msgstr ""
 "**Scribble**: §0 is, of course, defined as §1. It's best to write this out explicitly everywhere from the beginning:\n"
-"§2.\n"
+"§2\n"
 " \n"
 
 #. §0: `obtain`
