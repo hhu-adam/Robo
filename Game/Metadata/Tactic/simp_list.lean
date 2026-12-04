@@ -214,6 +214,9 @@ attribute [game_simp] gt_iff_lt Set.mem_setOf_eq
 -- Flux, L06:
 attribute [game_simp] nhdsWithin_univ eq_self
 
+-- Flux, L09:
+attribute [game_simp] abs_eq_neg_self
+
 -- Cauchy, L01:
 attribute [game_simp] Polynomial.eval_add Polynomial.eval_pow Polynomial.eval_X Polynomial.eval_one
 

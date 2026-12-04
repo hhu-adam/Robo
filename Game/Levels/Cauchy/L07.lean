@@ -47,4 +47,5 @@ TheoremDoc hasDerivAt_exp as "(hasDerivAt_exp)"
 
 NewTheorem HasDerivAt.mul Real.hasDerivAt_exp hasDerivAt_exp
 
+NewTactic convert
 NewHiddenTactic «convert!»
