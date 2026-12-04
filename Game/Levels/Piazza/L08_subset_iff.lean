@@ -34,7 +34,7 @@ end Set
 NewDefinition Subset
 
 /---/
-TheoremDoc Finset.subset_iff as "subset_iff" in "Set"
+TheoremDoc Finset.subset_iff as "Finset.subset_iff" in "Set"
 NewTheorem Finset.subset_iff
 
 
