@@ -1,11 +1,14 @@
+# Translator:
+# Iveta Gencheva <https://github.com/eeveegen>
+# Pre-translation: ChatGPT
 msgid ""
 msgstr ""
 "Project-Id-Version: Game v4.31.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-07-27\n"
 "PO-Revision-Date: \n"
-"Last-Translator: \n"
-"Language-Team: none\n"
+"Last-Translator: Iveta Gencheva <https://github.com/eeveegen>\n"
+"Language-Team: Bulgarian\n"
 "Language: bg\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -1544,7 +1547,7 @@ msgid ""
 "§0\n"
 "for mappings §1 is converted by §2\n"
 "into the equation\n"
-"§3."
+"§3"
 msgstr ""
 "Две отображения с една и съща област на дефиниция и област на стойности са равни, ако\n"
 "приемат едни и същи стойности за всички елементи от областта на дефиниция.\n"
@@ -1552,7 +1555,7 @@ msgstr ""
 "§0\n"
 "за отображения §1 се преобразува от §2\n"
 "в уравнението\n"
-"§3."
+"§3"
 
 #. §0: `generalize`
 #. §1: `generalize h : a = b`

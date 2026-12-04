@@ -1,11 +1,15 @@
+# Translators:
+# Shuai Zhao <https://github.com/LazyThree>
+# John Lü <https://github.com/johnlyu2>
+# Pre-translation: ChatGPT
 msgid ""
 msgstr ""
 "Project-Id-Version: Game v4.29.1\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-02\n"
 "PO-Revision-Date: \n"
-"Last-Translator: \n"
-"Language-Team: none\n"
+"Last-Translator: Boris Nagaev <https://github.com/starius>\n"
+"Language-Team: Chinese (Simplified)\n"
 "Language: zh_CN\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -1847,6 +1851,33 @@ msgstr ""
 "§0\n"
 "表示 §1 的两个子集（也就是 §2），那么 §3 会把目标变成下面这个等价：\n"
 "§4"
+
+#. §0: ```
+#. f = g
+#. ```
+#. §1: `f g : X → Y`
+#. §2: `funext x`
+#. §3: ```
+#. f x = g x
+#. ```
+#: Game/Doc/Tactic.lean:160
+msgid ""
+"Two mappings with the same range and domain are equal if\n"
+"they take the same values on all elements of the domain.\n"
+"A proof goal of the form\n"
+"§0\n"
+"for mappings §1 is converted by §2\n"
+"into the equation\n"
+"§3"
+msgstr ""
+"两个映射如果陪域和定义域相同，并且在定义域的所有元素上取到的值都一样，那它们就相等。\n"
+"一个形如\n"
+"§0\n"
+"的目标\n"
+"对于映射 §1\n"
+"可以用 §2 转化为等式\n"
+"§3\n"
+"。"
 
 #. §0: `fin_cases i`
 #. §1: `i`

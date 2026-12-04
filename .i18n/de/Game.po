@@ -1876,6 +1876,31 @@ msgstr ""
 "für zwei Teilmengen von §1 (also für §2), so überführt §3 das Beweisziel in die Äquivalenz\n"
 "§4"
 
+#. §0: ```
+#. f = g
+#. ```
+#. §1: `f g : X → Y`
+#. §2: `funext x`
+#. §3: ```
+#. f x = g x
+#. ```
+#: Game/Doc/Tactic.lean:160
+msgid ""
+"Two mappings with the same range and domain are equal if\n"
+"they take the same values on all elements of the domain.\n"
+"A proof goal of the form\n"
+"§0\n"
+"for mappings §1 is converted by §2\n"
+"into the equation\n"
+"§3"
+msgstr ""
+"Zwei Abbildungen mit demselben Werte- und Definitionsbereich sind gleich, wenn sie auf allen Elementen des Definitionsbereichs dieselben Werte annehmen.\n"
+"Ein Beweisziel der Form\n"
+"§0\n"
+"für Abbildungen §1 wird durch §2 in die Gleichung\n"
+"§3\n"
+"überführt."
+
 #. §0: `fin_cases i`
 #. §1: `i`
 #. §2: `fin_cases i`

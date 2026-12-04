@@ -1,11 +1,14 @@
+# Translator:
+# Ruslan Shvedov <https://github.com/rnsatg>
+# Pre-translation: ChatGPT
 msgid ""
 msgstr ""
 "Project-Id-Version: Game v4.31.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-02\n"
 "PO-Revision-Date: \n"
-"Last-Translator: \n"
-"Language-Team: none\n"
+"Last-Translator: Boris Nagaev <https://github.com/starius>\n"
+"Language-Team: Russian\n"
 "Language: ru\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -940,7 +943,7 @@ msgstr ""
 "\n"
 "§20\n"
 "разобрать на части\n"
-"§21."
+"§21"
 
 #. §0: `P : A → Prop`
 #. §1: `∀ a : A, P a`
@@ -1848,6 +1851,30 @@ msgstr ""
 "§0\n"
 "стоит равенство двух подмножеств §1 (то есть §2), то §3 превращает цель в эквивалентность\n"
 "§4"
+
+#. §0: ```
+#. f = g
+#. ```
+#. §1: `f g : X → Y`
+#. §2: `funext x`
+#. §3: ```
+#. f x = g x
+#. ```
+#: Game/Doc/Tactic.lean:160
+msgid ""
+"Two mappings with the same range and domain are equal if\n"
+"they take the same values on all elements of the domain.\n"
+"A proof goal of the form\n"
+"§0\n"
+"for mappings §1 is converted by §2\n"
+"into the equation\n"
+"§3"
+msgstr ""
+"Два отображения с одной и той же областью значений и областью определения равны, если на всех элементах области определения они принимают одни и те же значения.\n"
+"Цель вида\n"
+"§0\n"
+"для отображений §1 превращается с помощью §2 в равенство\n"
+"§3"
 
 #. §0: `fin_cases i`
 #. §1: `i`
