@@ -11,10 +11,7 @@ fact directly: a neighborhood filter within any set is at most the full neighbor
 is `nhdsWithin_le_nhds`, and it is the form we use throughout the rest of the planet.
 -/
 
-Introduction "**Du**:  Was hat sie gesagt?
-
-**Robo**: `nhdsWithin_le_nhds`.  Kannst du ja auch mal ausprobieren!
-"
+Introduction "Intro Flux L07: `nhdsWithin_le_nhds`"
 
 /---/
 TheoremDoc nhdsWithin_le_nhds as "nhdsWithin_le_nhds" in "Function"

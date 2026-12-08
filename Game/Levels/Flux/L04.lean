@@ -18,36 +18,15 @@ TheoremDoc tendsto_const_nhds as "tendsto_const_nhds" in "Function"
 
 Statement (a c : ℝ) :
     Tendsto (fun (x : ℝ) => c) (𝓝 a) (𝓝 c) := by
-  Hint "**Du**: Das sieht jetzt aber komplizierter aus.
-
-  **Robo**:  Nee, das ist nur kompliziert aufgeschrieben.
-  `Tendsto f (𝓝 a) (𝓝 c)` bedeutet, dass $f(x)$ gegen $c$ konvergiert, wenn $x$ gegen $a$ konvergiert.
-
-  **Du**:  Aber das ist wieder mit diesen … Nachbarschafts …
-
-  **Robo**:  Ja, ja.  Das ist hier mit Umgebungsfiltern formuliert.
-  Also, eigentlich bedeutet `Tendsto f (𝓝 a) (𝓝 c)`:
-
-  > Für jede Umgebung $U$ von $c$
-  > ist $f^\{-1}(U)$ eine Umgebung von $a$
-
-  Das ist die allgemeine Definition von Stetigkeit an einer Stelle $a$ mit Funktionswert $c$.
-  Aber wir reden hier ja über Abbildungen $f$ von $\\mathbb\{R}$ nach $\\mathbb\{R}$.
-  Also kann man das auch einfach lesen als $f(x) \\to c$ für $x \\to a$.
-
-  **Du**: Na gut.  Und die Funktion, um die es geht, ist … die konstante Abbildung!
-  Na dann sollte das ja offensichtlich sein.
-
-  **Robo**:  Sag ich doch.  Ich glaube, du kannst einfach `tendsto_const_nhds` anwenden."
+  Hint "[Hint flux04a] `Tendsto f (𝓝 a) (𝓝 c)` means that $f(x)$ converges to $c$ as $x$ converges to $a$.
+    In terms of neighbourhood filters: for every neighbourhood $U$ of c, the preimage $f^\{-1}(U)$ is a neighbourhood of a.
+    This is continuity at a with value c.
+    For maps $f$ from $\\mathbb\{R}$ to R, read it as $f(x) \\to c$ for $x \\to a$.
+    The map is constant, so use `tendsto_const_nhds`."
   apply tendsto_const_nhds
 
 
-Conclusion "**Schnecke**:  Kommt ihr zurecht?
-
-**Robo**:  Glaub schon!  Lass dich nicht stören.
-
-**Schnecke**:  Bei mir ist alles glatt.
-Ich werde mal ein Epsilon höher kriechen."
+Conclusion "Conclusion Flux L04"
 
 NewTheorem tendsto_const_nhds
 NewDefinition Filter.Tendsto

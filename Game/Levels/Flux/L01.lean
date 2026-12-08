@@ -4,16 +4,12 @@ import Mathlib.LinearAlgebra.AffineSpace.Slope
 World "Flux"
 Level 1
 
-Introduction "Die Notizen sind nicht schwer zu finden.
-Ihr beugt euch über das erste Blatt."
+Introduction "Intro Flux L01"
 
 Statement {x y : ℝ} {f : ℝ → ℝ} :
     slope f x y = (f y - f x) / (y - x)  := by
-  Hint "**Du**: `slope` heißt Steigung, oder?
-
-  **Robo**: Ja, genau – `slope f x y` ist die mittlere Steigung der Funktion `f` zwischen `x` und `y`.
-  Und die kann man genau so ausrechnen, wie es hier steht.
-  Du kannst einfach die linke Seite mit `slope_def_field` umformen."
+  Hint "[Hint flux01a] `slope` is the slope function: `slope f x y` is the average slope of `f` between `x` and `y`.
+    Rewrite the left side with `slope_def_field`."
   rw [slope_def_field]
 
 /---/

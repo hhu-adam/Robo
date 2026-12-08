@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Game v4.22.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-02\n"
+"POT-Creation-Date: 2026-12-08\n"
 "PO-Revision-Date: \n"
 "Last-Translator: \n"
 "Language-Team: none\n"
@@ -1876,31 +1876,6 @@ msgstr ""
 "für zwei Teilmengen von §1 (also für §2), so überführt §3 das Beweisziel in die Äquivalenz\n"
 "§4"
 
-#. §0: ```
-#. f = g
-#. ```
-#. §1: `f g : X → Y`
-#. §2: `funext x`
-#. §3: ```
-#. f x = g x
-#. ```
-#: Game/Doc/Tactic.lean:160
-msgid ""
-"Two mappings with the same range and domain are equal if\n"
-"they take the same values on all elements of the domain.\n"
-"A proof goal of the form\n"
-"§0\n"
-"for mappings §1 is converted by §2\n"
-"into the equation\n"
-"§3"
-msgstr ""
-"Zwei Abbildungen mit demselben Werte- und Definitionsbereich sind gleich, wenn sie auf allen Elementen des Definitionsbereichs dieselben Werte annehmen.\n"
-"Ein Beweisziel der Form\n"
-"§0\n"
-"für Abbildungen §1 wird durch §2 in die Gleichung\n"
-"§3\n"
-"überführt."
-
 #. §0: `fin_cases i`
 #. §1: `i`
 #. §2: `fin_cases i`
@@ -1933,7 +1908,7 @@ msgid ""
 "§0\n"
 "for mappings §1 is converted by §2\n"
 "into the equation\n"
-"§3."
+"§3"
 msgstr ""
 "Zwei Abbildungen mit demselben Werte- und Definitionsbereich sind gleich, wenn sie auf allen Elementen des Definitionsbereichs dieselben Werte annehmen.\n"
 "Ein Beweisziel der Form\n"
@@ -9994,8 +9969,7 @@ msgid ""
 msgstr ""
 
 #. §0: `Filter.mem_of_superset`
-#: Game/Levels/Cartan/L02.lean:29
-#: Game/Levels/Cartan/L02.lean:35
+#: Game/Levels/Cartan/L02.lean:29 Game/Levels/Cartan/L02.lean:35
 #: Game/Levels/Cartan/L08.lean:26
 msgid "Second filter axiom says filter is upward closed (§0)."
 msgstr ""
@@ -10066,8 +10040,7 @@ msgid "[Hint fjpr0] First establish §0 with §1."
 msgstr ""
 
 #. §0: `filter_upwards [«{h_even}»]`
-#: Game/Levels/Cartan/L06.lean:13
-#: Game/Levels/Cartan/L07.lean:21
+#: Game/Levels/Cartan/L06.lean:13 Game/Levels/Cartan/L07.lean:21
 #, fuzzy
 msgid "[Hint 4j4cl] Try §0."
 msgstr "**Robo**: Vertausch erst einmal mit §0 die beiden Seiten der Gleichung."
@@ -11549,280 +11522,649 @@ msgstr ""
 "\n"
 "**Vanessa** *(in feiner Schmetterlingsstimme)*:  Willkommen beim schönsten und längsten Sonnenaufgang des gesamten Formaloversums!"
 
-#. §0: `slope_def_field`
-#: Game/Levels/Slope/L01.lean:9
-#, fuzzy
-msgid "[Hint sldf] Rewrite with §0."
-msgstr "**Robo**: Das sieht gut aus. Aber glaub mir, die Fallunterscheidung ist ganz unnötig. Du könntest auch einfach §0 verwenden. Probiers mal!"
-
-#. §0: `grind`
-#: Game/Levels/Slope/L02.lean:11
-#: Game/Levels/Slope/L02.lean:14
-#, fuzzy
-msgid "[Hint sll2] Try §0."
-msgstr "**Robo**: Diesmal kannst du einfach wieder §0 verwenden."
-
-#. §0: `Tendsto f (𝓝 a) (𝓝 b)`
-#. §1: `f x`
-#. §2: `b`
-#. §3: `x`
-#. §4: `a`
-#. §5: $\\lim_{x \\to a} f(x) = b$
-#. §6: `𝓝 a`
-#. §7: `𝓝[s] a`
-#. §8: `𝓝 a`
-#. §9: `a`
-#. §10: `f`
-#. §11: `a`
-#. §12: `b`
-#: Game/Levels/Slope/L04.lean:8
-msgid ""
-"§0 says that §1 approaches §2 as §3 approaches §4 —\n"
-"in usual notation, §5.\n"
-"\n"
-"You already met the neighborhoods §6 and §7 on the planet *Espresso*.\n"
-"Since §8 consists of the points near §9, the whole statement reads:\n"
-"§10 sends points near §11 to points near §12."
+#: Game/Levels/Flux/L01.lean:7
+msgid "Intro Flux L01"
 msgstr ""
+"Die Notizen sind nicht schwer zu finden.\n"
+"Ihr beugt euch über das erste Blatt."
+
+#. §0: `slope`
+#. §1: `slope f x y`
+#. §2: `f`
+#. §3: `x`
+#. §4: `y`
+#. §5: `slope_def_field`
+#: Game/Levels/Flux/L01.lean:11
+msgid ""
+"[Hint flux01a] §0 is the slope function: §1 is the average slope of §2 between §3 and §4.\n"
+"Rewrite the left side with §5."
+msgstr ""
+"**Du**:  §0 heißt Steigung, oder?\n"
+"\n"
+"**Robo**:  Ja, genau – §1 ist die mittlere Steigung der Funktion §2 zwischen §3 und §4.\n"
+"Und die kann man genau so ausrechnen, wie es hier steht.\n"
+"Du kannst einfach die linke Seite mit §5 umformen."
+
+#. §0: `1`
+#: Game/Levels/Flux/L02.lean:10
+msgid ""
+"[Hint flux02a] The identity function has slope §0.\n"
+"Unfold the definition as before."
+msgstr ""
+"**Du**:  Und hier steht, dass die Identität Steigung §0 hat?\n"
+"\n"
+"**Robo**:  Ja. Setz einfach wie eben die Definition ein.\n"
+"Der Rest müsste dann wie von selbst gehen."
+
+#: Game/Levels/Flux/L02.lean:13 Game/Levels/Flux/L02.lean:16
+msgid "[Hint flux02b] Coffee bean"
+msgstr "Robo reicht dir eine Kaffeebohne."
+
+#: Game/Levels/Flux/L03.lean:7
+msgid "Intro Flux L03"
+msgstr "Auf dem nächsten Blatt steht noch ein Beispiel."
+
+#: Game/Levels/Flux/L03.lean:15
+msgid "Conclusion Flux L03"
+msgstr ""
+"Die Schnecke hat sich inzwischen ein ganzes Stück am Stängel nach oben gearbeitet.\n"
+"Sie kriecht einerseits so langsam, dass ihr nie eine Bewegung seht, und andererseits so schnell, dass sie jedes Mal, wenn ihr aufschaut, wieder ein Stück weiter ist."
 
 #. §0: `c`
-#. §1: `a`
-#. §2: `c`
-#. §3: `tendsto_const_nhds`
-#: Game/Levels/Slope/L04.lean:20
-msgid ""
-"[Hint tcnst] The constant function sends every point to §0 — in\n"
-"particular, points near §1 go to points near §2. This is the theorem\n"
-"§3; apply it."
+#. §1: `c`
+#: Game/Levels/Flux/L04.lean:16
+msgid "Die konstante Abbildung mit Wert §0 konvergiert überall gegen §1."
 msgstr ""
 
-#. §0: `0`
-#. §1: `|0| = 0`
-#. §2: `Continuous.tendsto'`
-#: Game/Levels/Slope/L05.lean:14
+#. §0: `Tendsto f (𝓝 a) (𝓝 c)`
+#. §1: $f(x)$
+#. §2: $c$
+#. §3: $x$
+#. §4: $a$
+#. §5: $U$
+#. §6: $f^{-1}(U)$
+#. §7: $f$
+#. §8: $\\mathbb{R}$
+#. §9: $f(x) \\to c$
+#. §10: $x \\to a$
+#. §11: `tendsto_const_nhds`
+#: Game/Levels/Flux/L04.lean:21
 msgid ""
-"[Hint ctdst] The absolute value function is continuous, so its limit\n"
-"at §0 is simply its value there: §1. In Lean, apply the theorem\n"
-"§2."
+"[Hint flux04a] §0 means that §1 converges to §2 as §3 converges to §4.\n"
+"In terms of neighbourhood filters: for every neighbourhood §5 of c, the preimage §6 is a neighbourhood of a.\n"
+"This is continuity at a with value c.\n"
+"For maps §7 from §8 to R, read it as §9 for §10.\n"
+"The map is constant, so use §11."
 msgstr ""
+"**Du**:  Das sieht jetzt aber komplizierter aus.\n"
+"\n"
+"**Robo**:  Nee, das ist nur kompliziert aufgeschrieben.\n"
+"§0 bedeutet, dass §1 gegen §2 konvergiert, wenn §3 gegen §4 konvergiert.\n"
+"\n"
+"**Du**:  Aber das ist wieder mit diesen … Nachbarschafts …\n"
+"\n"
+"**Robo**:  Ja, ja. Das ist hier mit Umgebungsfiltern formuliert.\n"
+"Also, eigentlich bedeutet §0:\n"
+"\n"
+"> Für jede Umgebung §5 von §2 ist §6 eine Umgebung von §4.\n"
+"\n"
+"Das ist die allgemeine Definition von Stetigkeit an einer Stelle §4 mit Funktionswert §2.\n"
+"Aber wir reden hier ja über Abbildungen §7 von §8 nach §8.\n"
+"Also kann man das auch einfach lesen als §9 für §10.\n"
+"\n"
+"**Du**:  Na gut. Und die Funktion, um die es geht, ist … die konstante Abbildung!\n"
+"Na dann sollte das ja offensichtlich sein.\n"
+"\n"
+"**Robo**:  Sag ich doch. Ich glaube, du kannst einfach §11 anwenden."
+
+#: Game/Levels/Flux/L04.lean:29
+msgid "Conclusion Flux L04"
+msgstr ""
+"**Schnecke**:  Kommt ihr zurecht?\n"
+"\n"
+"**Robo**:  Glaub schon! Lass dich nicht stören.\n"
+"\n"
+"**Schnecke**:  Bei mir ist alles glatt.\n"
+"Ich werde mal wieder ein Epsilon höher kriechen."
+
+#. §0: $0$
+#. §1: `Continuous.tendsto'`
+#: Game/Levels/Flux/L05.lean:18
+msgid ""
+"[Hint flux05a] The absolute value function is continuous at §0 with value 0.\n"
+"Since it is continuous everywhere, use §1."
+msgstr ""
+"**Du**:  Wenn ich dich richtig verstanden habe, sollte ich diese Aussage jetzt lesen als:\n"
+"\n"
+"„Die Betragsfunktion ist an der Stelle §0 stetig mit Funktionswert §0“.\n"
+"\n"
+"Richtig?\n"
+"\n"
+"**Robo**:  Richtig! Wobei die gegebene Funktion ja sogar global stetig ist.\n"
+"Ich denke, da kannst du einfach §1 anwenden."
 
 #. §0: `fun_prop`
-#: Game/Levels/Slope/L05.lean:18
-msgid "[Hint rmbfp] Remember we have §0"
-msgstr ""
+#: Game/Levels/Flux/L05.lean:21
+msgid "[Hint flux05b] Recall §0."
+msgstr "**Robo**:  Erinner dich an §0!"
 
-#. §0: `𝓝[≠] a`
-#. §1: `x`
-#. §2: `a`
-#. §3: `x ≠ a`
-#. §4: `𝓝[>] a`
-#. §5: `x`
-#. §6: `a`
-#. §7: `x > a`
-#. §8: `s : ℝ`
-#. §9: `𝓝[s] a`
-#. §10: `s`
-#. §11: `a`
-#. §12: `𝓝[≠] a`
-#. §13: `𝓝[\\{0}ᶜ] a`
-#. §14: `𝓝 a`
-#. §15: `𝓝[univ] a`
-#: Game/Levels/Slope/L06.lean:9
-msgid ""
-"[Intro] Remember from Espresso:\n"
-"  §0 – points near §1 near §2 with §3\n"
-"  §4 – points near §5 near §6 with §7\n"
-"More formally, for any subset §8, the elements of §9 are the intersections of §10 with\n"
-"neighborhoods of §11.\n"
-"So:\n"
-"   §12 – shortcut for §13\n"
-"   §14    – same as §15"
-msgstr ""
-
-#. §0: `nhdsWithin_mono`
-#. §1: `𝓝 (0 : ℝ) = 𝓝[univ] 0`
-#. §2: `have`
-#. §3: `rw`
-#: Game/Levels/Slope/L06.lean:20
-msgid ""
-"[Hint nwln] Remember §0 from Espresso.  To apply it here, first establish\n"
-"§1 with §2, then §3 using this equality."
-msgstr ""
-
-#. §0: `𝓝[≠] 0 ≤ 𝓝 0`
-#. §1: `nhdsWithin_mono`
-#. §2: `nhdsWithin_le_nhds`
-#: Game/Levels/Slope/L07.lean:9
-msgid ""
-"[Intro] The same inequality §0 has a one-line proof.\n"
-"\n"
-"The previous level reconstructed it from §1.  In fact Mathlib records the general\n"
-"fact directly: a neighborhood filter within any set is at most the full neighborhood filter.  This\n"
-"is §2, and it is the form we use throughout the rest of the planet."
-msgstr ""
-
-#. §0: `nhdsWithin_le_nhds`
-#: Game/Levels/Slope/L07.lean:20
-msgid "[Hint csrcg] Can also prove this directly with §0."
-msgstr ""
+#: Game/Levels/Flux/L06.lean:9
+msgid "Intro Flux L06"
+msgstr "Das nächste Blatt gefällt dir gar nicht."
 
 #. §0: `𝓝 0`
-#. §1: `have h : Tendsto (fun (x : ℝ) => |x|) (𝓝 0) (𝓝 0)`
-#. §2: `Tendsto.mono_left`
-#. §3: `𝓝 0`
-#. §4: `𝓝[≠] 0`
-#: Game/Levels/Slope/L08.lean:13
+#. §1: $0$
+#. §2: `𝓝[≠] 0`
+#. §3: `𝓝[>] 0`
+#. §4: $s \\subseteq \\mathbb{R}$
+#. §5: `𝓝[s] 0`
+#. §6: $s \\cap U$
+#. §7: $U$
+#. §8: `𝓝 0 = 𝓝[s] 0`
+#. §9: $s = \\mathbb{R}$
+#. §10: `𝓝[≠] 0 = 𝓝[s] 0`
+#. §11: $s = \\mathbb{R}\\setminus{0}$
+#. §12: `𝓝[>] 0 = 𝓝[s] 0`
+#. §13: $s = (0,\\infty)$
+#. §14: `≤`
+#. §15: `𝓝[≠] 0 ≤ 𝓝 0`
+#. §16: `𝓝[≠] 0 ⊇ 𝓝 0`
+#. §17: `⊆`
+#. §18: `nhdsWithin_mono`
+#. §19: ```
+#. 𝓝[s] 0 ≤ 𝓝[t] 0
+#. ```
+#. §20: ```
+#. s ⊆ t
+#. ```
+#. §21: `𝓝 (0 : ℝ) = 𝓝[univ] 0`
+#. §22: `have`
+#: Game/Levels/Flux/L06.lean:12
 msgid ""
-"[Hint monolft] You already proved this limit along §0. State that\n"
-"with §1; then\n"
-"§2 says a limit along §3 is also a limit along the\n"
-"smaller §4."
+"[Hint flux06a] Read §0 as near §1, §2 as near 0 but not equal to 0, and §3 as near 0 and greater than 0.\n"
+"For a subset §4, §5 consists of all supersets of sets §6 where §7 is a neighbourhood of 0.\n"
+"Examples: §8 with §9, §10 with §11, §12 with §13.\n"
+"The relation §14 in §15 means §16 as sets of sets, not §17.\n"
+"Use §18\n"
+"§19\n"
+"to reduce this to\n"
+"§20\n"
+"First state §21 with §22."
 msgstr ""
+"**Du**:  Och nö! Noch mehr von diesem Nachbarschaftszeugs!\n"
+"\n"
+"Robo schmunzelt.\n"
+"\n"
+"**Robo**:  Lass dich nicht einschüchtern.\n"
+"Das sind alles Sachen, die du kennst, nur vielleicht ein *bisschen* anders aufgeschrieben.\n"
+"Wir hatten fast dieselbe Aussage schon auf Espresso gesehen. Lesen solltest du:\n"
+"\n"
+"- §0 als „in der Nähe von §1“,\n"
+"- §2 als „nahe an §1 aber nicht gleich §1“,\n"
+"- §3 als „nahe an §1 aber größer als §1“, usw.\n"
+"\n"
+"Genauer stehen dort gewisse Mengen von Mengen.\n"
+"Für eine Teilmenge §4 besteht §5 aus allen Obermengen von Schnitten der Form §6, wobei §7 eine Umgebung von §1 ist.\n"
+"Jedes Beispiel oben ist von dieser Form:\n"
+"\n"
+"- §8 mit §9,\n"
+"- §10 mit §11,\n"
+"- §12 mit §13, usw.\n"
+"\n"
+"**Du**:  Na schön. Mengen von Mengen.\n"
+"Und das §14 in der Aussage §15 heißt hier noch einmal …?\n"
+"\n"
+"**Robo**:  In diesem Beispiel bedeutet das so viel wie: Nullfolgen, die die Null vermeiden, sind insbesondere Nullfolgen.\n"
+"Als Mengen von Mengen gelesen heißt das „§16“, auch wenn das kein gutes Leansch ist.\n"
+"\n"
+"**Du**:  Nicht §17??\n"
+"\n"
+"**Robo**:  Nein, genau umgekehrt, wie auf Espresso.\n"
+"Aber wie dort leuchtet das ein, sobald du mit §18\n"
+"§19\n"
+"auf\n"
+"§20\n"
+"zurückführst.\n"
+"Du musst nur zunächst die rechte Seite auf die richtige Form bringen.\n"
+"Formulier dazu am besten erst einmal §21 mit §22 aus."
+
+#. §0: `apply nhdsWithin_mono`
+#: Game/Levels/Flux/L06.lean:28
+msgid "[Hint flux06b] Now §0."
+msgstr "**Robo**:  Richtig. Und jetzt §0."
+
+#. §0: `nhdsWithin_le_nhds`
+#: Game/Levels/Flux/L06.lean:32
+msgid "Conclusion Flux L06: §0"
+msgstr ""
+"**Schnecke**:  Immer noch alles okay bei euch?\n"
+"\n"
+"**Robo**:  Ja, ja.\n"
+"\n"
+"**Schnecke**:  Dann ist ja gut.\n"
+"Ich hatte von hier oben nur den Eindruck, ihr kennt §0 nicht."
+
+#. §0: `nhdsWithin_le_nhds`
+#: Game/Levels/Flux/L07.lean:14
+msgid "Intro Flux L07: §0"
+msgstr ""
+"**Du**:  Was hat sie gesagt?\n"
+"\n"
+"**Robo**:  §0. Kannst du ja auch mal ausprobieren!"
+
+#: Game/Levels/Flux/L08.lean:11
+msgid "Intro Flux L08"
+msgstr "Das nächste Blatt kommt dir irgendwie bekannt vor."
+
+#. §0: `[<]`
+#. §1: `𝓝[<] 0`
+#. §2: $0$
+#. §3: $(-\\infty,0)$
+#. §4: ```
+#. Tendsto (fun (x : ℝ) ↦ |x|) (𝓝 0) (𝓝 0)
+#. ```
+#. §5: `𝓝[<] 0 ≤ 𝓝 0`
+#: Game/Levels/Flux/L08.lean:15
+msgid ""
+"[Hint flux08a] This is the same statement as before, but without §0 in §1.\n"
+"It is weaker: it only says that the left-sided limit at §2 exists, i.e. the preimage of every neighbourhood of 0 contains the intersection of a neighbourhood of 0 with the ray §3.\n"
+"Reduce it to\n"
+"§4\n"
+"using §5."
+msgstr ""
+"**Du**:  Hatten wir das nicht gerade schon einmal?\n"
+"\n"
+"**Robo**:  Ja, fast.\n"
+"Wir hatten genau dieselbe Aussage bloß ohne das §0 in §1.\n"
+"\n"
+"**Du**:  Und wie genau soll ich diese Variation jetzt interpretieren?\n"
+"\n"
+"**Robo**:  Die Aussage ist etwas schwächer.\n"
+"Hier wird nicht mehr behauptet, die Betragsfunktion sei an der Stelle §2 stetig, sondern nur noch, dass der linksseitige Grenzwert an der Null existiert.\n"
+"Formal: Das Urbild von jeder Umgebung von Null enthält einen Schnitt einer Umgebung der Null mit dem Strahl §3.\n"
+"\n"
+"Da die Aussage schwächer ist, können wir sie bestimmt auf\n"
+"§4\n"
+"zurückführen, indem wir §5 benutzen.\n"
+"Formulier das doch mal aus."
 
 #. §0: `Continuous.tendsto'`
-#: Game/Levels/Slope/L08.lean:22
-#, fuzzy
-msgid "[Hint qmdrx] Remember §0"
-msgstr "**Robo**: Vertausch erst einmal mit §0 die beiden Seiten der Gleichung."
-
-#. §0: `tendsto_nhds_unique`
-#. §1: `h₁`
-#. §2: `h₂`
-#: Game/Levels/Slope/L09.lean:13
-msgid ""
-"[Hint tnu] A function cannot approach two different values along the\n"
-"same approach: limits are unique. This is the theorem\n"
-"§0; apply it using §1 and §2."
-msgstr ""
-
-#. §0: `HasDerivAt f x`
-#. §1: `hasDerivAt_iff_tendsto_slope`
-#: Game/Levels/Slope/L10.lean:18
-msgid ""
-"[Hint aes3a] §0 means what you think it means.  Unfold it with\n"
-"§1"
-msgstr ""
-
-#. §0: `have`
-#. §1: `have : ∀ y ∈ («{x}» : Set ℝ)ᶜ …`
-#: Game/Levels/Slope/L10.lean:21
-msgid ""
-"[Hint l49nj] We computed this slope earlier. Reproduce it here with §0:\n"
-"§1"
-msgstr ""
-
-#. §0: `f`
-#. §1: `g`
-#. §2: `s`
-#. §3: `f`
-#. §4: `s`
-#. §5: `g`
-#. §6: `tendsto_nhdsWithin_congr`
-#. §7: `apply`
-#: Game/Levels/Slope/L10.lean:30
-msgid ""
-"[Hint m8bkd] Excellent.  Now can use following fact:\n"
-"if two functions §0 and §1 agree on some set §2, and the values of §3\n"
-"along some sequence in §4 converge, then the values of §5 along that\n"
-"sequence also converge, and to the same value.\n"
-"This is §6.\n"
-"§7 it with the equality of functions «{h}» as hypothesis."
-msgstr ""
-
-#. §0: `y ↦ y + x`
-#. §1: `x`
-#: Game/Levels/Slope/L10.lean:42
-msgid ""
-"[Hint bs7xd] Now compute the limit of §0 at §1.\n"
-"Start with `have : Tendsto (fun y : ℝ ↦ y + x) (𝓝 x) (𝓝 …)"
-msgstr ""
-
-#. §0: `(𝓝 (2 * x))`
-#: Game/Levels/Slope/L10.lean:44
-#, fuzzy
-msgid "[Hint bs7xd] §0"
-msgstr "**Robo**: Jetzt kannst du diese mit §0 benutzen."
-
-#. §0: $f(y) = y + x$
-#. §1: `Continuous.tendsto'`
-#: Game/Levels/Slope/L10.lean:46
-msgid ""
-"[Hint tscyx] Notice that §0 is continuous.\n"
-"Remember §1."
-msgstr ""
+#: Game/Levels/Flux/L08.lean:24
+msgid "[Hint flux08b] Recall §0."
+msgstr "**Robo**:  Erinner dich an §0!"
 
 #. §0: `Tendsto.mono_left`
-#: Game/Levels/Slope/L10.lean:51
-#, fuzzy
-msgid "[Hint bs7xd] Remember §0"
-msgstr "**Robo**: Jetzt kannst du diese mit §0 benutzen."
+#: Game/Levels/Flux/L08.lean:28
+msgid "[Hint flux08c] The lemma needed here is §0."
+msgstr "**Robo**:  Jetzt fällt mir auch ein, welches Lemma wir hier brauchen: §0"
 
-#. §0: `h'`
-#. §1: `«{f₁}»`
-#. §2: `«{f₂}»`
-#. §3: `h`
-#: Game/Levels/Slope/L11.lean:12
-msgid ""
-"[Hint cv7qa] The hypothesis §0 is almost the goal, i.e. the two functions only differ\n"
-"in §1 versus §2, and they are the same pointwise by §3."
-msgstr ""
+#. §0: `apply Tendsto.mono_left «{h}»`
+#: Game/Levels/Flux/L08.lean:29
+msgid "[Hint flux08d] Try §0"
+msgstr "**Robo**:  Probier mal §0"
+
+#. §0: `<`
+#. §1: `≠`
+#. §2: `nhdsWithin_le_nhds`
+#: Game/Levels/Flux/L08.lean:31
+msgid "[Hint flux08e] This is the previous statement with §0 instead of §1. §2 holds for every set."
+msgstr "**Robo**:  Das ist die Aussage von eben, nur mit §0 statt §1. §2 gilt für jede Menge."
 
 #. §0: `0`
-#. §1: `|x|`
-#. §2: `1`
-#. §3: `-1`
-#. §4: `c`
-#. §5: `hasDerivAt_iff_tendsto_slope`
-#: Game/Levels/Slope/L12.lean:12
-msgid ""
-"[Hint absnd] Near §0, the slope of §1 is §2 on the right but §3\n"
-"on the left — so no §4 works. Argue by contradiction and rewrite with\n"
-"§5."
+#. §1: `𝓝[<] (0:ℝ) ≤ 𝓝 0`
+#: Game/Levels/Flux/L08.lean:35
+msgid "[Hint flux08f] The §0 is a natural number. Write §1 instead."
 msgstr ""
+"**Robo**:  Ah, nein. Ich glaube, deine §0 ist eine natürliche Zahl.\n"
+"Schreib besser: §1."
+
+#. §0: `nhdsWithin_le_nhds`
+#. §1: `<`
+#: Game/Levels/Flux/L08.lean:38
+msgid "[Hint flux08g] This is §0 again, now with §1."
+msgstr "**Robo**:  Das ist wieder §0, diesmal mit §1."
+
+#. §0: ```
+#. Tendsto.mono_left (hf : Tendsto f l₂ l₃) (hl : l₁ ≤ l₂) : Tendsto f l₁ l₃
+#. ```
+#. §1: `hn`
+#. §2: `hl`
+#. §3: `hf`
+#. §4: ```
+#. apply Tendsto.mono_left _ hn
+#. ```
+#: Game/Levels/Flux/L08.lean:40
+msgid ""
+"[Hint flux08h] The lemma needed here is\n"
+"§0\n"
+"With §1 as §2, the goal is the conclusion of this lemma.\n"
+"The hypothesis §3 is still missing; it can be proved later, or Lean can be asked to infer it via\n"
+"§4"
+msgstr ""
+"**Robo**:  Jetzt fällt mir auch ein, welches Lemma wir hier brauchen:\n"
+"§0\n"
+"Mit §1 als §2 ist unser Beweisziel genau die Folgerung dieses Lemmas.\n"
+"\n"
+"**Du**:  Ja. Aber die Voraussetzung §3 haben wir noch nicht ausgeschrieben.\n"
+"\n"
+"**Robo**:  Kannst du ja noch nachholen.\n"
+"*Oder* du schaust mal, ob unser Papier nicht von selbst weiß, wie die heißen müsste.\n"
+"Probier mal\n"
+"§4"
+
+#. §0: `Continuous.tendsto'`
+#: Game/Levels/Flux/L08.lean:50
+msgid "[Hint flux08i] Now only §0 remains."
+msgstr "**Robo**:  Sehr schön. Jetzt nur noch §0 und fertig."
+
+#. §0: `-1`
+#. §1: ```
+#. have h : ∀ s ∈ Set.Iio (0:ℝ), (fun x ↦ -1) s = (fun (x:ℝ) ↦ x/|x|) s
+#. ```
+#: Game/Levels/Flux/L09.lean:12
+msgid ""
+"[Hint flux09a] The left-sided limit depends only on the values left of 0, and these are all §0.\n"
+"State this:\n"
+"§1"
+msgstr ""
+"**Robo**:  Schau mal an.\n"
+"Wieder so ein linksseitiger Grenzwert.\n"
+"Aber diesmal ist unklar, was der Funktionswert an der Stelle Null überhaupt ist.\n"
+"Damit können wir nicht wie eben argumentieren.\n"
+"\n"
+"**Du**:  Aber der Grenzwert hängt ja sicherlich auch nur von den Funktionswerten links der Null ab, und die sind alle §0!\n"
+"\n"
+"**Robo**:  Stimmt! Dann schreib das doch mal auf.\n"
+"§1"
+
+#: Game/Levels/Flux/L09.lean:19 Game/Levels/Flux/L09.lean:22
+msgid "[Hint flux09b] Some numbers have the wrong type."
+msgstr "**Robo**:  Vorsicht. Ich glaube, da haben jetzt einige Zahlen den falschen Typ."
+
+#: Game/Levels/Flux/L09.lean:25
+msgid "[Hint flux09c] The equation should be the other way round."
+msgstr "**Robo**:  Ich würds anders herum sagen, aber wie du möchtest."
+
+#. §0: `|s| = -s`
+#: Game/Levels/Flux/L09.lean:29
+msgid "[Hint flux09d] State §0 first."
+msgstr "**Robo**:  Es würde vermutlich helfen, hier einmal §0 festzuhalten."
+
+#. §0: `«{h}»`
+#. §1: `-1`
+#. §2: `tendsto_nhdsWithin_congr`
+#: Game/Levels/Flux/L09.lean:35
+msgid "[Hint flux09e] Use §0 to replace the given function in the goal by the constant function §1, with §2."
+msgstr ""
+"**Du**:  Und jetzt??\n"
+"\n"
+"**Robo**:  Na jetzt benutzt du §0, um die gegebene Funktion im Beweisziel durch die konstante Funktion §1 zu ersetzen.\n"
+"Das müsste mit §2 klappen."
+
+#. §0: `tendsto_const_nhds`
+#: Game/Levels/Flux/L09.lean:37
+msgid "[Hint flux09f] Recall §0."
+msgstr "**Robo**:  Erinner dich an §0."
+
+#. §0: `f`
+#. §1: `a`
+#. §2: `b`
+#. §3: `a = b`
+#: Game/Levels/Flux/L10.lean:8
+msgid ""
+"Grenzwerte sind eindeutig: Konvergiert §0 entlang desselben Filters sowohl gegen §1\n"
+"als auch gegen §2, dann ist §3."
+msgstr ""
+
+#. §0: `Tendsto f (𝓝[≠] 0) (𝓝 b)`
+#. §1: $b$
+#. §2: $f(x)$
+#. §3: $x$
+#. §4: $0$
+#. §5: `b`
+#. §6: $U\\setminus{0}$
+#. §7: $\\mathbb{R}$
+#. §8: `tendsto_nhds_unique`
+#: Game/Levels/Flux/L10.lean:14
+msgid ""
+"[Hint flux10a] §0 means that §1 is the limit of §2 as §3 tends to zero with x not equal to §4.\n"
+"Equivalently, every preimage of a neighbourhood of §5 contains a punctured neighbourhood §6 of 0.\n"
+"Limits in §7 are unique: §8."
+msgstr ""
+"**Du**:  Kannst du mir sagen, was §0 für ein Grenzwert ist?\n"
+"\n"
+"**Robo**:  Klar.\n"
+"§0 bedeutet, §1 ist der Grenzwert von §2 für §3 gegen Null, aber ungleich §4.\n"
+"Anders ausgedrückt: Jedes Urbild einer Umgebung von §5 enthält zumindest eine *punktierte* Umgebung §6 von Null.\n"
+"\n"
+"**Du**:  Und diese Grenzwerte – wird hier behauptet – sind eindeutig?\n"
+"\n"
+"**Robo**:  Ja, klar sind die eindeutig. Alle Grenzwerte in §7 sind eindeutig.\n"
+"Diese Eindeutigkeit heißt auf Leansch §8."
+
+#. §0: `apply tendsto_nhds_unique h₁ h₂`
+#: Game/Levels/Flux/L10.lean:17
+msgid "[Hint flux10b] Try §0."
+msgstr "**Robo**:  Probier mal §0."
+
+#: Game/Levels/Flux/L10.lean:20
+msgid "Conclusion Flux L10"
+msgstr ""
+"Ihr schaut noch einmal hoch zur Schnecke.\n"
+"\n"
+"Sie ist inzwischen so weit oben, dass ein Gespräch unmöglich ist.\n"
+"Allerdings fällt euch jetzt auf, dass sie unterwegs fast alle Blätter vom Stängel gefressen hat.\n"
+"Kein Wunder, dass alle sichtbaren Blätter so klein sind."
+
+#: Game/Levels/Flux/L11.lean:12
+msgid "Intro Flux L11"
+msgstr "**Du**:  Oh, schau mal. Das sieht ja jetzt fast wie Mathematik aus!"
+
+#. §0: `HasDerivAt f c x`
+#. §1: `f`
+#. §2: `c`
+#. §3: `x`
+#. §4: `HasDerivAt f`
+#. §5: `hasDerivAt_iff_tendsto_slope`
+#: Game/Levels/Flux/L11.lean:17
+msgid ""
+"[Hint flux11a] §0 means that §1 has derivative §2 at §3; so §4 is followed by the derivative and then the point.\n"
+"First rewrite with §5."
+msgstr ""
+"**Du**:  Ich nehme an, §4 bedeutet, §1 hat an der Stelle … nee, halt, was sind hier die Argumente?\n"
+"\n"
+"**Robo**:  Schon richtig.\n"
+"§0 bedeutet: §1 hat an der Stelle §3 die Ableitung §2.\n"
+"Du solltest das als erstes mit §5 auf eine brauchbarere Form bringen."
+
+#. §0: `f`
+#. §1: `c`
+#. §2: `x`
+#. §3: $$
+#. f'(x) = \\lim_{y\\to x, y\\neq x} \\frac{f(y)-f(x)}{y-x}
+#. $$
+#. §4: $f(x) = x^2$
+#. §5: `have`
+#. §6: $y$
+#. §7: ${x}$
+#. §8: $y + x$
+#. §9: $f$
+#. §10: $x$
+#: Game/Levels/Flux/L11.lean:20
+msgid ""
+"[Hint flux11b] §0 has derivative §1 at §2 means that the slope of f converges to c near, but not at, x:\n"
+"§3\n"
+"For §4 we computed the slope before.\n"
+"State it with §5: for all §6 in the complement of §7, §8 is the slope of §9 between y and §10."
+msgstr ""
+"**Robo**:  Na bitte. Dass §0 an der Stelle §2 die Ableitung §1 hat heißt eben: Die Steigung von §0 konvergiert in der Nähe (aber abseits von) §2 gegen §1.\n"
+"\n"
+"**Du**:  Ja, so war das definiert.\n"
+"§3\n"
+"\n"
+"**Robo**:  Und die Steigung von §4 hatten wir ja schon ausgerechnet.\n"
+"Am besten halten wir das hier noch einmal mit §5 fest:\n"
+"\n"
+"> Für alle §6 im Komplement von §7 ist §8 die Steigung von §9 zwischen §6 und §10."
+
+#. §0: `y = x`
+#: Game/Levels/Flux/L11.lean:28 Game/Levels/Flux/L11.lean:31
+msgid "[Hint flux11c] This will not work. It is false for §0."
+msgstr "**Robo**:  Nein, so wird das nicht klappen. Für §0 ist das falsch."
+
+#. §0: `y + x = slope f x y`
+#: Game/Levels/Flux/L11.lean:34
+msgid "[Hint flux11d] Looks good, but better formulate the equation the other way round: §0."
+msgstr ""
+"**Robo**:  Sieht gut aus.\n"
+"Aber ich würde das eher andersherum formulieren: §0."
+
+#. §0: `tendsto_nhdsWithin_congr`
+#. §1: `slope f x`
+#. §2: `y + x`
+#: Game/Levels/Flux/L11.lean:39
+msgid "[Hint flux11e] Use §0 to replace §1 in the goal by §2."
+msgstr "**Robo**:  Jetzt erinnerst du dich an §0 und ersetzt damit §1 im Beweisziel durch §2."
+
+#. §0: `𝓝[≠] x`
+#. §1: `𝓝 x`
+#: Game/Levels/Flux/L11.lean:41
+msgid "[Hint flux11f] Generalise from §0 to §1; the rest is then easy."
+msgstr "**Robo**:  Der Rest wird bestimmt ganz einfach, wenn wir nur von §0 auf §1 verallgemeinern."
+
+#. §0: $y \\mapsto y + x$
+#. §1: `Continuous.tendsto'`
+#: Game/Levels/Flux/L11.lean:44
+msgid "[Hint flux11g] Since §0 is continuous, use §1."
+msgstr "**Robo**:  Da §0 stetig ist, kannst du hier bestimmt §1 anwenden."
+
+#. §0: `Tendsto.mono_left`
+#: Game/Levels/Flux/L11.lean:48
+msgid "[Hint flux11h] Look at §0 again."
+msgstr "**Robo**:  Schau dir noch einmal §0 an."
+
+#: Game/Levels/Flux/L11.lean:52
+msgid "[Hint flux11i] Yes, that is a good intermediate step."
+msgstr "**Robo**:  Ja, das ist ein guter Zwischenschritt."
+
+#. §0: `Tendsto.mono_left`
+#. §1: `Tendsto.mono_left _ «{hn}»`
+#: Game/Levels/Flux/L11.lean:54
+msgid "[Hint flux11j] Look at the statement of §0 again. Last time we applied it as §1."
+msgstr ""
+"**Robo**:  Schau dir noch einmal genau die Formulierung von §0 an.\n"
+"Das letzte Mal mussten wir dieses Lemma in der Form §1 anwenden."
+
+#. §0: `Continuous.tendsto'`
+#: Game/Levels/Flux/L11.lean:56
+msgid "[Hint flux11k] Now only §0 remains."
+msgstr "**Robo**:  Prima! Jetzt noch §0 und fertig!"
+
+#: Game/Levels/Flux/L12.lean:9
+msgid "Intro Flux L12"
+msgstr "Das letzte Blatt. Ihr seid beide gespannt, was auf diesem Planeten der Weisheit letzter Schluss ist."
+
+#. §0: `-1`
+#. §1: `+1`
+#: Game/Levels/Flux/L12.lean:14
+msgid ""
+"[Hint flux12a] A kink is not differentiable: the slope from the left is constantly §0, from the right §1, but differentiability needs both slopes to agree.\n"
+"Proof by contradiction."
+msgstr ""
+"**Robo**:  Hätten wir uns eigentlich denken können, worauf das alles hinausläuft: Ein Knick ist nicht differenzierbar.\n"
+"\n"
+"**Du**:  Ich glaube, ich erinnere mich auch, wie man das zeigt: Von links kommend ist die Steigung konstant §0, von rechts kommend konstant §1, aber für Differenzierbarkeit müssen beide Steigungen übereinstimmen.\n"
+"\n"
+"**Robo**:  Also ein Widerspruchsbeweis?"
+
+#. §0: `c`
+#. §1: `HasDerivAt f c 0`
+#: Game/Levels/Flux/L12.lean:17
+msgid "[Hint flux12b] Take §0 with §1."
+msgstr "**Robo**:  Nimm doch jetzt einmal ein §0 mit der Eigenschaft §1."
+
+#. §0: `HasDerivAt`
+#. §1: `hasDerivAt_iff_tendsto_slope`
+#: Game/Levels/Flux/L12.lean:19
+msgid "[Hint flux12c] Unfold §0 with §1."
+msgstr "**Robo**:  Sicherlich solltest du die Definition von §0 wieder mit §1 ausschreiben."
 
 #. §0: `c = 1`
-#: Game/Levels/Slope/L12.lean:17
-msgid "[Hint ftys1] First, try to prove that §0. "
+#. §1: `c = -1`
+#: Game/Levels/Flux/L12.lean:21
+msgid "[Hint flux12d] Show §0 and §1 separately; that gives a contradiction."
 msgstr ""
+"**Robo**:  Ich würde vorschlagen, du zeigst separat §0 und §1.\n"
+"Das sollte als Widerspruch reichen."
 
-#: Game/Levels/Slope/L12.lean:20
-msgid "[Hint y8g14] Good intermediate step"
-msgstr ""
-
-#: Game/Levels/Slope/L12.lean:25
-msgid "[Hint bp7a2] Good intermediate step"
-msgstr ""
-
-#: Game/Levels/Slope/L12.lean:30
-msgid "[Hint s9i5u] Good intermediate step"
-msgstr ""
+#. §0: `𝓝[>] (0 : ℝ) ≤ 𝓝[≠] 0`
+#. §1: `∀ x ∈ Set.Ioi 0, 1 = slope f 0 x`
+#: Game/Levels/Flux/L12.lean:23
+msgid "[Hint flux12e] You need to show things like §0 or §1."
+msgstr "**Robo**:  Du musst bestimmt wieder so Sachen wie §0 oder §1 zeigen."
 
 #. §0: `c = -1`
-#: Game/Levels/Slope/L12.lean:34
-msgid "[Hint ftysn1] Perfect! You're on track. Now, you can prove §0 by a similar process."
+#: Game/Levels/Flux/L12.lean:36
+msgid "[Hint flux12f] Now §0, in the same way."
+msgstr "**Robo**:  Super! Und jetzt §0, genauso."
+
+#: Game/Levels/Flux/L12.lean:52
+msgid "Conclusion Flux L12"
+msgstr ""
+"Die Schnecke kommt gerade wieder zu euch herunter.\n"
+"\n"
+"Sie gleitet über den blattlosen Stängel wie über eine Rutschbahn.\n"
+"\n"
+"**Schnecke**:  Seid ihr schon fertig?\n"
+"\n"
+"**Robo**:  Ja! Wir haben eine Stelle gefunden, die nicht differenzierbar ist! Und du?\n"
+"\n"
+"**Schnecke**:  Ich nicht. Ist ja auch gut so."
+
+#: Game/Levels/Flux.lean:21
+msgid "Flux"
 msgstr ""
 
-#: Game/Levels/Slope.lean:21
-msgid "Slope"
+#: Game/Levels/Flux.lean:25
+msgid "Intro Flux"
 msgstr ""
-
-#: Game/Levels/Slope.lean:25
-#, fuzzy
-msgid "Intro Slope"
-msgstr ""
-"Auf dem Planeten, dem ihr euch nähert, sind zwei Gebäude zu erkennen: ein schmales Hochhaus und ein zweites Gebäude mit etwas weniger Etagen. Die Gebäude sind mit einem eigenartigen Röhrensystem miteinander verbunden. Oben auf dem Hochhaus erkennt ihr einen Landeplatz.  Den steuert ihr an.\n"
+"**Du**:  Sag mal, Robo, was ist das denn dort für ein Wollknäuel?\n"
 "\n"
-"Als ihr aussteigt, kommt ein Formalosoph auf euch zugelaufen.  Er winkt wild mit den Armen.\n"
+"Als ihr näher kommt, erkennt ihr, dass das Wollknäuel in Wahrheit eine riesige Pflanze ist, deren unfassbar langer Stängel sich mehrfach um den Planeten windet. Die Blätter sind klein und unscheinbar.\n"
+"Robo schafft es irgendwie, zu der Stelle zu navigieren, an der die Pflanze aus dem Boden schießt.\n"
+"Und dort, nur ein kurzes Stück am Stängel aufwärts, sitzt eine große Schnecke.\n"
+"Ihr klettert hinauf.\n"
 "\n"
-"**Portier**:  Nein, nicht doch, da unten werdet ihr erwartet.\n"
+"**Robo**:  Guten Tag, ich hoffe, es ist ok, dass wir hier landen. Ich bin Robo. Und du?\n"
 "\n"
-"Er lässt die Arme sinken.\n"
+"**Schnecke**:  Weiß nicht. Manche nennen mich Newton. Andere nennen mich Leibniz …\n"
+"Schnecken haben ja eigentlich keine Namen.\n"
 "\n"
-"**Portier**:  Nun ja, egal.  Guten Tag, erst einmal! Ich bin hier nur der Hausmeister. Ihr werdet von einer großen Delegation erwartet, aber natürlich drüben, im Bürohaus. Das hier ist nur unser Schlafturm.  Kommt, ich bringe euch hinüber.  Es geht ganz schnell.\n"
+"**Robo**:  Und was machst du hier?\n"
 "\n"
-"Er führt euch eine Etage hinunter und bitte euch, in „Transportkapseln“ einzusteigen, jeder in eine.\n"
+"**Schnecke**:  Ich kümmere mich um meine Bohne.\n"
+"Siehst du doch.\n"
+"Ich prüfe den Stängel.\n"
+"Ich muss aufpassen, dass er nirgends einen Knick hat.\n"
+"Sonst staut sich innen das Wasser, und die Nährstoffe kommen nicht zu allen Blättern.\n"
 "\n"
-"**Portier**:  Wir rutschen jetzt einfach mit diesen Kapseln hinüber. Keine Sorge, die Bahn ist frei! Wir haben hier zwar leider immer wieder Zusammenstöße, aber momentan ist die Luft rein. Alle anderen sind ja schon drüben!"
+"**Du**:  Und wozu hast du dieses …\n"
+"\n"
+"Du zeigst auf ein altertümlich anmutendes Messgerät, das sie mit sich führt.\n"
+"\n"
+"**Schnecke**:  Mein Astrolabium?\n"
+"Na, das habe ich doch gerade erklärt.\n"
+"Um zu sehen, ob hier ein Knick ist, peile ich ein Stück des Stängels an und lese ab, wie steil es ansteigt.\n"
+"Dann peile ich ein kürzeres Stück an, ein noch kürzeres, usw.\n"
+"Und dasselbe in die andere Richtung.\n"
+"Wenn sich die Werte beruhigen und übereinstimmen, ist der Stängel glatt.\n"
+"Wenn nicht, muss ich Hilfe holen.\n"
+"\n"
+"**Du**:  Klingt mühsam …\n"
+"\n"
+"**Schnecke**:  Hauptsache, die Pflanze wächst.\n"
+"Falls euch langweilig ist – ihr findet unten am Stängel ein kleines Fach mit Notizen, wo alles genau erklärt ist.\n"
+"Die könnt ihr euch ja mal anschauen."
 
 #: Game/Levels/Cauchy/L01.lean:8
 #, fuzzy
@@ -12372,8 +12714,7 @@ msgid ""
 "It should have the form §1 for some polynomial §2.\n"
 msgstr ""
 
-#: Game/Levels/Cauchy/L09.lean:58
-#: Game/Levels/Cauchy/L09.lean:61
+#: Game/Levels/Cauchy/L09.lean:58 Game/Levels/Cauchy/L09.lean:61
 msgid "[Hint lydei] Very good."
 msgstr ""
 
@@ -12393,14 +12734,12 @@ msgstr ""
 
 #. §0: `Tendsto.mono_left`
 #. §1: `nhdsWithin_le_nhds`
-#: Game/Levels/Cauchy/L09.lean:75
-#: Game/Levels/Cauchy/L09.lean:79
+#: Game/Levels/Cauchy/L09.lean:75 Game/Levels/Cauchy/L09.lean:79
 msgid "[Hint sm8tmlst] Remember §0 and §1."
 msgstr ""
 
 #. §0: `tendsto_polynomial_inv_mul_zero`
-#: Game/Levels/Cauchy/L09.lean:77
-#: Game/Levels/Cauchy/L09.lean:81
+#: Game/Levels/Cauchy/L09.lean:77 Game/Levels/Cauchy/L09.lean:81
 msgid "[Hint sm8tshiw] This is exactly the result §0."
 msgstr ""
 
@@ -12765,6 +13104,59 @@ msgstr "Dieses Spiel illustriert Beweisführung mit Lean anhand verschiedener Th
 #: Game.lean:51
 msgid "[Game] Prerequisites"
 msgstr "Lineare Algebra, Analysis, Mengenlehre, Logik"
+
+#~ msgid ""
+#~ "Two mappings with the same range and domain are equal if\n"
+#~ "they take the same values on all elements of the domain.\n"
+#~ "A proof goal of the form\n"
+#~ "§0\n"
+#~ "for mappings §1 is converted by §2\n"
+#~ "into the equation\n"
+#~ "§3."
+#~ msgstr ""
+#~ "Zwei Abbildungen mit demselben Werte- und Definitionsbereich sind gleich, wenn sie auf allen Elementen des Definitionsbereichs dieselben Werte annehmen.\n"
+#~ "Ein Beweisziel der Form\n"
+#~ "§0\n"
+#~ "für Abbildungen §1 wird durch §2 in die Gleichung\n"
+#~ "§3\n"
+#~ "überführt."
+
+#, fuzzy
+#~ msgid "[Hint sldf] Rewrite with §0."
+#~ msgstr "**Robo**: Das sieht gut aus. Aber glaub mir, die Fallunterscheidung ist ganz unnötig. Du könntest auch einfach §0 verwenden. Probiers mal!"
+
+#, fuzzy
+#~ msgid "[Hint sll2] Try §0."
+#~ msgstr "**Robo**: Diesmal kannst du einfach wieder §0 verwenden."
+
+#, fuzzy
+#~ msgid "[Hint qmdrx] Remember §0"
+#~ msgstr "**Robo**: Vertausch erst einmal mit §0 die beiden Seiten der Gleichung."
+
+#, fuzzy
+#~ msgid "[Hint bs7xd] §0"
+#~ msgstr "**Robo**: Jetzt kannst du diese mit §0 benutzen."
+
+#, fuzzy
+#~ msgid "[Hint bs7xd] Remember §0"
+#~ msgstr "**Robo**: Jetzt kannst du diese mit §0 benutzen."
+
+#, fuzzy
+#~ msgid "Intro Slope"
+#~ msgstr ""
+#~ "Auf dem Planeten, dem ihr euch nähert, sind zwei Gebäude zu erkennen: ein schmales Hochhaus und ein zweites Gebäude mit etwas weniger Etagen. Die Gebäude sind mit einem eigenartigen Röhrensystem miteinander verbunden. Oben auf dem Hochhaus erkennt ihr einen Landeplatz.  Den steuert ihr an.\n"
+#~ "\n"
+#~ "Als ihr aussteigt, kommt ein Formalosoph auf euch zugelaufen.  Er winkt wild mit den Armen.\n"
+#~ "\n"
+#~ "**Portier**:  Nein, nicht doch, da unten werdet ihr erwartet.\n"
+#~ "\n"
+#~ "Er lässt die Arme sinken.\n"
+#~ "\n"
+#~ "**Portier**:  Nun ja, egal.  Guten Tag, erst einmal! Ich bin hier nur der Hausmeister. Ihr werdet von einer großen Delegation erwartet, aber natürlich drüben, im Bürohaus. Das hier ist nur unser Schlafturm.  Kommt, ich bringe euch hinüber.  Es geht ganz schnell.\n"
+#~ "\n"
+#~ "Er führt euch eine Etage hinunter und bitte euch, in „Transportkapseln“ einzusteigen, jeder in eine.\n"
+#~ "\n"
+#~ "**Portier**:  Wir rutschen jetzt einfach mit diesen Kapseln hinüber. Keine Sorge, die Bahn ist frei! Wir haben hier zwar leider immer wieder Zusammenstöße, aber momentan ist die Luft rein. Alle anderen sind ja schon drüben!"
 
 #~ msgid "level completed! 🎉"
 #~ msgstr "– Aufgabe gelöst! –"

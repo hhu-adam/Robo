@@ -7,13 +7,11 @@ Level 2
 Statement {x y : ℝ} (h : x ≠ y) :
     let f : ℝ → ℝ := fun x ↦ x
     slope f x y = 1 := by
-  Hint "**Du**: Und hier steht, dass die Identität Steigung `1` hat?
-
-  **Robo**:  Ja. Setz einfach wie eben die Definition ein.
-  Der Rest müsste dann wie von selbst gehen."
+  Hint "[Hint flux02a] The identity function has slope `1`.
+    Unfold the definition as before."
   rw [slope_def_field]
-  Hint (hidden := true) "Robo reicht dir eine Kaffeebohne."
+  Hint (hidden := true) "[Hint flux02b] Coffee bean"
   Branch
     simp [f]
-    Hint (hidden := true) "Robo reicht dir eine Kaffeebohne."
+    Hint (hidden := true) "[Hint flux02b] Coffee bean"
   grind

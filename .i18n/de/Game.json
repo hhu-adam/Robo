@@ -109,12 +109,8 @@
  "§0 (“and”) is the statement that both §1 and §2 are true.\n\n## §3 as a proof goal\n\nThe tactic §4 allows you to prove the two sub-statements §5 and §6 individually.\n\n## §7 as an assumption\n\nWith §8, you break down an assumption of the form §9\ninto its components §10 and §11.":
  "§0 („A und B“) ist die Aussage, dass sowohl §1 als auch §2 wahr ist.\n\n## §3 als Beweisziel\n\nDie Taktik §4 erlaubt dir, die beiden Teilaussagen §5 und §6 einzeln zu beweisen.\n\n## §7 als Annahme\n\nMit §8 zerlegst du eine Annahme der Form §9 in ihre Bestandteile §10 und §11.",
  "this should work": "**Du**: Naja. Das wird schon klappen … ",
- "level completed! 🎉": "– Aufgabe gelöst! –",
- "level completed with warnings… 🎭":
- "– Aufgabe gelöst!  Aber nicht ganz so wie gedacht. –",
  "intro Robotswana L07: Introduce new consideration for §0: do not consider §1 with i ≠ j":
  "Gleich neben dem Baum findest du noch eine Notiz, in der groß §0 durchgestrichen ist.\n\n**Du**: Soll wohl heißen: §1 mit i ≠ j interessieren uns nicht.",
- "intermediate goal solved! 🎉": "– Zwischenziel erreicht! –",
  "exploit the surjectivity of §0 somehow. It was already told\nwhich of mapping §1 the preimage has to be considered. One could define §2\nand then observe the preimage of §3.":
  "**Cantor**: Ihr müsst natürlich irgendwie die Surjektivität von §0 ausnutzen.\nAber ich hatte euch ja eben schon verraten, von welcher Abbildung §1 ihr ein Urbild betrachten müsst …\n\n**Robo** *(zu dir)*: Mmm … verstehst du, was er meint? Natürlich könntest du jetzt eine Abbildung definieren mit\n§2\nund dann von dieser Abbildung §3 ein Urbild betrachten.\nAber ich bin gerade etwas verloren.",
  "before using §0, use §1 to replace §2 by §3, because\n§4 does not know otherwise.":
@@ -208,10 +204,6 @@
  "**Robo**:  Ich würde wieder mit §0 anfangen.",
  "[Hint sm7fu] Remember §0 and §1.":
  "**Robo**: Dieser letzte Schritt ist §0. Das ginge natürlich auch alles mit §1, wenn wir gerade nicht so viel Spaß am Spielen hätten.**Robo**: Dieser letzte Schritt ist §0. Das ginge natürlich auch alles mit §1, wenn wir gerade nicht so viele Spaß am Spielen hätten.",
- "[Hint sll2] Try §0.":
- "**Robo**: Diesmal kannst du einfach wieder §0 verwenden.",
- "[Hint sldf] Rewrite with §0.":
- "**Robo**: Das sieht gut aus. Aber glaub mir, die Fallunterscheidung ist ganz unnötig. Du könntest auch einfach §0 verwenden. Probiers mal!",
  "[Hint sbosf] In this case, §0 is a shade point since §1 and §2.":
  "**Robo**: Würde mal sagen, in diesem Fall liegt §0 im Schatten, denn §1 und §2.",
  "[Hint sat5] Explain §0 and §1 are multivariate polynomials with variables\nindexed by §2 and coefficients in §3.\nExplain §4 as the set of elements §5 that lead to the variables\n§6, §7, §8 and §9.":
@@ -229,8 +221,6 @@
  "[Hint ragzs] Surjective means: every map §0 has a preimage.\nStart with §1.":
  "**Du**:  Surjektiv heißt, jede Abbildung §0 hat ein Urbild. Also fange ich mal mit §1 an.",
  "[Hint r7n4x] Remember §0": "**Robo**:  Erinner dich an §0!",
- "[Hint qmdrx] Remember §0":
- "**Robo**: Vertausch erst einmal mit §0 die beiden Seiten der Gleichung.",
  "[Hint q8m2v] At the supremum of all shaders of §0, the mountain is at least as high as at b.\nThe proof combines §1, §2 and §3.\nBegin by showing that:\n§4\n":
  "**Du**:  Am Supremum der Schattierer von §0 ist der Berg mindestens so hoch wie an §0?\n\n**Robo**:  Genau.\nDass der Berg an allen Schattierern mindestens so hoch ist, ist aus der Definition klar.\nDafür, dass das am Supremum immer noch gilt, brauchen wir natürlich die Stetigkeit der Wassertiefe.\n\n**Du**:  Der Wassertiefe …?\n\n**Robo**:  Ähh, ich meinte natürlich des Höhenprofils.\nDie Aussagen, die du brauchst, sind §1, §2 und §3.\nAber anfangen würd ich damit,\n\n§4\n\nzu zeigen.\nIch hatte ja heute Morgen schon ein paar Stunden Zeit, mir das zu überlegen.\n",
  "[Hint plnk] Try §0":
@@ -321,6 +311,82 @@
  "**Robo**: Ja. So siehts doch einfacher aus, oder?\n\nHier ist jetzt §0 das Intervall §1, und §2 das Komplement der §3.",
  "[Hint fzwc] Try §0": "**Robo**: §0 sagt meine Speicherplatte.",
  "[Hint fuhe2] Now, §0.": "**Robo**: §0 sagt meine Speicherplatte.",
+ "[Hint flux12f] Now §0, in the same way.":
+ "**Robo**:  Super! Und jetzt §0, genauso.",
+ "[Hint flux12e] You need to show things like §0 or §1.":
+ "**Robo**:  Du musst bestimmt wieder so Sachen wie §0 oder §1 zeigen.",
+ "[Hint flux12d] Show §0 and §1 separately; that gives a contradiction.":
+ "**Robo**:  Ich würde vorschlagen, du zeigst separat §0 und §1.\nDas sollte als Widerspruch reichen.",
+ "[Hint flux12c] Unfold §0 with §1.":
+ "**Robo**:  Sicherlich solltest du die Definition von §0 wieder mit §1 ausschreiben.",
+ "[Hint flux12b] Take §0 with §1.":
+ "**Robo**:  Nimm doch jetzt einmal ein §0 mit der Eigenschaft §1.",
+ "[Hint flux12a] A kink is not differentiable: the slope from the left is constantly §0, from the right §1, but differentiability needs both slopes to agree.\nProof by contradiction.":
+ "**Robo**:  Hätten wir uns eigentlich denken können, worauf das alles hinausläuft: Ein Knick ist nicht differenzierbar.\n\n**Du**:  Ich glaube, ich erinnere mich auch, wie man das zeigt: Von links kommend ist die Steigung konstant §0, von rechts kommend konstant §1, aber für Differenzierbarkeit müssen beide Steigungen übereinstimmen.\n\n**Robo**:  Also ein Widerspruchsbeweis?",
+ "[Hint flux11k] Now only §0 remains.":
+ "**Robo**:  Prima! Jetzt noch §0 und fertig!",
+ "[Hint flux11j] Look at the statement of §0 again. Last time we applied it as §1.":
+ "**Robo**:  Schau dir noch einmal genau die Formulierung von §0 an.\nDas letzte Mal mussten wir dieses Lemma in der Form §1 anwenden.",
+ "[Hint flux11i] Yes, that is a good intermediate step.":
+ "**Robo**:  Ja, das ist ein guter Zwischenschritt.",
+ "[Hint flux11h] Look at §0 again.": "**Robo**:  Schau dir noch einmal §0 an.",
+ "[Hint flux11g] Since §0 is continuous, use §1.":
+ "**Robo**:  Da §0 stetig ist, kannst du hier bestimmt §1 anwenden.",
+ "[Hint flux11f] Generalise from §0 to §1; the rest is then easy.":
+ "**Robo**:  Der Rest wird bestimmt ganz einfach, wenn wir nur von §0 auf §1 verallgemeinern.",
+ "[Hint flux11e] Use §0 to replace §1 in the goal by §2.":
+ "**Robo**:  Jetzt erinnerst du dich an §0 und ersetzt damit §1 im Beweisziel durch §2.",
+ "[Hint flux11d] Looks good, but better formulate the equation the other way round: §0.":
+ "**Robo**:  Sieht gut aus.\nAber ich würde das eher andersherum formulieren: §0.",
+ "[Hint flux11c] This will not work. It is false for §0.":
+ "**Robo**:  Nein, so wird das nicht klappen. Für §0 ist das falsch.",
+ "[Hint flux11b] §0 has derivative §1 at §2 means that the slope of f converges to c near, but not at, x:\n§3\nFor §4 we computed the slope before.\nState it with §5: for all §6 in the complement of §7, §8 is the slope of §9 between y and §10.":
+ "**Robo**:  Na bitte. Dass §0 an der Stelle §2 die Ableitung §1 hat heißt eben: Die Steigung von §0 konvergiert in der Nähe (aber abseits von) §2 gegen §1.\n\n**Du**:  Ja, so war das definiert.\n§3\n\n**Robo**:  Und die Steigung von §4 hatten wir ja schon ausgerechnet.\nAm besten halten wir das hier noch einmal mit §5 fest:\n\n> Für alle §6 im Komplement von §7 ist §8 die Steigung von §9 zwischen §6 und §10.",
+ "[Hint flux11a] §0 means that §1 has derivative §2 at §3; so §4 is followed by the derivative and then the point.\nFirst rewrite with §5.":
+ "**Du**:  Ich nehme an, §4 bedeutet, §1 hat an der Stelle … nee, halt, was sind hier die Argumente?\n\n**Robo**:  Schon richtig.\n§0 bedeutet: §1 hat an der Stelle §3 die Ableitung §2.\nDu solltest das als erstes mit §5 auf eine brauchbarere Form bringen.",
+ "[Hint flux10b] Try §0.": "**Robo**:  Probier mal §0.",
+ "[Hint flux10a] §0 means that §1 is the limit of §2 as §3 tends to zero with x not equal to §4.\nEquivalently, every preimage of a neighbourhood of §5 contains a punctured neighbourhood §6 of 0.\nLimits in §7 are unique: §8.":
+ "**Du**:  Kannst du mir sagen, was §0 für ein Grenzwert ist?\n\n**Robo**:  Klar.\n§0 bedeutet, §1 ist der Grenzwert von §2 für §3 gegen Null, aber ungleich §4.\nAnders ausgedrückt: Jedes Urbild einer Umgebung von §5 enthält zumindest eine *punktierte* Umgebung §6 von Null.\n\n**Du**:  Und diese Grenzwerte – wird hier behauptet – sind eindeutig?\n\n**Robo**:  Ja, klar sind die eindeutig. Alle Grenzwerte in §7 sind eindeutig.\nDiese Eindeutigkeit heißt auf Leansch §8.",
+ "[Hint flux09f] Recall §0.": "**Robo**:  Erinner dich an §0.",
+ "[Hint flux09e] Use §0 to replace the given function in the goal by the constant function §1, with §2.":
+ "**Du**:  Und jetzt??\n\n**Robo**:  Na jetzt benutzt du §0, um die gegebene Funktion im Beweisziel durch die konstante Funktion §1 zu ersetzen.\nDas müsste mit §2 klappen.",
+ "[Hint flux09d] State §0 first.":
+ "**Robo**:  Es würde vermutlich helfen, hier einmal §0 festzuhalten.",
+ "[Hint flux09c] The equation should be the other way round.":
+ "**Robo**:  Ich würds anders herum sagen, aber wie du möchtest.",
+ "[Hint flux09b] Some numbers have the wrong type.":
+ "**Robo**:  Vorsicht. Ich glaube, da haben jetzt einige Zahlen den falschen Typ.",
+ "[Hint flux09a] The left-sided limit depends only on the values left of 0, and these are all §0.\nState this:\n§1":
+ "**Robo**:  Schau mal an.\nWieder so ein linksseitiger Grenzwert.\nAber diesmal ist unklar, was der Funktionswert an der Stelle Null überhaupt ist.\nDamit können wir nicht wie eben argumentieren.\n\n**Du**:  Aber der Grenzwert hängt ja sicherlich auch nur von den Funktionswerten links der Null ab, und die sind alle §0!\n\n**Robo**:  Stimmt! Dann schreib das doch mal auf.\n§1",
+ "[Hint flux08i] Now only §0 remains.":
+ "**Robo**:  Sehr schön. Jetzt nur noch §0 und fertig.",
+ "[Hint flux08h] The lemma needed here is\n§0\nWith §1 as §2, the goal is the conclusion of this lemma.\nThe hypothesis §3 is still missing; it can be proved later, or Lean can be asked to infer it via\n§4":
+ "**Robo**:  Jetzt fällt mir auch ein, welches Lemma wir hier brauchen:\n§0\nMit §1 als §2 ist unser Beweisziel genau die Folgerung dieses Lemmas.\n\n**Du**:  Ja. Aber die Voraussetzung §3 haben wir noch nicht ausgeschrieben.\n\n**Robo**:  Kannst du ja noch nachholen.\n*Oder* du schaust mal, ob unser Papier nicht von selbst weiß, wie die heißen müsste.\nProbier mal\n§4",
+ "[Hint flux08g] This is §0 again, now with §1.":
+ "**Robo**:  Das ist wieder §0, diesmal mit §1.",
+ "[Hint flux08f] The §0 is a natural number. Write §1 instead.":
+ "**Robo**:  Ah, nein. Ich glaube, deine §0 ist eine natürliche Zahl.\nSchreib besser: §1.",
+ "[Hint flux08e] This is the previous statement with §0 instead of §1. §2 holds for every set.":
+ "**Robo**:  Das ist die Aussage von eben, nur mit §0 statt §1. §2 gilt für jede Menge.",
+ "[Hint flux08d] Try §0": "**Robo**:  Probier mal §0",
+ "[Hint flux08c] The lemma needed here is §0.":
+ "**Robo**:  Jetzt fällt mir auch ein, welches Lemma wir hier brauchen: §0",
+ "[Hint flux08b] Recall §0.": "**Robo**:  Erinner dich an §0!",
+ "[Hint flux08a] This is the same statement as before, but without §0 in §1.\nIt is weaker: it only says that the left-sided limit at §2 exists, i.e. the preimage of every neighbourhood of 0 contains the intersection of a neighbourhood of 0 with the ray §3.\nReduce it to\n§4\nusing §5.":
+ "**Du**:  Hatten wir das nicht gerade schon einmal?\n\n**Robo**:  Ja, fast.\nWir hatten genau dieselbe Aussage bloß ohne das §0 in §1.\n\n**Du**:  Und wie genau soll ich diese Variation jetzt interpretieren?\n\n**Robo**:  Die Aussage ist etwas schwächer.\nHier wird nicht mehr behauptet, die Betragsfunktion sei an der Stelle §2 stetig, sondern nur noch, dass der linksseitige Grenzwert an der Null existiert.\nFormal: Das Urbild von jeder Umgebung von Null enthält einen Schnitt einer Umgebung der Null mit dem Strahl §3.\n\nDa die Aussage schwächer ist, können wir sie bestimmt auf\n§4\nzurückführen, indem wir §5 benutzen.\nFormulier das doch mal aus.",
+ "[Hint flux06b] Now §0.": "**Robo**:  Richtig. Und jetzt §0.",
+ "[Hint flux06a] Read §0 as near §1, §2 as near 0 but not equal to 0, and §3 as near 0 and greater than 0.\nFor a subset §4, §5 consists of all supersets of sets §6 where §7 is a neighbourhood of 0.\nExamples: §8 with §9, §10 with §11, §12 with §13.\nThe relation §14 in §15 means §16 as sets of sets, not §17.\nUse §18\n§19\nto reduce this to\n§20\nFirst state §21 with §22.":
+ "**Du**:  Och nö! Noch mehr von diesem Nachbarschaftszeugs!\n\nRobo schmunzelt.\n\n**Robo**:  Lass dich nicht einschüchtern.\nDas sind alles Sachen, die du kennst, nur vielleicht ein *bisschen* anders aufgeschrieben.\nWir hatten fast dieselbe Aussage schon auf Espresso gesehen. Lesen solltest du:\n\n- §0 als „in der Nähe von §1“,\n- §2 als „nahe an §1 aber nicht gleich §1“,\n- §3 als „nahe an §1 aber größer als §1“, usw.\n\nGenauer stehen dort gewisse Mengen von Mengen.\nFür eine Teilmenge §4 besteht §5 aus allen Obermengen von Schnitten der Form §6, wobei §7 eine Umgebung von §1 ist.\nJedes Beispiel oben ist von dieser Form:\n\n- §8 mit §9,\n- §10 mit §11,\n- §12 mit §13, usw.\n\n**Du**:  Na schön. Mengen von Mengen.\nUnd das §14 in der Aussage §15 heißt hier noch einmal …?\n\n**Robo**:  In diesem Beispiel bedeutet das so viel wie: Nullfolgen, die die Null vermeiden, sind insbesondere Nullfolgen.\nAls Mengen von Mengen gelesen heißt das „§16“, auch wenn das kein gutes Leansch ist.\n\n**Du**:  Nicht §17??\n\n**Robo**:  Nein, genau umgekehrt, wie auf Espresso.\nAber wie dort leuchtet das ein, sobald du mit §18\n§19\nauf\n§20\nzurückführst.\nDu musst nur zunächst die rechte Seite auf die richtige Form bringen.\nFormulier dazu am besten erst einmal §21 mit §22 aus.",
+ "[Hint flux05b] Recall §0.": "**Robo**:  Erinner dich an §0!",
+ "[Hint flux05a] The absolute value function is continuous at §0 with value 0.\nSince it is continuous everywhere, use §1.":
+ "**Du**:  Wenn ich dich richtig verstanden habe, sollte ich diese Aussage jetzt lesen als:\n\n„Die Betragsfunktion ist an der Stelle §0 stetig mit Funktionswert §0“.\n\nRichtig?\n\n**Robo**:  Richtig! Wobei die gegebene Funktion ja sogar global stetig ist.\nIch denke, da kannst du einfach §1 anwenden.",
+ "[Hint flux04a] §0 means that §1 converges to §2 as §3 converges to §4.\nIn terms of neighbourhood filters: for every neighbourhood §5 of c, the preimage §6 is a neighbourhood of a.\nThis is continuity at a with value c.\nFor maps §7 from §8 to R, read it as §9 for §10.\nThe map is constant, so use §11.":
+ "**Du**:  Das sieht jetzt aber komplizierter aus.\n\n**Robo**:  Nee, das ist nur kompliziert aufgeschrieben.\n§0 bedeutet, dass §1 gegen §2 konvergiert, wenn §3 gegen §4 konvergiert.\n\n**Du**:  Aber das ist wieder mit diesen … Nachbarschafts …\n\n**Robo**:  Ja, ja. Das ist hier mit Umgebungsfiltern formuliert.\nAlso, eigentlich bedeutet §0:\n\n> Für jede Umgebung §5 von §2 ist §6 eine Umgebung von §4.\n\nDas ist die allgemeine Definition von Stetigkeit an einer Stelle §4 mit Funktionswert §2.\nAber wir reden hier ja über Abbildungen §7 von §8 nach §8.\nAlso kann man das auch einfach lesen als §9 für §10.\n\n**Du**:  Na gut. Und die Funktion, um die es geht, ist … die konstante Abbildung!\nNa dann sollte das ja offensichtlich sein.\n\n**Robo**:  Sag ich doch. Ich glaube, du kannst einfach §11 anwenden.",
+ "[Hint flux02b] Coffee bean": "Robo reicht dir eine Kaffeebohne.",
+ "[Hint flux02a] The identity function has slope §0.\nUnfold the definition as before.":
+ "**Du**:  Und hier steht, dass die Identität Steigung §0 hat?\n\n**Robo**:  Ja. Setz einfach wie eben die Definition ein.\nDer Rest müsste dann wie von selbst gehen.",
+ "[Hint flux01a] §0 is the slope function: §1 is the average slope of §2 between §3 and §4.\nRewrite the left side with §5.":
+ "**Du**:  §0 heißt Steigung, oder?\n\n**Robo**:  Ja, genau – §1 ist die mittlere Steigung der Funktion §2 zwischen §3 und §4.\nUnd die kann man genau so ausrechnen, wie es hier steht.\nDu kannst einfach die linke Seite mit §5 umformen.",
  "[Hint flc10hx] Try §0.": "**Robo**: §0 sagt meine Speicherplatte.",
  "[Hint fh2c11] Try §0.": "**Robo**: §0 sagt meine Speicherplatte.",
  "[Hint eymq5] Now §0.": "**Robo**:  Na und jetzt §0.",
@@ -345,8 +411,6 @@
  "**Robo**: Diesmal kannst du einfach wieder §0 verwenden.",
  "[Hint cdp6] Remember §0.": "**Robo**:  Wir hatten schon §0.",
  "[Hint bsjn] Try §0": "**Robo**: Jetzt kannst du diese mit §0 benutzen.",
- "[Hint bs7xd] §0": "**Robo**: Jetzt kannst du diese mit §0 benutzen.",
- "[Hint bs7xd] Remember §0": "**Robo**: Jetzt kannst du diese mit §0 benutzen.",
  "[Hint bpwn] Explain §0 defined as §1. Try §2 | §3":
  "**Robo**: §0 ist per Definition §1. §2 würde dieses Lemma auch kennen, aber mach das hier mal direkt mit §3.",
  "[Hint bdad]\nNeed to show that §0 is bounded above.\nExpand §1 with §2 and new theorem §3.":
@@ -388,6 +452,7 @@
  "[Hint 0u20z] Let §0 be a continuous function.\nIf §1 and §2 with §3 are in the sun,  but every §4 between a and c is in the shade, then §5.\nStart by distinguishing the cases §6, §7, §8.\nIn the first and the last case, you will need to find a contradiction.":
  "**Du**:  Sei also §0 stetig.  Wenn §1 und §2 (mit §3) in der Sonne liegen, aber alle Punkte zwischen §1 und §2 liegen im Schatten, dann gilt §5.\n\n**Vanessa**:  Ja, genau wie ich sagte:  am östlichen und westlichen Ufer des Schattens hat der Berg genau dieselbe Höhe!\n\nDu grübelst ein bisschen.\n\n**Vanessa**:  Na komm schon, du sagtest doch, du hättest das schon längst verstanden.\n\n**Robo** *(leise zu dir)*:  So ganz hatte ich das auch noch nicht zu Ende gedacht.\nAber ich würde jedenfalls mit einer Fallunterscheidung anfangen.\nEntweder §6 oder §7 oder §8.\nIm ersten und letzten Fall musst du irgendwie einen Widerspruch finden.",
  "[Game] Title": "Robo",
+ "[Game] Prerequisites": "Lineare Algebra, Analysis, Mengenlehre, Logik",
  "[Game] Introduction":
  "# Game Over oder QED?\n\nBist du neugierig, wie sich computer-unterstützte Beweisführung mit „echter“ Mathematik anfühlt?\nDann bist du hier genau richtig!\nIn diesem Spiel lernst du, mit dem Beweisassistenten Lean 4 und der Beweisbibliothek mathlib zu arbeiten.\nDu wirst unter anderem per Induktion Summenformeln beweisen,\nnachweisen, dass eine Abbildung genau dann surjektiv ist, wenn sie ein Rechtsinverses besitzt,\nzeigen, dass es überabzählbar viele Folgen natürlicher Zahlen gibt,\nund die Spur als Abbildung auf dem Raum der quadratischen Matrizen charakterisieren.\n\nDas Interface ist etwas vereinfacht, aber wenn du den *Editor-Modus* aktivierst, fühlt es sich\nfast genauso an wie in VSCode, der Standard-IDE für Lean.\nAuf einem Smartphone oder Tablet bleibst du besser im voreingestellten *Schreibmaschinen-Modus*,\nund schaltest alle autocompletion/correction-Features deiner Bildschirmtastatur aus\n(z.B. unter „intelligentes Tippen > Texterkennung“ auf Samsung-Tastatur).\n\nKlicke auf den ersten Planeten *Logo* in der Übersicht, um deine Reise zu starten.\n\n## Spielstand\n\nDein Spielstand wird lokal in deinem Browser als *site data* gespeichert.\nSolltest du diese löschen, verlierst du deinen Spielstand!\nViele Browser löschen *site data* und *cookies* zusammen.\nDu kannst den Spielstand aber auch über das Menü herunterladen und manuell speichern.\n\n## Spielregeln\n\nWenn du ernsthaft spielen möchtest, solltest du *Rules: regular* wählen.\nWenn du dich nur ein bisschen umsehen möchtest, wähle *Rules: relaxed*\n  – dann kannst du jedes Level spielen, auch wenn du vorhergehende Levels noch nicht gelöst hast.\n\n## Neuigkeiten\n\n`[2026-05-21]` Im Spiel ist jetzt nur noch eine kleine Teilmenge der `simp`-Lemmas aus `mathlib` zugelassen.  Wenn ein Level, das bis gestern noch als gelöst angezeigt wurde, jetzt auf einmal als ungelöst erscheint, liegt es wahrscheinlich daran, dass du eine `simp`le Abkürzung genommen hattest.\n\n`[2026-03-20]` Robo gibts jetzt auch auf Englisch! Über weitere Übersetzungen würden wir uns [sehr freuen](https://github.com/hhu-adam/Robo/tree/main?tab=readme-ov-file#translations)!\n\nHintergrundinformationen und Credits findest du im Menü unter *Game Info*.",
  "[Game] Info":
@@ -495,7 +560,7 @@
  "Universeller Quantor:\nIst §0 ein Prädikat, so ist §1 die Aussage, dass die Aussage §2 für alle §3 in §4 (genauer:\nfür alle §5 vom Typ §6) wahr sei.\n\n## §7 als Beweisziel\n\nUm eine Aussage der Form §8 zu beweisen, wählst du mit §9 zunächst ein beliebiges Element §10.\n\n## §11 als Annahme\n\nIst §12 eine Annahme und §13 ein konkretes Element, so ist §14 eine Notation für §15.\nDu kannst auch mit §16 die gegebene Annahme über alle möglichen §17 zu einer Annahme §18 über dieses konkrete §19 einschränken.",
  "Two subsets of a given set are equal if they have the same elements.\nIf the proof goal is\n§0\nfor two subsets of §1 (i.e., for §2),\nthen §3 converts the proof goal into the equivalence\n§4":
  "Zwei Teilmengen einer gegebenen Menge sind gleich, wenn sie dieselben Elemente besitzen.\nSteht im Beweisziel\n§0\nfür zwei Teilmengen von §1 (also für §2), so überführt §3 das Beweisziel in die Äquivalenz\n§4",
- "Two mappings with the same range and domain are equal if\nthey take the same values on all elements of the domain.\nA proof goal of the form\n§0\nfor mappings §1 is converted by §2\ninto the equation\n§3.":
+ "Two mappings with the same range and domain are equal if\nthey take the same values on all elements of the domain.\nA proof goal of the form\n§0\nfor mappings §1 is converted by §2\ninto the equation\n§3":
  "Zwei Abbildungen mit demselben Werte- und Definitionsbereich sind gleich, wenn sie auf allen Elementen des Definitionsbereichs dieselben Werte annehmen.\nEin Beweisziel der Form\n§0\nfür Abbildungen §1 wird durch §2 in die Gleichung\n§3\nüberführt.",
  "Try §0. §1 says that §2":
  "**Robo**: Hilft dir vielleicht §0 weiter? Die Aussage von §1 ist §2.",
@@ -965,8 +1030,6 @@
  "**Benedictus**: Hier, schaut mal. Das habe ich für euch vorbereitet.",
  "Intro Spinoza":
  "**Robo**: Ich glaube, das ist Spinoza, einer der ganz wenigen Asteroiden vom Type QED. Schnell. Wir müssen uns ein bisschen beeilen, sonst verpassen wir ihn.\n\nEine halbe Stunde später seid ihr gelandet. Sehr einladend wirkt Spinoza nicht. Seine gesamte Oberfläche ist von feinem, rötlichen Sand bedeckt. Ein einziger, einsamer Formalosoph, der sich als Benedictus vorstellt, erwartet euch.\n\n**Benedictus**: Schön, dass ihr gekommen seid! Ich habe schon auf euch gewartet!\n\n**Du**: Hast du auch ein paar dringende Fragen … ?\n\n**Benedictus**: Ach nein, aus dem Alter bin ich heraus. Aber ich kann mir denken, wie es euch auf Implis und Quantus ergangen ist. Und glaubt, mir auf den anderen Planeten wird es nicht viel besser. Aber ich kann euch vielleicht ein bisschen vorbereiten.\n\n**Du**: Können wir nicht einfach hier bleiben und uns ein wenig ausruhen?\n\nBenedictus schüttelt den Kopf.\n\n**Benedictus**: Nein. Spinoza verträgt keine drei Bewohner. Und ihr müsst bald wieder weiter, sonst wird der Weg zu weit. Wir kommen nur alle 400 Jahre bei den Planeten vorbei.",
- "Intro Slope":
- "Auf dem Planeten, dem ihr euch nähert, sind zwei Gebäude zu erkennen: ein schmales Hochhaus und ein zweites Gebäude mit etwas weniger Etagen. Die Gebäude sind mit einem eigenartigen Röhrensystem miteinander verbunden. Oben auf dem Hochhaus erkennt ihr einen Landeplatz.  Den steuert ihr an.\n\nAls ihr aussteigt, kommt ein Formalosoph auf euch zugelaufen.  Er winkt wild mit den Armen.\n\n**Portier**:  Nein, nicht doch, da unten werdet ihr erwartet.\n\nEr lässt die Arme sinken.\n\n**Portier**:  Nun ja, egal.  Guten Tag, erst einmal! Ich bin hier nur der Hausmeister. Ihr werdet von einer großen Delegation erwartet, aber natürlich drüben, im Bürohaus. Das hier ist nur unser Schlafturm.  Kommt, ich bringe euch hinüber.  Es geht ganz schnell.\n\nEr führt euch eine Etage hinunter und bitte euch, in „Transportkapseln“ einzusteigen, jeder in eine.\n\n**Portier**:  Wir rutschen jetzt einfach mit diesen Kapseln hinüber. Keine Sorge, die Bahn ist frei! Wir haben hier zwar leider immer wieder Zusammenstöße, aber momentan ist die Luft rein. Alle anderen sind ja schon drüben!",
  "Intro Saturn L04": "Noch ein Funkspruch.",
  "Intro Saturn L03:\n§0 is the type of univariate polynomial over §1.\nAnd §2 is the polynomial variable in the polynomial ring §3.":
  "**Du**:  Ich vermute, hier soll also §2 ein Polynom über §1 sein?\n\n**Robo**: Ja, genau.  §0 ist hier der Ring der Polynome in einer Unbestimmten §2 mit rationalen Koeffizienten.\n\n**Du**:  Alles klar.  Für den Beweis spielt das aber gar keine Rolle, oder? \nDer Polynomring ist doch kommutativ!\n\n**Robo**: So ist es.",
@@ -1171,6 +1234,19 @@
  "Intro Implis L02":
  "Der Operationsleiter holt aus einem Container einen Stapel Papier hervor.\n\n**Operationsleiter**: Hier hat sich echt einiges angesammelt. Wäre echt super, wenn ihr mir noch ein bisschen helfen könntet.\n\nEr übergibt euch das oberste Blatt.",
  "Intro Implis L01": "**Operationsleiter**: Hier, zum Beispiel:",
+ "Intro Flux L12":
+ "Das letzte Blatt. Ihr seid beide gespannt, was auf diesem Planeten der Weisheit letzter Schluss ist.",
+ "Intro Flux L11":
+ "**Du**:  Oh, schau mal. Das sieht ja jetzt fast wie Mathematik aus!",
+ "Intro Flux L08": "Das nächste Blatt kommt dir irgendwie bekannt vor.",
+ "Intro Flux L07: §0":
+ "**Du**:  Was hat sie gesagt?\n\n**Robo**:  §0. Kannst du ja auch mal ausprobieren!",
+ "Intro Flux L06": "Das nächste Blatt gefällt dir gar nicht.",
+ "Intro Flux L03": "Auf dem nächsten Blatt steht noch ein Beispiel.",
+ "Intro Flux L01":
+ "Die Notizen sind nicht schwer zu finden.\nIhr beugt euch über das erste Blatt.",
+ "Intro Flux":
+ "**Du**:  Sag mal, Robo, was ist das denn dort für ein Wollknäuel?\n\nAls ihr näher kommt, erkennt ihr, dass das Wollknäuel in Wahrheit eine riesige Pflanze ist, deren unfassbar langer Stängel sich mehrfach um den Planeten windet. Die Blätter sind klein und unscheinbar.\nRobo schafft es irgendwie, zu der Stelle zu navigieren, an der die Pflanze aus dem Boden schießt.\nUnd dort, nur ein kurzes Stück am Stängel aufwärts, sitzt eine große Schnecke.\nIhr klettert hinauf.\n\n**Robo**:  Guten Tag, ich hoffe, es ist ok, dass wir hier landen. Ich bin Robo. Und du?\n\n**Schnecke**:  Weiß nicht. Manche nennen mich Newton. Andere nennen mich Leibniz …\nSchnecken haben ja eigentlich keine Namen.\n\n**Robo**:  Und was machst du hier?\n\n**Schnecke**:  Ich kümmere mich um meine Bohne.\nSiehst du doch.\nIch prüfe den Stängel.\nIch muss aufpassen, dass er nirgends einen Knick hat.\nSonst staut sich innen das Wasser, und die Nährstoffe kommen nicht zu allen Blättern.\n\n**Du**:  Und wozu hast du dieses …\n\nDu zeigst auf ein altertümlich anmutendes Messgerät, das sie mit sich führt.\n\n**Schnecke**:  Mein Astrolabium?\nNa, das habe ich doch gerade erklärt.\nUm zu sehen, ob hier ein Knick ist, peile ich ein Stück des Stängels an und lese ab, wie steil es ansteigt.\nDann peile ich ein kürzeres Stück an, ein noch kürzeres, usw.\nUnd dasselbe in die andere Richtung.\nWenn sich die Werte beruhigen und übereinstimmen, ist der Stängel glatt.\nWenn nicht, muss ich Hilfe holen.\n\n**Du**:  Klingt mühsam …\n\n**Schnecke**:  Hauptsache, die Pflanze wächst.\nFalls euch langweilig ist – ihr findet unten am Stängel ein kleines Fach mit Notizen, wo alles genau erklärt ist.\nDie könnt ihr euch ja mal anschauen.",
  "Intro Euklid: shows encrypted message §0":
  "**Robo**:  Dieser Planet sieht aus wie ein Labyrinth.\n\n**Du**:  Oder wie eine Irrgarten.\n\nIhr fliegt langsam näher.\n\n**Robo**:  Das ist ein Bibliothek! Die schauen wir uns auf jeden Fall genauer an. Aber ich weiß gar nicht, wo ich landen soll.\n\n**Du**: Dort vielleicht?  Sieht aus wie ein kleiner Lesesaal.  Schaffst du das?\n\nRobo schafft das.  Ihr steigt aus und seht euch um.\n\nDie Regale sind meterhoch, und alle dicht gefüllt mit Büchern in dicken Einbänden. Du ziehst wahllos eines heraus, blätterst eine Seite auf, und liest folgendes:\n\n§0\n\n**Du**:  Robo, hast du eine Idee, was das ist?\n\n**Robo**:  Ich glaube, Dschibberisch ist der Fachausdruck.  Also nein, keine Ahnung.\n\nIhr schaut euch noch ein paar andere Bücher an, aber überall steht ähnlicher Zeichensalat. Auch bei den Büchern auf den Gängen sieht es nicht besser aus. Da entdeckt ihr ein Buch, das aufgeschlagen auf der Erde liegt.",
  "Intro Euklid L04":
@@ -1705,6 +1781,16 @@
  "Der Operationsleiter nimmt erfreut eure Lösung entgegen, und greift zum Telefon.",
  "Conclusion Implis L01":
  "**Operationsleiter**: Perfekt! Danke schön!\n\nEr geht zu einer Schalttafel und ein paar Knöpfe. Irgendwo setzt sich lautstark ein Förderband in Bewegung.\n\n**Operationsleiter**: Habt ihr vielleicht noch ein paar Minuten?",
+ "Conclusion Flux L12":
+ "Die Schnecke kommt gerade wieder zu euch herunter.\n\nSie gleitet über den blattlosen Stängel wie über eine Rutschbahn.\n\n**Schnecke**:  Seid ihr schon fertig?\n\n**Robo**:  Ja! Wir haben eine Stelle gefunden, die nicht differenzierbar ist! Und du?\n\n**Schnecke**:  Ich nicht. Ist ja auch gut so.",
+ "Conclusion Flux L10":
+ "Ihr schaut noch einmal hoch zur Schnecke.\n\nSie ist inzwischen so weit oben, dass ein Gespräch unmöglich ist.\nAllerdings fällt euch jetzt auf, dass sie unterwegs fast alle Blätter vom Stängel gefressen hat.\nKein Wunder, dass alle sichtbaren Blätter so klein sind.",
+ "Conclusion Flux L06: §0":
+ "**Schnecke**:  Immer noch alles okay bei euch?\n\n**Robo**:  Ja, ja.\n\n**Schnecke**:  Dann ist ja gut.\nIch hatte von hier oben nur den Eindruck, ihr kennt §0 nicht.",
+ "Conclusion Flux L04":
+ "**Schnecke**:  Kommt ihr zurecht?\n\n**Robo**:  Glaub schon! Lass dich nicht stören.\n\n**Schnecke**:  Bei mir ist alles glatt.\nIch werde mal wieder ein Epsilon höher kriechen.",
+ "Conclusion Flux L03":
+ "Die Schnecke hat sich inzwischen ein ganzes Stück am Stängel nach oben gearbeitet.\nSie kriecht einerseits so langsam, dass ihr nie eine Bewegung seht, und andererseits so schnell, dass sie jedes Mal, wenn ihr aufschaut, wieder ein Stück weiter ist.",
  "Conclusion Euklid L04":
  "Euklid ist begeistert und tanzt im Kreis.\nEr möchte euch fast nicht gehen lassen.\nIhr versprecht, in Kontakt zu bleiben.",
  "Conclusion Euklid L03":

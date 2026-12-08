@@ -256,8 +256,8 @@
  "Универсален квантор: Ако §0 е предикат, тогава\n§1 е твърдението, че твърдението §2 е вярно за всички §3 в §4\n(по-точно: за всички §5 от тип §6).\n## §7 като цел за доказване\nЗа да докажеш твърдение от вида §8, първо използвай §9, за да избереш произволен елемент §10.\n## §11 като допускане\nАко §12 е допускане и §13 е конкретен елемент, тогава §14 е нотация за §15.\n\nМожеш също да използваш §16, за да стесниш даденото допускане\nза всички възможни §17 до допускане §18 за този конкретен §19.",
  "Two subsets of a given set are equal if they have the same elements.\nIf the proof goal is\n§0\nfor two subsets of §1 (i.e., for §2),\nthen §3 converts the proof goal into the equivalence\n§4":
  "Две подмножества на дадено множество са равни, ако имат едни и същи елементи.\nАко целта за доказване е\n§0\nза две подмножества на §1 (т.е. за §2),\nтогава §3 превръща целта за доказване в еквивалентността\n§4",
- "Two mappings with the same range and domain are equal if\nthey take the same values on all elements of the domain.\nA proof goal of the form\n§0\nfor mappings §1 is converted by §2\ninto the equation\n§3.":
- "Две отображения с една и съща област на дефиниция и област на стойности са равни, ако\nприемат едни и същи стойности за всички елементи от областта на дефиниция.\nЦел за доказване от вида\n§0\nза отображения §1 се преобразува от §2\nв уравнението\n§3.",
+ "Two mappings with the same range and domain are equal if\nthey take the same values on all elements of the domain.\nA proof goal of the form\n§0\nfor mappings §1 is converted by §2\ninto the equation\n§3":
+ "Две отображения с една и съща област на дефиниция и област на стойности са равни, ако\nприемат едни и същи стойности за всички елементи от областта на дефиниция.\nЦел за доказване от вида\n§0\nза отображения §1 се преобразува от §2\nв уравнението\n§3",
  "Try §0. §1 says that §2": "Опитай §0. §1 казва, че §2",
  "Try §0. Write brackets as §1": "Опитай §0. Пиши скобите като §1",
  "Try §0. When you apply §1 later, §2 allows §3 to look through\nyour defintions":
