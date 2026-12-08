@@ -4218,8 +4218,8 @@ msgid ""
 msgstr ""
 "**Du**: Was kann §0 denn noch alles?\n"
 "\n"
-"**Robo**: Die Taktik §0 kennt eine Reihe von ausführbaren Algorithmen, mit denen sich entscheiden lässt, ob gewisse Aussagen wahr oder falsch sind.  \n"
-"Bei §1 kannst du dir den Algorithmus wahrscheinlich denken.  \n"
+"**Robo**: Die Taktik §0 kennt eine Reihe von ausführbaren Algorithmen, mit denen sich entscheiden lässt, ob gewisse Aussagen wahr oder falsch sind.\n"
+"Bei §1 kannst du dir den Algorithmus wahrscheinlich denken.\n"
 "Uns werden bestimmt noch andere Beispiele über den Weg laufen."
 
 #. §0: ```
@@ -5838,9 +5838,9 @@ msgid ""
 "appearnace of §2 in the goal. Try §3"
 msgstr ""
 "**Robo**:  Jetzt hast du im wesentlichen beide Vorkommen von §0 durch §1 ersetzt.\n"
-"  Damit drehst du dich im Kreis.  \n"
-"  Wahrscheinlich willst du nur das zweite Vorkommen von §0 im Beweisziel umschreiben.  \n"
-"  Das machst du mit §3."
+"Damit drehst du dich im Kreis.\n"
+"Wahrscheinlich willst du nur das zweite Vorkommen von §0 im Beweisziel umschreiben.\n"
+"Das machst du mit §3."
 
 #: Game/Levels/Cantor/L09_CantorDiag.lean:22
 msgid "Intro Cantor L09 - 2"
@@ -6476,9 +6476,8 @@ msgstr ""
 "\n"
 "**Robo**:  Wieso gerade so?\n"
 "\n"
-"**Du**: Wenn ich in diesem Produkt die Faktoren vertausche, erhalte ich Null!  \n"
-"  Hatten wir doch auch schon, §3 oder so etwas.\n"
-"    "
+"**Du**: Wenn ich in diesem Produkt die Faktoren vertausche, erhalte ich Null!\n"
+"Hatten wir doch auch schon, §3 oder so etwas."
 
 #. §0: `trans f (E i j * E j j)`
 #: Game/Levels/Robotswana/L07_EBasisZeroOffDiag.lean:40
@@ -9333,7 +9332,7 @@ msgstr ""
 "**Du**: Und jetzt §0?\n"
 "\n"
 "**Robo**: Ja, das würde zum Ziel führen.\n"
-"Aber so oder so musst du früher oder später vermutlich §1 (oder §2) benutzen.  \n"
+"Aber so oder so musst du früher oder später vermutlich §1 (oder §2) benutzen.\n"
 "Du kannst genauso gut damit anfangen, und dann erhältst du mit §3 eine Tautologie."
 
 #. §0: `tauto`
@@ -9969,7 +9968,8 @@ msgid ""
 msgstr ""
 
 #. §0: `Filter.mem_of_superset`
-#: Game/Levels/Cartan/L02.lean:29 Game/Levels/Cartan/L02.lean:35
+#: Game/Levels/Cartan/L02.lean:29
+#: Game/Levels/Cartan/L02.lean:35
 #: Game/Levels/Cartan/L08.lean:26
 msgid "Second filter axiom says filter is upward closed (§0)."
 msgstr ""
@@ -10040,7 +10040,8 @@ msgid "[Hint fjpr0] First establish §0 with §1."
 msgstr ""
 
 #. §0: `filter_upwards [«{h_even}»]`
-#: Game/Levels/Cartan/L06.lean:13 Game/Levels/Cartan/L07.lean:21
+#: Game/Levels/Cartan/L06.lean:13
+#: Game/Levels/Cartan/L07.lean:21
 #, fuzzy
 msgid "[Hint 4j4cl] Try §0."
 msgstr "**Robo**: Vertausch erst einmal mit §0 die beiden Seiten der Gleichung."
@@ -11556,7 +11557,8 @@ msgstr ""
 "**Robo**:  Ja. Setz einfach wie eben die Definition ein.\n"
 "Der Rest müsste dann wie von selbst gehen."
 
-#: Game/Levels/Flux/L02.lean:13 Game/Levels/Flux/L02.lean:16
+#: Game/Levels/Flux/L02.lean:13
+#: Game/Levels/Flux/L02.lean:16
 msgid "[Hint flux02b] Coffee bean"
 msgstr "Robo reicht dir eine Kaffeebohne."
 
@@ -11877,7 +11879,8 @@ msgstr ""
 "**Robo**:  Stimmt! Dann schreib das doch mal auf.\n"
 "§1"
 
-#: Game/Levels/Flux/L09.lean:19 Game/Levels/Flux/L09.lean:22
+#: Game/Levels/Flux/L09.lean:19
+#: Game/Levels/Flux/L09.lean:22
 msgid "[Hint flux09b] Some numbers have the wrong type."
 msgstr "**Robo**:  Vorsicht. Ich glaube, da haben jetzt einige Zahlen den falschen Typ."
 
@@ -12008,7 +12011,8 @@ msgstr ""
 "> Für alle §6 im Komplement von §7 ist §8 die Steigung von §9 zwischen §6 und §10."
 
 #. §0: `y = x`
-#: Game/Levels/Flux/L11.lean:28 Game/Levels/Flux/L11.lean:31
+#: Game/Levels/Flux/L11.lean:28
+#: Game/Levels/Flux/L11.lean:31
 msgid "[Hint flux11c] This will not work. It is false for §0."
 msgstr "**Robo**:  Nein, so wird das nicht klappen. Für §0 ist das falsch."
 
@@ -12714,7 +12718,8 @@ msgid ""
 "It should have the form §1 for some polynomial §2.\n"
 msgstr ""
 
-#: Game/Levels/Cauchy/L09.lean:58 Game/Levels/Cauchy/L09.lean:61
+#: Game/Levels/Cauchy/L09.lean:58
+#: Game/Levels/Cauchy/L09.lean:61
 msgid "[Hint lydei] Very good."
 msgstr ""
 
@@ -12734,12 +12739,14 @@ msgstr ""
 
 #. §0: `Tendsto.mono_left`
 #. §1: `nhdsWithin_le_nhds`
-#: Game/Levels/Cauchy/L09.lean:75 Game/Levels/Cauchy/L09.lean:79
+#: Game/Levels/Cauchy/L09.lean:75
+#: Game/Levels/Cauchy/L09.lean:79
 msgid "[Hint sm8tmlst] Remember §0 and §1."
 msgstr ""
 
 #. §0: `tendsto_polynomial_inv_mul_zero`
-#: Game/Levels/Cauchy/L09.lean:77 Game/Levels/Cauchy/L09.lean:81
+#: Game/Levels/Cauchy/L09.lean:77
+#: Game/Levels/Cauchy/L09.lean:81
 msgid "[Hint sm8tshiw] This is exactly the result §0."
 msgstr ""
 
