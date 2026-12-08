@@ -3580,8 +3580,8 @@ msgid ""
 msgstr ""
 "**Du**: Was kann §0 denn noch alles?\n"
 "\n"
-"**Robo**: Die Taktik §0 kennt eine Reihe von ausführbaren Algorithmen, mit denen sich entscheiden lässt, ob gewisse Aussagen wahr oder falsch sind.  \n"
-"Bei §1 kannst du dir den Algorithmus wahrscheinlich denken.  \n"
+"**Robo**: Die Taktik §0 kennt eine Reihe von ausführbaren Algorithmen, mit denen sich entscheiden lässt, ob gewisse Aussagen wahr oder falsch sind.\n"
+"Bei §1 kannst du dir den Algorithmus wahrscheinlich denken.\n"
 "Uns werden bestimmt noch andere Beispiele über den Weg laufen."
 
 #. §0: ```
@@ -5476,9 +5476,9 @@ msgid ""
 "appearnace of §2 in the goal. Try §3"
 msgstr ""
 "**Robo**:  Jetzt hast du im wesentlichen beide Vorkommen von §0 durch §1 ersetzt.\n"
-"  Damit drehst du dich im Kreis.  \n"
-"  Wahrscheinlich willst du nur das zweite Vorkommen von §0 im Beweisziel umschreiben.  \n"
-"  Das machst du mit §3."
+"Damit drehst du dich im Kreis.\n"
+"Wahrscheinlich willst du nur das zweite Vorkommen von §0 im Beweisziel umschreiben.\n"
+"Das machst du mit §3."
 
 #: Game/Levels/Cantor/L09_CantorDiag.lean:22
 msgid "Intro Cantor L09 - 2"
@@ -6114,9 +6114,8 @@ msgstr ""
 "\n"
 "**Robo**:  Wieso gerade so?\n"
 "\n"
-"**Du**: Wenn ich in diesem Produkt die Faktoren vertausche, erhalte ich Null!  \n"
-"  Hatten wir doch auch schon, §3 oder so etwas.\n"
-"    "
+"**Du**: Wenn ich in diesem Produkt die Faktoren vertausche, erhalte ich Null!\n"
+"Hatten wir doch auch schon, §3 oder so etwas."
 
 #. §0: `trans f (E i j * E j j)`
 #: Game/Levels/Robotswana/L07_EBasisZeroOffDiag.lean:55
@@ -8686,7 +8685,7 @@ msgstr ""
 "**Du**: Und jetzt §0?\n"
 "\n"
 "**Robo**: Ja, das würde zum Ziel führen.\n"
-"Aber so oder so musst du früher oder später vermutlich §1 (oder §2) benutzen.  \n"
+"Aber so oder so musst du früher oder später vermutlich §1 (oder §2) benutzen.\n"
 "Du kannst genauso gut damit anfangen, und dann erhältst du mit §3 eine Tautologie."
 
 #. §0: `tauto`
