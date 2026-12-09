@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Game v4.22.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-08\n"
+"POT-Creation-Date: 2026-12-09\n"
 "PO-Revision-Date: \n"
 "Last-Translator: \n"
 "Language-Team: none\n"
@@ -6819,12 +6819,8 @@ msgstr "**Robo**: Das hatten wir schon gesehen."
 #. §0: `rw`
 #. §1: `ebasis_diag_sum_eq_one`
 #: Game/Levels/Robotswana/L09_EvalOnEBasis.lean:203
-#, fuzzy
 msgid "Hint [nbnf] §0 with §1 "
-msgstr ""
-"**Du**: Mit anderen Worten: Wenn §0 Kommutatoren nihiliert, dann stimmen seine Werte auf allen §1 überein. Stimmt das??\n"
-"\n"
-"**Robo**: Lass es uns herausfinden!"
+msgstr "**Robo**: Probier mal irgendetwas mit §0 und §1."
 
 #. §0: `rw [«{h₂}»]`
 #: Game/Levels/Robotswana/L09_EvalOnEBasis.lean:207
@@ -6878,18 +6874,23 @@ msgstr "**Robo**: §0!"
 #. §0: `A`
 #. §1: `f «{A}»`
 #. §2: `nth_rw`
-#. §3: `nth_rw 2`
-#. §4: `matrix_eq_sum_ebasis`
 #: Game/Levels/Robotswana/L10_Characterize.lean:55
-#, fuzzy
-msgid "Rewrite §0 in §1 as sum of basis elements.  Use §2, §3 with §4"
-msgstr "**Du**: Und jetzt schreiben wir §0 als Summe von Basiselementen."
+msgid "Rewrite §0 in §1 as sum of basis elements.  Use §2."
+msgstr ""
+"**Du**: Und jetzt schreiben wir §0 wieder als Summe von Basiselementen?\n"
+"\n"
+"**Robo**:  Ja, aber nur auf der rechten Seite, in §1.\n"
+"Du musst also wieder §2 verwenden."
+
+#. §0: `nth_rw 2 [matrix_eq_sum_ebasis A]`
+#: Game/Levels/Robotswana/L10_Characterize.lean:56
+msgid "[Hint kt50z] Try §0"
+msgstr "**Robo**: Probier mal §0."
 
 #. §0: `A i j * f (E i j) = if i = j then A i i else 0`
-#: Game/Levels/Robotswana/L10_Characterize.lean:59
-#, fuzzy
+#: Game/Levels/Robotswana/L10_Characterize.lean:60
 msgid "[Hint kqwz] prove §0"
-msgstr "**Robo**: Genau. Jetzt kannst du nämlich §0 schreiben – zwei Summen sind insbesondere dann gleich, wenn über dieselbe Indexmenge summiert wird und auch die Ausdrücke, über die summiert wird, übereinstimmen."
+msgstr "**Robo**: Ich schlage vor, du zeigst jetzt explizit §0."
 
 #: Game/Levels/Robotswana/L11_Linearity.lean:19
 msgid "Intro Robotswana L11"

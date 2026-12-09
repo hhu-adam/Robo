@@ -52,7 +52,8 @@ Statement Matrix.trace_eq {n : ℕ} (f : Matrix (Fin n) (Fin n) ℝ →ₗ[ℝ] 
   Hint "Explain that each `f` has stated properties"
   Hint (hidden := true) "Use `ext`!"
   ext A
-  Hint "Rewrite `A` in `f {A}` as sum of basis elements.  Use `nth_rw`, `nth_rw 2` with `matrix_eq_sum_ebasis`"
+  Hint "Rewrite `A` in `f {A}` as sum of basis elements.  Use `nth_rw`."
+  Hint (hidden := true) "[Hint kt50z] Try `nth_rw 2 [matrix_eq_sum_ebasis A]`"
   nth_rw 2 [matrix_eq_sum_ebasis A]
   simp [map_sum]
   change A.trace = ∑ i : Fin n, ∑ j : Fin n, A i j * f (E i j) -- only needed to fix names of variables

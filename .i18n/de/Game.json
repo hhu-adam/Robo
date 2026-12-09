@@ -6,7 +6,7 @@
  "§0 was tried but simply §1 works as well. §2 was applied to goal §3 and now\n§4 has to be proven.":
  "**Robo**: Ich sagte §0. Aber einfach nur §1 funktioniert offenbar auch.\n  Jetzt hast du sozusagen §2 auf das Beweisziel §3 angewendet, und musst nur noch §4 beweisen.",
  "§0 was replaced by §1. It is probably necessary to rewrite the second\nappearnace of §2 in the goal. Try §3":
- "**Robo**:  Jetzt hast du im wesentlichen beide Vorkommen von §0 durch §1 ersetzt.\n  Damit drehst du dich im Kreis.  \n  Wahrscheinlich willst du nur das zweite Vorkommen von §0 im Beweisziel umschreiben.  \n  Das machst du mit §3.",
+ "**Robo**:  Jetzt hast du im wesentlichen beide Vorkommen von §0 durch §1 ersetzt.\nDamit drehst du dich im Kreis.\nWahrscheinlich willst du nur das zweite Vorkommen von §0 im Beweisziel umschreiben.\nDas machst du mit §3.",
  "§0 us nonsensical. You want to use the product of\nall those numbers. Write the product sign as §1":
  "**Du**:  Und die nächste Zeile?\n\n§0\n\nIst die auch noch sinnvoll?\n\n**Robo**:  Nein, die ist wieder hochgradiger Schwachsinn. Wie gesagt, du willst jetzt sicherlich das Produkt aller dieser Zahlen benutzen. Das Produktzeichen schreibst du als §1.",
  "§0 stroy":
@@ -207,7 +207,7 @@
  "[Hint sbosf] In this case, §0 is a shade point since §1 and §2.":
  "**Robo**: Würde mal sagen, in diesem Fall liegt §0 im Schatten, denn §1 und §2.",
  "[Hint sat5] Explain §0 and §1 are multivariate polynomials with variables\nindexed by §2 and coefficients in §3.\nExplain §4 as the set of elements §5 that lead to the variables\n§6, §7, §8 and §9.":
- "**Du**:  Nanu, was sind denn §0 und §1 hier für Kreaturen?\n\n**Robo**: Das sind „multivariate Polynome“, wobei die Variablen mit §2 durchnummeriert sind und die Koeffizienten in §3 liegen.\n\n**Du**:  Und was genau ist §4?\n\n**Robo**:  Die Standardmenge mit vier Elementen – §5.  Die Variablen heißen also §6, §7, §8 und §9.\n\n**Du**:  Spielt hier aber mal wieder alles keine Rolle, oder?  \n\n**Robo**:  Nicht wirklich.",
+ "**Du**:  Nanu, was sind denn §0 und §1 hier für Kreaturen?\n\n**Robo**: Das sind „multivariate Polynome“, wobei die Variablen mit §2 durchnummeriert sind und die Koeffizienten in §3 liegen.\n\n**Du**:  Und was genau ist §4?\n\n**Robo**:  Die Standardmenge mit vier Elementen – §5.  Die Variablen heißen also §6, §7, §8 und §9.\n\n**Du**:  Spielt hier aber mal wieder alles keine Rolle, oder?\n\n**Robo**:  Nicht wirklich.",
  "[Hint s88tx] You already have one upper bound, namely §0.\nProvide it as witness with §1.":
  "**Robo**:  Probier mal §1.",
  "[Hint rxjt] Try §0":
@@ -232,7 +232,7 @@
  "[Hint nj44y] Establish that the “new prime” is bigger than one,\nand remember §0.":
  "**Robo**:  Halte mal fest, dass unsere „neue Primzahl“ jedenfalls größer ist als eins.  Danach können wir einfach §0 anwenden.",
  "[Hint nhdsmno] We have two modified neighborhood filters of §0.\n§1 is the filter “approaching zero from the right”:\nit consists of all sets that contain the positive part of a neighborhood of 0,\ni.e. that contain the intersection of a neighborhood of 0 with §2.\n§3 is the filter “approaching zero without ever being equal to zero”:\nit consists of all sets that contain a punctured neighborhood of zero,\ni.e. that contain the intersection of a neighborhood of 0 with §4.\n§5 means that the first filter is finer than the second,\ni.e. that every set in the second is also contained in the first.\nApply the new theorem §6.":
- "**Du**:  Schon wieder neue Notation. \n\n**Robo**:  Ja, hier geht es um eingeschränkte Filter.  \n\n§3 ist der Filter, der sich sozusagen der §0 nähert, ohne sie je zu erreichen.  Er besteht aus allen Mengen, die eine punktierte Umgebung der §0 enthalten.\n\n**Du**:  Eine „punktierte“ Umgebung?\n\n**Robo**:  Ja, eine punktierte Umgebung.  Eine punktierte Umgebung von §0 ist das Komplement von §0 in einer Umgebung von §0.\nOder anders ausgedrückt:  der Schnitt einer Umgebung von §0 mit §4.  Der Filter §3 besteht aus allen Mengen, die so einen Schnitt enthalten.\n\n**Du**:  Okay.  Und §1?\n\n**Robo**:  §1 ist der Filter, der sich der §0 sozusagen von rechts nähert.  Er besteht aus Mengen, die die „positive Hälfte“ einer Umgebung von §0 enthalten.\nAlso aus Mengen, die den Schnitt einer Umgebung von §0 mit §2 enthalten.\n\n**Du**:  Und was bedeutet hier §5?\n\n**Robo**:  Das bedeutet, dass der linke Filter feiner als der rechte ist – dass also jede Menge aus dem rechten Filter bereits im linken liegt.  Da beide Filter gleichermaßen konstruiert sind – aus Schnitten von Umgebungen mit §2 bzw. §4 –, kannst du die Aussage mit §6 auf eine elementare Inklusion zurückführen.",
+ "**Du**:  Schon wieder neue Notation.\n\n**Robo**:  Ja, hier geht es um eingeschränkte Filter.\n\n§3 ist der Filter, der sich sozusagen der §0 nähert, ohne sie je zu erreichen.  Er besteht aus allen Mengen, die eine punktierte Umgebung der §0 enthalten.\n\n**Du**:  Eine „punktierte“ Umgebung?\n\n**Robo**:  Ja, eine punktierte Umgebung.  Eine punktierte Umgebung von §0 ist das Komplement von §0 in einer Umgebung von §0.\nOder anders ausgedrückt:  der Schnitt einer Umgebung von §0 mit §4.  Der Filter §3 besteht aus allen Mengen, die so einen Schnitt enthalten.\n\n**Du**:  Okay.  Und §1?\n\n**Robo**:  §1 ist der Filter, der sich der §0 sozusagen von rechts nähert.  Er besteht aus Mengen, die die „positive Hälfte“ einer Umgebung von §0 enthalten.\nAlso aus Mengen, die den Schnitt einer Umgebung von §0 mit §2 enthalten.\n\n**Du**:  Und was bedeutet hier §5?\n\n**Robo**:  Das bedeutet, dass der linke Filter feiner als der rechte ist – dass also jede Menge aus dem rechten Filter bereits im linken liegt.  Da beide Filter gleichermaßen konstruiert sind – aus Schnitten von Umgebungen mit §2 bzw. §4 –, kannst du die Aussage mit §6 auf eine elementare Inklusion zurückführen.",
  "[Hint nfd0p] Remember §0":
  "**Robo**: Das sieht gut aus. Aber glaub mir, die Fallunterscheidung ist ganz unnötig. Du könntest auch einfach §0 verwenden. Probiers mal!",
  "[Hint n5hjb] Try §0.":
@@ -262,8 +262,9 @@
  "**Robo**:  Ich würde jetzt als Nächstes wieder zeigen, dass der Abschluss von §0 auch noch in §1 enthalten ist – so wie eben, mit §2 und §3.",
  "[Hint kzmq] Explain §0 defined as §1. Try §2 | §3":
  "**Robo**: §0 ist per Definition §1. §2 würde dieses Lemma auch kennen, aber mach das hier mal direkt mit §3.",
+ "[Hint kt50z] Try §0": "**Robo**: Probier mal §0.",
  "[Hint kqwz] prove §0":
- "**Robo**: Genau. Jetzt kannst du nämlich §0 schreiben – zwei Summen sind insbesondere dann gleich, wenn über dieselbe Indexmenge summiert wird und auch die Ausdrücke, über die summiert wird, übereinstimmen.",
+ "**Robo**: Ich schlage vor, du zeigst jetzt explizit §0.",
  "[Hint kq7tw] Use §0 in combination with §1 and §2.":
  "**Robo**:  Irgendeine Kombination von §0, §1 und §2 sollte das jetzt zu Ende bringen.",
  "[Hint k7r2d] First, establish that, like any natural number greater than one,\nthe “new prime” must have a prime factor.":
@@ -400,9 +401,9 @@
  "[Hint cssuple] The supremum is the *least* upper bound. New theorem: §0":
  "**Robo**:  Ich vermute, hier müssen wir die andere Eigenschaft des Supremums benutzen.  Es ist ja nicht einfach irgendeine obere Schranke, sondern die *kleinste* solche Schranke.  Diese Eigenschaft wird hier §0 genannt.",
  "[Hint cssupcl] §0 is a set that is bounded above, and on which §1 only takes values at most §2.\nNeed to show that f is also at most c at §3.\nUse new theorem §4. Formulate this separately with §5:\n§6":
- "**Du**:  Also §0 ist hier eine Menge, die nach oben beschränkt ist, und auf der §1 nur Werte kleiner-gleich §2 annimmt?\n\n**Robo**:  Richtig.  Und wir sollen zeigen, dass §1 dann auch auf dem Supremum §3 nicht über §2 hinausgeht. \nWarte, der Krake sagt:\n\n…  das Wasser … ist am Rand … auch nicht höher … als in der Mitte.  \n\nNaja.  Das war jetzt nur mittel-hilfreich.  Aber noch etwas … §4.  Ja, das können wir vermutlich gut benutzen.  \nDas ist der Leansche Ausdruck für „das Supremum liegt im Abschluss“.  Hol dir die Aussage am besten sofort mit §5 in den Kontext:\n§6",
+ "**Du**:  Also §0 ist hier eine Menge, die nach oben beschränkt ist, und auf der §1 nur Werte kleiner-gleich §2 annimmt?\n\n**Robo**:  Richtig.  Und wir sollen zeigen, dass §1 dann auch auf dem Supremum §3 nicht über §2 hinausgeht.\nWarte, der Krake sagt:\n\n…  das Wasser … ist am Rand … auch nicht höher … als in der Mitte.\n\nNaja.  Das war jetzt nur mittel-hilfreich.  Aber noch etwas … §4.  Ja, das können wir vermutlich gut benutzen.\nDas ist der Leansche Ausdruck für „das Supremum liegt im Abschluss“.  Hol dir die Aussage am besten sofort mit §5 in den Kontext:\n§6",
  "[Hint cslt] Since §0 is bounded above, its supremum §1 is an upper bound of s.\nSo §2 implies §3.":
- "**Du**:  Ist §1 irgendeine Art von Supremum?  \n\n**Robo**:  Ja, genau.  `sSup` soll so viel heißen wie `set supremum`.  Also ist §1 das Supremum der Menge §0.  Jedenfalls, ist es das, wenn so ein Supremum existiert.  Hab gerade vergessen, was es sonst ist …\n\n**Du**:  Naja, §0 ist ja per Annahme nach oben beschränkt.  Das Supremum von §0 wird also schon existieren.\n\n**Robo**:  Stimmt.  In dem Fall sollte aus §2 folgen: §3.  Vielleicht versuchen wir §3 erst einmal festhalten?",
+ "**Du**:  Ist §1 irgendeine Art von Supremum?\n\n**Robo**:  Ja, genau.  `sSup` soll so viel heißen wie `set supremum`.  Also ist §1 das Supremum der Menge §0.  Jedenfalls, ist es das, wenn so ein Supremum existiert.  Hab gerade vergessen, was es sonst ist …\n\n**Du**:  Naja, §0 ist ja per Annahme nach oben beschränkt.  Das Supremum von §0 wird also schon existieren.\n\n**Robo**:  Stimmt.  In dem Fall sollte aus §2 folgen: §3.  Vielleicht versuchen wir §3 erst einmal festhalten?",
  "[Hint cqvs] Try §0":
  "**Robo**: Diesmal kannst du einfach wieder §0 verwenden.",
  "[Hint clmin] §0 is the smallest closed set containing §1.  Apply\n§2; it asks for §3 and that the target set is closed.":
@@ -448,7 +449,7 @@
  "[Hint 2cfq0] Now you can extract a shader from the hypothesis §0.":
  "**Robo**: Jetzt kannst du aus §0 einen Schattierer konstruieren.",
  "[Hint 25fac] You now want to apply §0, which we've seen before:\n§1\nSo bring the goal into a shape to which you can apply that theorem.\nThe curly braces around §2, §3 and §4 mean that these parameters\nare implicit, so you often don't need to mention them.  But you *can* provide them\nwith:\n§5\n":
- "**Robo**:  Vermutlich willst du jetzt §0 anwenden:\n\n§1\n\nSollte nicht so schwer sein, das Beweisziel in eine Form zu bringen, auf die sich diese Aussage anwenden lässt.  \nDu kannst übrigens auch explizit dazusagen, für welchen Wert von §3 wir die Aussage benutzen:\n\n§5\n",
+ "**Robo**:  Vermutlich willst du jetzt §0 anwenden:\n\n§1\n\nSollte nicht so schwer sein, das Beweisziel in eine Form zu bringen, auf die sich diese Aussage anwenden lässt.\nDu kannst übrigens auch explizit dazusagen, für welchen Wert von §3 wir die Aussage benutzen:\n\n§5\n",
  "[Hint 0u20z] Let §0 be a continuous function.\nIf §1 and §2 with §3 are in the sun,  but every §4 between a and c is in the shade, then §5.\nStart by distinguishing the cases §6, §7, §8.\nIn the first and the last case, you will need to find a contradiction.":
  "**Du**:  Sei also §0 stetig.  Wenn §1 und §2 (mit §3) in der Sonne liegen, aber alle Punkte zwischen §1 und §2 liegen im Schatten, dann gilt §5.\n\n**Vanessa**:  Ja, genau wie ich sagte:  am östlichen und westlichen Ufer des Schattens hat der Berg genau dieselbe Höhe!\n\nDu grübelst ein bisschen.\n\n**Vanessa**:  Na komm schon, du sagtest doch, du hättest das schon längst verstanden.\n\n**Robo** *(leise zu dir)*:  So ganz hatte ich das auch noch nicht zu Ende gedacht.\nAber ich würde jedenfalls mit einer Fallunterscheidung anfangen.\nEntweder §6 oder §7 oder §8.\nIm ersten und letzten Fall musst du irgendwie einen Widerspruch finden.",
  "[Game] Title": "Robo",
@@ -533,7 +534,7 @@
  "Use §0 to actually extract the factot":
  "**Robo**:  Und jetzt verwendest du §0, und den Faktor tatsächlich herauszuziehen.",
  "Use §0 by writing §1 as §2. Remind §3":
- "**Robo**: Wie könnten wir denn hier §0 verwenden?\n\n**Du**: Wie wär’s, wenn wir diesmal §1 als Produkt §2 schreiben?\n\n**Robo**:  Wieso gerade so?\n\n**Du**: Wenn ich in diesem Produkt die Faktoren vertausche, erhalte ich Null!  \n  Hatten wir doch auch schon, §3 oder so etwas.\n    ",
+ "**Robo**: Wie könnten wir denn hier §0 verwenden?\n\n**Du**: Wie wär’s, wenn wir diesmal §1 als Produkt §2 schreiben?\n\n**Robo**:  Wieso gerade so?\n\n**Du**: Wenn ich in diesem Produkt die Faktoren vertausche, erhalte ich Null!\nHatten wir doch auch schon, §3 oder so etwas.",
  "Use §0 as its already proven":
  "**Robo**:  Denk daran, dass wir schon §0 bewiesen hatten.",
  "Use §0 as goal is in assumptions":
@@ -861,8 +862,8 @@
  "**Robo**: Ich fürchte, als nächstes musst du §0 als §1 umschreiben.\nVielleicht ist es am einfachsten, wenn du diese Gleichung mit §2 ausformulierst.\nDu musst nur irgendwie klarmachen, dass das eine Gleichung in §3 sein soll, beispielsweise so:\n§4",
  "Rewrite §0 to §1 via §2":
  "**Du**: Ah und jetzt kann ich erst einmal §0 zu §1 umschreiben?\n\n**Robo**: Mit §2 klappt das.",
- "Rewrite §0 in §1 as sum of basis elements.  Use §2, §3 with §4":
- "**Du**: Und jetzt schreiben wir §0 als Summe von Basiselementen.",
+ "Rewrite §0 in §1 as sum of basis elements.  Use §2.":
+ "**Du**: Und jetzt schreiben wir §0 wieder als Summe von Basiselementen?\n\n**Robo**:  Ja, aber nur auf der rechten Seite, in §1.\nDu musst also wieder §2 verwenden.",
  "Rewrite so you can use §0":
  "**Robo**: Mit ein bisschen umschreiben kann man sicher §0 verwenden.",
  "Return to topic at hand":
@@ -948,7 +949,7 @@
  "Only two of three §0 are rewritten. §1 only rewrites only first found occurance i.e. §2.\nAs §3 is considered to be something 'different' the lemma has to be applied again":
  "**Du**: Häh, wieso hat das jetzt 2 von 3 der §0 umgeschrieben?\n\n**Robo**: §1 schreibt nur das erste um, das es findet, also §2. Aber weil dieses mehrmals vorkommt, werden die alle ersetzt …\n\n**Du**: Ah, und §3 ist etwas anderes, also brauche ich das Lemma nochmals.",
  "One option: §0.\nBut in any case, will need §1\n(or §2) at some point,\nso might as well start with it\nand obtain tautology §3.":
- "**Du**: Und jetzt §0?\n\n**Robo**: Ja, das würde zum Ziel führen.\nAber so oder so musst du früher oder später vermutlich §1 (oder §2) benutzen.  \nDu kannst genauso gut damit anfangen, und dann erhältst du mit §3 eine Tautologie.",
+ "**Du**: Und jetzt §0?\n\n**Robo**: Ja, das würde zum Ziel führen.\nAber so oder so musst du früher oder später vermutlich §1 (oder §2) benutzen.\nDu kannst genauso gut damit anfangen, und dann erhältst du mit §3 eine Tautologie.",
  "One could choose left inverse on the previous proven statement §0 by using §1.\nAs proven statement has no name formulate statement again with §2 and prove it again.":
  "**Du**:  Ich sehe gerade nicht, wie ich ein Linksinverses konkret konstruieren kann.\n\n**Robo**:  Erinner dich an die Aussage, die wir eben gerade gezeigt hatten: §0 Wenn du die hier hättest, könntest du vermutlich mit §1 das gesuchte Linksinverse wählen. Nur hat diese Aussage dummerweise keinen Namen. Vielleicht formulierst du sie noch einmal mit §2 selbst aus, und beweist sie auch noch einmal.",
  "On the other hand, §0 is in the sun.\nStart with §1.\n":
@@ -1268,7 +1269,7 @@
  "Intro Espresso L02: §0":
  "Auf der zweiten Seite steht genau dieselbe Aussage.\n\n**KKK 480658**:  Probiert doch mal §0!\n\n**Robo**:  §0?\n\n**KKK 398515**:  Ja, §0.  Ihr schreibt einfach §0, legt eine trockene Kaffeebohne darauf, und schrumm … ist der Beweis fertig.",
  "Intro Espresso L01":
- "Die Hütte ist leer bis auf einen Tisch, auf dem sich ein verstaubter Stapel Papier befindet.  Und eine Schale Kaffeebohnen.  \n\nNatürlich bist du neugierig und beugst dich über das oberste Blatt.",
+ "Die Hütte ist leer bis auf einen Tisch, auf dem sich ein verstaubter Stapel Papier befindet. Und eine Schale Kaffeebohnen.\n\nNatürlich bist du neugierig und beugst dich über das oberste Blatt.",
  "Intro Espresso":
  "**Du**:  Schau mal, Robo, dort drüben! Ein grüner Planet!\n\n**Robo**:  Tatsächlich.  Den sehen wir uns an!\n\nEs ist ein großer, gebirgiger Planet. Soweit ihr sehen könnt, ist er vollständig bedeckt mit Bergwäldern.  Formalosophen konntet ihr von oben in diesem Dickicht nirgends entdecken, also seid ihr einfach in der erst-besten Lichtung gelandet.\n\n**Du**: Schön hier.  Ein bisschen schwül vielleicht …  Sag mal, was sind denn diese rote Beeren, die hier überall wachsen?\n\nDa hörst du leise eine hohe, fiepsige Stimme: \n\n**KKK 398515**:  Kaffee.  Kaffee natürlich.\n\n**Du** *(zu Robo)*:  Hast du das auch gehört?\n\nRobo geht ganz nah an eine Pflanze heran, bis er sie fast mit der Nasenspitze berührt.  Dann spricht er leise.\n\n**Robo**:  Hallöchen.  Hast du gerade mit uns gesprochen?\n\n**KKK 480658**:  Nein, sie war das.  Macht aber nix.  Wir sind alle Kaffee-Kirschen-Käfer.\nDu gehst zu ihm hinüber.  Dort, auf einer roten Beere, sitzen zwei winzige schwarze Käfer, mit bloßem Auge kaum zu erkennen.\n\n**Du**:  Und was macht ihr hier so?\n\n**KKK 398515**: Mathematik, natürlich.  Wir haben ja hier alles, was man dazu braucht.\n\nSie sind sehr gesprächig.  Wie sich herausstellt, halten sich die Kaffee-Kirschen-Käfer für die rechtmäßigen Formalosophen auf diesem Planeten.  Es hat wohl auch einmal, vor langer Zeit, menschenähnlichere Formalosophen hier gegeben, aber die haben irgendwann nachgegeben und sind ausgewandert.  Schließlich nimmt Robo vorsichtig die Kirsche mit den beiden Käfern in seine Hand, und sie führen euch zu einer Hütte, in der einmal „große“ Formalosophen gehaust haben.",
  "Intro Epo L01":
@@ -1356,7 +1357,7 @@
  "Intro Aquarius 7: If the values of some continuous function §0 on a non-empty set §1 are bounded by\n a constant §2, then its value at the supremum of s is also bounded by c.":
  "Während ihr euch über das letzte Seetangblatt beugt, kommen zwei junge Rochen vorbeigeschwommen und umrunden euch fröhlich.",
  "Intro Aquarius":
- "Ihr seid auf einem Planeten gelandet, der wie ein großes Freilichtbad wirkt. Die Landschaft ist flach und langweilig, bis auf die vielen künstlichen Wasserbecken.  Zu sehen ist niemand.\n\n**Nemo**:  Huhu.\n\nUnd Platsch. Ihr dreht euch um und seht nur noch, wie im Pool hinter euch ein großer Fisch davonschwimmt.  \n\n**Robo**:  Hilft alles nix.  Ich hol mal unsere Taucherausrüstung.",
+ "Ihr seid auf einem Planeten gelandet, der wie ein großes Freilichtbad wirkt.\nDie Landschaft ist flach und langweilig, bis auf die vielen künstlichen Wasserbecken.\nZu sehen ist niemand.\n\n**Nemo**:  Huhu.\n\nUnd Platsch. Ihr dreht euch um und seht nur noch, wie im Pool hinter euch ein großer Fisch davonschwimmt.\n\n**Robo**:  Hilft alles nix.  Ich hol mal unsere Taucherausrüstung.",
  "Intorduce new prerequisite §0":
  "**Du**:  Ich seh schon.  Die Eposophen wollten gern bewiesen haben, dass eine Abbildung genau dann surjektive ist, wenn sie ein Rechtsinverses besitzt. Und die hiesigen Monosophen wollen gern bewiesen haben, dass eine Abbildung genau dann injektiv ist, wenn sie in Linksinverses besitzt.\n\n**Robo**: Ja, außer dass sie diese zusätzliche Voraussetzung §0 brauchen.",
  "Instead of §0, §1 can be used. After §2, you have to show how to\nprove goal by §3 before proving §4 itself.":
@@ -1406,8 +1407,7 @@
  "Wenn das Beweisziel von der Form §0 ist, entscheidest du dich mit §1, die linke Seite zu zeigen.\n\n## Freunde und Verwandte\n\nMit §2 entscheidest du dich entsprechend für die rechte Seite.",
  "If the proof target is of the form §0, you can use §1 to specify a concrete element\nfor which you want to prove §2.":
  "Wenn das Beweisziel von der Form §0 ist, kannst du mit §1 ein konkretes Element angeben, für das du §2 beweisen möchtest.",
- "Hint [nbnf] §0 with §1 ":
- "**Du**: Mit anderen Worten: Wenn §0 Kommutatoren nihiliert, dann stimmen seine Werte auf allen §1 überein. Stimmt das??\n\n**Robo**: Lass es uns herausfinden!",
+ "Hint [nbnf] §0 with §1 ": "**Robo**: Probier mal irgendetwas mit §0 und §1.",
  "Hier again use §0": "**Robo**: Na wieder §0, was sonst.",
  "Here §0 is useful. The product over all primes can only be reasoned\nwith, when interpreted as a §1. The first line does exactly this: it uses §2 to transform\n§3 into a finite set §4.":
  "**Robo**: Oho!  Das sieht ja ganz interessant aus: Wenn wir annehmen, dass es nur endlich viele Primzahlen gibt, dann gibt es auch eine positive natürliche Zahl, die von jeder Primzahl geteilt wird.\n\n**Du**:  Ja, klingt ein wenig absurd, aber richtig.  Und der Beweis?  Als erste Zeile steht hier §0.  Ist das in irgendeiner Form sinnvoll?\n\n**Robo**:  Sehr sinnvoll sogar! Um die Aussage zu zeigen, will man ja sicherlich das Produkt über alle Primzahlen betrachten. Und damit das überhaupt syntaktisch möglich ist, musst du diese Menge aller Primzahlen als §1 betrachten.  Die erste Zeile macht genau das:  sie benutzt die Annahme §2, um aus §3 eine endliche Teilmenge §4 zu machen.\n\n**Du**:  Okay, ich probier das mal.",
@@ -1682,7 +1682,7 @@
  "Conclusion Rigi L04: saved as §0.":
  "Vanessas Miene hat sich wieder merklich aufgehellt.",
  "Conclusion Rigi L03: saved as §0.":
- "**Vanessa**:  Ganz richtig.  Ich krabbel also einfach in der Sonne und arbeite mich langsam nach oben.\n\n**Du**:  Und was machst du, wenn du zu einem schattigen Bereich kommst?\n\n**Vanessa**:  Dann fliege ich so schnell ich kann über den Schatten hinüber und krabbele auf der anderen Seite weiter.  \nSoll ich dir das Geheimnis verraten, warum das so gut funktioniert?\n\n**Du**:  Ja, bitte.\n\n**Vanessa**:  Weil der Berg am westlichen Ufer des Schattens genau dieselbe Höhe hat wie am östlichen!\nIch lande also garantiert wieder auf derselben Höhe.  Und dann kann ich weiter aufwärts krabbeln.\n\n**Du**:  Verstehe.  Prima.\n\nDu würdest jetzt gern noch ein bisschen den Blick genießen und dann weiterfliegen.",
+ "**Vanessa**:  Ganz richtig.  Ich krabbel also einfach in der Sonne und arbeite mich langsam nach oben.\n\n**Du**:  Und was machst du, wenn du zu einem schattigen Bereich kommst?\n\n**Vanessa**:  Dann fliege ich so schnell ich kann über den Schatten hinüber und krabbele auf der anderen Seite weiter.\nSoll ich dir das Geheimnis verraten, warum das so gut funktioniert?\n\n**Du**:  Ja, bitte.\n\n**Vanessa**:  Weil der Berg am westlichen Ufer des Schattens genau dieselbe Höhe hat wie am östlichen!\nIch lande also garantiert wieder auf derselben Höhe.  Und dann kann ich weiter aufwärts krabbeln.\n\n**Du**:  Verstehe.  Prima.\n\nDu würdest jetzt gern noch ein bisschen den Blick genießen und dann weiterfliegen.",
  "Conclusion Rigi L02: saved as §0.":
  "**Vanessa**:  Richtig.\nDu glaubst gar nicht, wie krass der Unterschied zwischen Licht und Schatten hier ist.\nHier in der Sonne fühlst du dich wohl.\nAber ein Schritt in den Schatten, und dir frieren die Zehen zusammen.",
  "Conclusion Quantus L10: Overview of planet contents: §0, §1, §2 (§3 is even),\n§4 (§5 is odd), §6, §7 (solves equations containing §8), §9,\n§10, §11 (to tackle §12 in goal), §13 (to disect §14 in assumptions),\n§15 (to tackle §16 in goal) and §17 (for §18 and §19 in goal).":
@@ -1696,7 +1696,7 @@
  "Diesmal habt ihr die Formalosophinnen offenbar beeindruckt.\nSie nicken anerkennend.\n\nDann geht das Getuschel wieder los.",
  "Conclusion Quantus L04": "Applaus!",
  "Conclusion Quantus L03: Explain that §0 can show True/False for §1, if\n§2 possesses an algorithm for making this decision":
- "**Du**: Was kann §0 denn noch alles?\n\n**Robo**: Die Taktik §0 kennt eine Reihe von ausführbaren Algorithmen, mit denen sich entscheiden lässt, ob gewisse Aussagen wahr oder falsch sind.  \nBei §1 kannst du dir den Algorithmus wahrscheinlich denken.  \nUns werden bestimmt noch andere Beispiele über den Weg laufen.",
+ "**Du**: Was kann §0 denn noch alles?\n\n**Robo**: Die Taktik §0 kennt eine Reihe von ausführbaren Algorithmen, mit denen sich entscheiden lässt, ob gewisse Aussagen wahr oder falsch sind.\nBei §1 kannst du dir den Algorithmus wahrscheinlich denken.\nUns werden bestimmt noch andere Beispiele über den Weg laufen.",
  "Conclusion Quantus L02":
  "Ihr erhaltet einen bescheidenen Applaus.\nDie Formalosophinnen tuscheln untereinander.",
  "Conclusion Quantus L01": "Ihr dreht das Blatt um.",
@@ -1802,7 +1802,7 @@
  "Conclusion Espresso L04:\n  From the quadratic hypothesis, you see that each of §0, §1 and §2 is an integer between §3 and §4.\n  If you plug in these possible values into the other two hypotheses, you will find that at least one\n  of them is always false. So the exact conclusion here is not relevant.":
  "**KKK 398515**:  Supiii!\n\n**Du**:  Und warum ist das so?\n\n**KKK 398515**:  Woher soll ich das wissen?  Dafür ist mein Kopf zu klein.  Hihi.\n\n**Robo**:  Aus der quadratischen Annahme sieht man zumindest, dass sowohl für §0, §1 als auch §2 nur wenige Werte in Frage kommen – das sind alles ganze Zahlen zwischen §3 und §4.  Ich vermute, wenn du diese möglichen Werte in die anderen beiden Annahmen einsetzt, wirst du sehen, dass sie nie gleichzeitig erfüllt sind.  Die genaue Gleichung über vierte Potenzen, die hier formuliert ist, ist also völlig irrelevant.  Da könnte auch irgendwelcher Quatsch stehen, und die Gesamtaussage wäre immer noch richtig. ",
  "Conclusion Espresso L03":
- "Wieder wurde die Kaffeebohne irgendwie durch das Papier hindurch gemahlen.  \n\nDu schiebst die Krümel wieder vorsichtig beiseite und auf das kleine Häufchen vom vorherigen Blatt.",
+ "Wieder wurde die Kaffeebohne irgendwie durch das Papier hindurch gemahlen.\n\nDu schiebst die Krümel wieder vorsichtig beiseite und auf das kleine Häufchen vom vorherigen Blatt.",
  "Conclusion Espresso L02":
  "**Du**: Donnerwetter!\n\nDie Kaffeebohne ist irgendwie durch das Blatt hindurchgewandert und gemahlen aus der Unterseite gekrümmelt. ",
  "Conclusion Espresso L01":

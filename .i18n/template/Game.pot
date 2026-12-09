@@ -1,7 +1,7 @@
 msgid ""
 msgstr "Project-Id-Version: Game v4.36.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-08\n"
+"POT-Creation-Date: 2026-12-09\n"
 "Last-Translator: \n"
 "Language-Team: none\n"
 "Language: template\n"
@@ -4960,14 +4960,17 @@ msgstr ""
 #. §0: `A`
 #. §1: `f «{A}»`
 #. §2: `nth_rw`
-#. §3: `nth_rw 2`
-#. §4: `matrix_eq_sum_ebasis`
 #: Game/Levels/Robotswana/L10_Characterize.lean:55
-msgid "Rewrite §0 in §1 as sum of basis elements.  Use §2, §3 with §4"
+msgid "Rewrite §0 in §1 as sum of basis elements.  Use §2."
+msgstr ""
+
+#. §0: `nth_rw 2 [matrix_eq_sum_ebasis A]`
+#: Game/Levels/Robotswana/L10_Characterize.lean:56
+msgid "[Hint kt50z] Try §0"
 msgstr ""
 
 #. §0: `A i j * f (E i j) = if i = j then A i i else 0`
-#: Game/Levels/Robotswana/L10_Characterize.lean:59
+#: Game/Levels/Robotswana/L10_Characterize.lean:60
 msgid "[Hint kqwz] prove §0"
 msgstr ""
 
