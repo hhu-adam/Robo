@@ -4957,21 +4957,32 @@ msgstr ""
 msgid "Use §0!"
 msgstr ""
 
-#. §0: `A`
+#. §0: `«{A}»`
 #. §1: `f «{A}»`
 #. §2: `nth_rw`
 #: Game/Levels/Robotswana/L10_Characterize.lean:55
 msgid "Rewrite §0 in §1 as sum of basis elements.  Use §2."
 msgstr ""
 
-#. §0: `nth_rw 2 [matrix_eq_sum_ebasis A]`
+#. §0: `nth_rw 2 [matrix_eq_sum_ebasis «{A}»]`
 #: Game/Levels/Robotswana/L10_Characterize.lean:56
 msgid "[Hint kt50z] Try §0"
 msgstr ""
 
-#. §0: `A i j * f (E i j) = if i = j then A i i else 0`
+#. §0: `«{A}» i j * f (E i j) = if i = j then «{A}» i i else 0`
 #: Game/Levels/Robotswana/L10_Characterize.lean:60
 msgid "[Hint kqwz] prove §0"
+msgstr ""
+
+#. §0: `rw`
+#. §1: `«{this}»`
+#. §2: `simp`
+#: Game/Levels/Robotswana/L10_Characterize.lean:69
+msgid "[Hint d8633] §0 with §1 does not work here because of the bound variable, but §2 does"
+msgstr ""
+
+#: Game/Levels/Robotswana/L10_Characterize.lean:71
+msgid "[Hint bde3c] This is just the definition."
 msgstr ""
 
 #: Game/Levels/Robotswana/L11_Linearity.lean:19

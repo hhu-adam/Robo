@@ -52,12 +52,12 @@ Statement Matrix.trace_eq {n : ℕ} (f : Matrix (Fin n) (Fin n) ℝ →ₗ[ℝ] 
   Hint "Explain that each `f` has stated properties"
   Hint (hidden := true) "Use `ext`!"
   ext A
-  Hint "Rewrite `A` in `f {A}` as sum of basis elements.  Use `nth_rw`."
-  Hint (hidden := true) "[Hint kt50z] Try `nth_rw 2 [matrix_eq_sum_ebasis A]`"
+  Hint "Rewrite `{A}` in `f {A}` as sum of basis elements.  Use `nth_rw`."
+  Hint (hidden := true) "[Hint kt50z] Try `nth_rw 2 [matrix_eq_sum_ebasis {A}]`"
   nth_rw 2 [matrix_eq_sum_ebasis A]
   simp [map_sum]
   change A.trace = ∑ i : Fin n, ∑ j : Fin n, A i j * f (E i j) -- only needed to fix names of variables
-  Hint (hidden := true) "[Hint kqwz] prove `A i j * f (E i j) = if i = j then A i i else 0`"
+  Hint (hidden := true) "[Hint kqwz] prove `{A} i j * f (E i j) = if i = j then {A} i i else 0`"
   have (i j : Fin n) : A i j * f (E i j) = if i = j then A i i else 0
   · by_cases h_ij : i = j
     rw [if_pos h_ij, h_ij]
@@ -66,7 +66,9 @@ Statement Matrix.trace_eq {n : ℕ} (f : Matrix (Fin n) (Fin n) ℝ →ₗ[ℝ] 
     rw [if_neg h_ij]
     rw [zero_on_offDiag_ebasis h_ij h₁] -- L07
     ring
+  Hint (hidden := true) "[Hint d8633] `rw` with `{this}` does not work here because of the bound variable, but `simp` does"
   simp [this]
+  Hint (hidden := true) "[Hint bde3c] This is just the definition."
   rfl
 
 NewDefinition Matrix.trace

@@ -398,6 +398,8 @@
  "**Du**: Und das war ein Resultat, welches wir auf dem Weg gefunden haben.",
  "[Hint d92p1] Use §0 now? First translate with\n§1.":
  "**Du**: Also hier jetzt §0 verwenden?\n\n**Robo**: Erst übersetzen, mit §1.",
+ "[Hint d8633] §0 with §1 does not work here because of the bound variable, but §2 does":
+ "**Robo**: §0 mit §1 funktioniert hier nicht, wegen der gebundenen Variablen.  Aber §2 mit §1 könnte klappen.",
  "[Hint cssuple] The supremum is the *least* upper bound. New theorem: §0":
  "**Robo**:  Ich vermute, hier müssen wir die andere Eigenschaft des Supremums benutzen.  Es ist ja nicht einfach irgendeine obere Schranke, sondern die *kleinste* solche Schranke.  Diese Eigenschaft wird hier §0 genannt.",
  "[Hint cssupcl] §0 is a set that is bounded above, and on which §1 only takes values at most §2.\nNeed to show that f is also at most c at §3.\nUse new theorem §4. Formulate this separately with §5:\n§6":
@@ -414,6 +416,8 @@
  "[Hint bsjn] Try §0": "**Robo**: Jetzt kannst du diese mit §0 benutzen.",
  "[Hint bpwn] Explain §0 defined as §1. Try §2 | §3":
  "**Robo**: §0 ist per Definition §1. §2 würde dieses Lemma auch kennen, aber mach das hier mal direkt mit §3.",
+ "[Hint bde3c] This is just the definition.":
+ "**Robo**:  Ist das nicht einfach die Definition?",
  "[Hint bdad]\nNeed to show that §0 is bounded above.\nExpand §1 with §2 and new theorem §3.":
  "**Du**:  Hier sollen wir zeigen, dass die Menge §0 von oben beschränkt ist.\n\n**Robo**: Genau. Warte mal, was sagt er …  ah ja.  Probier mal, §1 mit §3 auszuschreiben.",
  "[Hint bbdshadeh]  If §0 is in the sun, but on lower elevation than §1, then c is an upper (i.e. eastward) bound on §2.":
