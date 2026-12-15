@@ -37,13 +37,13 @@ Now import your glossary: Click `View` `>` `Show Terminology Tab`.  In the tab, 
 Next, select `Translation` `>` `Pretranslate`, tick `Use AI and machine translation`, and choose `GPT (OpenAI)` as translation tool.  Tick `Use glossary`.  Click on `Edit Custom Instructions …` and add the following prompt:
 
 ```
-The strings are formatted in markdown, with §0, §1, §2, ... used as placeholders. Much of it is in dialogue form:
+The strings are formatted in markdown, with §0, §1, §2, ... used as placeholders for Lean and LaTeX snippets. Keep the placeholders as they are; you may use a placeholder several times or change their order, but do not add any new placeholders or snippets. Much of it is in dialogue form:
 
 **Speaker A**: What speaker A says.
 
 **Speaker B**:  What speaker B says.
 
-Please retain as much of the original formatting as possible!  In particular, please preserve line breaks between paragraphs, and also any line breaks immediately before or after placeholders.  Ellipses should be denoted by the unicode symbol ….
+Please retain as much of the original formatting as possible!  In particular, please preserve line breaks between paragraphs, and also any line breaks immediately before or after placeholders.  Put each sentence on a line of its own: end every sentence with a line break, and never break a line in the middle of a sentence.  Ellipses should be denoted by the unicode symbol ….
 
 The content of dialogues and other text is mathematical in nature.  The style should remain as fresh and informal as in the German original.
 ```
@@ -55,6 +55,10 @@ Decent models can also do all the above without Poedit.  Just ask it to create `
 
 In the entries in `.i18n/template/Game.pot`, lean snippets and latex snippets are replaced by
 placeholders §0, §1, §2, … The contents of these snippets are present in the `.pot` and `.po` files as comments of the form `#. §n: ...`.
+
+A translation may use each placeholder of its msgid as often as needed and in any order, but it cannot contain any other Lean or LaTeX snippets.
+
+Each sentence goes on a line of its own, with a line break (`\n`) right after it and none in the middle of a sentence; see [.i18n/README.md](../.i18n/README.md).
 
 ## 3. Review
 You now need to go over the translations in Poedit line by line.  This is the hard part!  There are about 24.000 words in total, and you need to go over all of them.  Of course, the task can be distributed among several people, but then the difficulty lies in achieving consistency.
