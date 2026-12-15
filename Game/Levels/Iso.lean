@@ -1,9 +1,9 @@
 import Game.Levels.Iso.L01_Bijective
 import Game.Levels.Iso.L02_Inverse
-import Game.Levels.Iso.L03_CurryEquiv
-import Game.Levels.Iso.L04_EquivalenceBijection
-import Game.Levels.Iso.L05_BijectionEquivalence
-import Game.Levels.Iso.L06_Equivalence
+-- import Game.Levels.Iso.L03_CurryEquiv            -- temporarily disabled during seminar as German strings are not ready
+-- import Game.Levels.Iso.L04_EquivalenceBijection  -- temporarily disabled during seminar as German strings are not ready
+-- import Game.Levels.Iso.L05_BijectionEquivalence  -- temporarily disabled during seminar as German strings are not ready
+-- import Game.Levels.Iso.L06_Equivalence           -- temporarily disabled during seminar as German strings are not ready
 
 
 World "Iso"

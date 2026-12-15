@@ -28,11 +28,11 @@ import Game.Levels.Piazza
 
 import Game.Levels.Espresso
 
-import Game.Levels.Cartan
+--import Game.Levels.Cartan   --temporarily enabled for seminar as German strings are not ready
 import Game.Levels.Aquarius
 import Game.Levels.Rigi
 import Game.Levels.Flux
-import Game.Levels.Cauchy
+-- import Game.Levels.Cauchy  --temporarily enabled for seminar as German strings are not ready
 
 -- *uncomment the following line to get the incomplete planets.*
 -- import Game.DevPlanets
@@ -60,10 +60,10 @@ Dependency Mono → Iso       -- because of `Injective`
 Dependency Vieta → Rigi    -- because of `function`
 
 Dependency Vieta → Aquarius -- because of `function`
-Dependency Vieta → Cartan   -- because of `function`
+-- Dependency Vieta → Cartan   -- because of `function`
 
-Dependency Flux → Cauchy  -- because of `HasDerivAt` / `hasDerivAt_iff_tendsto_slope`
-Dependency Cartan → Cauchy -- because of `eventually_lt_nhds` / `=ᶠ`
+-- Dependency Flux → Cauchy  -- because of `HasDerivAt` / `hasDerivAt_iff_tendsto_slope`
+-- Dependency Cartan → Cauchy -- because of `eventually_lt_nhds` / `=ᶠ`
 
 Dependency Robotswana → Ciao
 Dependency Cantor → Ciao
@@ -71,7 +71,7 @@ Dependency Samarkand → Ciao
 Dependency Iso → Ciao
 Dependency Euklid → Ciao
 Dependency Rigi → Ciao
-Dependency Cauchy → Ciao
+-- Dependency Cauchy → Ciao
 
 -- set_option lean4game.showDependencyReasons true
 
