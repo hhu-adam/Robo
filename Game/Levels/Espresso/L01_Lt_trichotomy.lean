@@ -33,5 +33,6 @@ obtain h | h | h := lt_trichotomy x y
 -/
 TheoremDoc lt_trichotomy as "lt_trichotomy" in "≤"
 NewTheorem lt_trichotomy
+NewHiddenTactic exact exact?
 
 Conclusion "Conclusion Espresso L01"
