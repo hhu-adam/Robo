@@ -5942,7 +5942,7 @@ msgstr "**司南**：就像我刚才说的，我觉得你可以直接从 §0 开
 #. §1: `matrix_eq_sum_single`
 #: Game/Levels/Robotswana/L05_EBasisDiagSum.lean:62
 msgid "Try §0 not §1"
-msgstr "**司南**：不，不是 §0，而是 §1。"
+msgstr "**司南**：不，不是 §1，而是 §0。"
 
 #: Game/Levels/Robotswana/L05_EBasisDiagSum.lean:65
 msgid "Explanation of equal sums"

@@ -5936,7 +5936,7 @@ msgstr "**Знайка**:  Как я и говорил, думаю, ты мож�
 #. §1: `matrix_eq_sum_single`
 #: Game/Levels/Robotswana/L05_EBasisDiagSum.lean:62
 msgid "Try §0 not §1"
-msgstr "**Знайка**:  Нет, не §0, а §1."
+msgstr "**Знайка**:  Нет, не §1, а §0."
 
 #: Game/Levels/Robotswana/L05_EBasisDiagSum.lean:65
 msgid "Explanation of equal sums"

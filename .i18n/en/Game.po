@@ -5805,7 +5805,7 @@ msgstr "**Scribble**: As I said, you could start by applying §0 to the identity
 #. §1: `matrix_eq_sum_single`
 #: Game/Levels/Robotswana/L05_EBasisDiagSum.lean:62
 msgid "Try §0 not §1"
-msgstr "**Scribble**:  No, not §0, but §1."
+msgstr "**Scribble**:  No, not §1, but §0."
 
 #: Game/Levels/Robotswana/L05_EBasisDiagSum.lean:65
 msgid "Explanation of equal sums"

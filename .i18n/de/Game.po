@@ -5922,7 +5922,7 @@ msgstr "**Robo**:  Wie gesagt, ich denke, du kannst gleich mit §0 anfangen, ang
 #. §1: `matrix_eq_sum_single`
 #: Game/Levels/Robotswana/L05_EBasisDiagSum.lean:62
 msgid "Try §0 not §1"
-msgstr "**Robo**:  Nein, nicht §0, sondern §1."
+msgstr "**Robo**:  Nein, nicht §1, sondern §0."
 
 #: Game/Levels/Robotswana/L05_EBasisDiagSum.lean:65
 msgid "Explanation of equal sums"

@@ -5936,7 +5936,7 @@ msgstr "**Glifo**: Como te decía, creo que puedes empezar directamente con §0,
 #. §1: `matrix_eq_sum_single`
 #: Game/Levels/Robotswana/L05_EBasisDiagSum.lean:62
 msgid "Try §0 not §1"
-msgstr "**Glifo**: No, §0 no, sino §1."
+msgstr "**Glifo**: No, §1 no, sino §0."
 
 #: Game/Levels/Robotswana/L05_EBasisDiagSum.lean:65
 msgid "Explanation of equal sums"
