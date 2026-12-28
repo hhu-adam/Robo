@@ -94,11 +94,8 @@
  "§0 (“and”) is the statement that both §1 and §2 are true.\n\n## §3 as a proof goal\n\nThe tactic §4 allows you to prove the two sub-statements §5 and §6 individually.\n\n## §7 as an assumption\n\nWith §8, you break down an assumption of the form §9\ninto its components §10 and §11.":
  "§0（“A 和 B”）表示：§1 和 §2 都为真。\n\n## §3 作为目标\n\n策略 §4 允许你把两个子命题 §5 和 §6 分开来证明。\n\n## §7 作为假设\n\n用 §8 你可以把一个形如 §9 的假设拆成它的组成部分 §10 和 §11。",
  "this should work": "**你**：好吧。应该能搞定……",
- "level completed! 🎉": "– 关卡完成！ –",
- "level completed with warnings… 🎭": "– 关卡完成！但不完全是按预想的方式 –",
  "intro Robotswana L07: Introduce new consideration for §0: do not consider §1 with i ≠ j":
  "就在树旁边，你又找到一张纸条，上面大大地划掉了 §0。\n\n**你**：大概是说：带 i ≠ j 的 §1 我们不关心。",
- "intermediate goal solved! 🎉": "– 中间目标证明完成！ –",
  "exploit the surjectivity of §0 somehow. It was already told\nwhich of mapping §1 the preimage has to be considered. One could define §2\nand then observe the preimage of §3.":
  "**康托尔**：你们当然得想办法利用 §0 的满射性。\n不过我刚才已经告诉过你们了：你们该去看哪个映射 §1 的原像……\n\n**司南** *（对你）*：嗯……你明白他在说什么吗？当然你现在可以定义一个映射：\n§2\n然后再去看这个映射 §3 的一个原像。\n但我现在有点迷糊。",
  "before using §0, use §1 to replace §2 by §3, because\n§4 does not know otherwise.":
@@ -155,6 +152,7 @@
  "[Hint bpwn] Explain §0 defined as §1. Try §2 | §3":
  "**司南**：按定义，§0 就是 §1。§2 也知道这个引理，不过这里你就直接用 §3 来做吧。",
  "[Game] Title": "司南",
+ "[Game] Prerequisites": "线性代数、微积分、集合论、逻辑",
  "[Game] Introduction":
  "# Game Over 还是 QED？\n\n你是否好奇，计算机辅助证明与纸笔数学相比，会是什么样的体验？\n那你来对地方了！\n在这个游戏里，你将学习如何使用证明助手 Lean 4 和证明库 mathlib。\n你会做的事情包括：用归纳法证明求和公式，\n证明一个映射是满射，当且仅当它有一个右逆，\n证明自然数序列的集合不可数，\n以及在方阵空间上的所有函数中刻画迹映射。\n\n界面做了一些简化，但如果你开启*编辑器模式*，使用体验\n几乎就和 VSCode 一样——这是 Lean 的标准 IDE。\n在手机或平板上，你最好保持默认的*打字机模式*，\n并关闭屏幕键盘的所有自动补全/自动纠错功能\n（比如在三星键盘里到“智能输入 > 文本识别”把它关掉）。\n\n点击总览里的第一颗星球*逻辑*，开始你的旅程。\n\n## 存档\n\n你的存档会作为*site data*保存在浏览器本地。\n如果你把这些清掉，就会丢失存档！\n很多浏览器会把*site data*和*cookies*一起删除。\n不过你也可以通过菜单下载存档并手动保存。\n\n## 游戏规则\n\n如果你想认真玩，建议选择*规则：标准*。\n如果你只是想随便看看，选*规则：休闲*\n  ——这样即使你还没通关前面的关卡，也能玩任何关卡。\n\n## 新消息\n\n`[2026-05-21]` 游戏里现在只允许使用 `mathlib` 中 `simp` 引理的一小部分子集。如果有些你以为已经解决的关卡现在突然显示为未解决，很可能是因为你之前用了某个 `simp` 的小捷径。\n\n`[2026-03-20]` Robo 现在也有英文版了！我们也[非常欢迎](https://github.com/hhu-adam/Robo/tree/main?tab=readme-ov-file#translations)更多翻译！\n\n背景信息和致谢可以在菜单里的*游戏信息*中找到。",
  "[Game] Info":
@@ -250,7 +248,7 @@
  "全称量词：\n如果 §0 是一个谓词，那么 §1 表示：命题 §2 对于 §4 中所有的 §3（更准确地说：\n对于所有类型为 §6 的 §5）都成立。\n\n## §7 作为证明目标\n\n要证明一个形如 §8 的命题，你先用 §9 取一个任意元素 §10。\n\n## §11 作为假设\n\n如果 §12 是一个假设而 §13 是一个具体元素，那么 §14 是 §15 的一种记法。\n你也可以用 §16 把“对所有可能的 §17 都成立”的给定假设，专门化成关于这个具体 §19 的假设 §18。",
  "Two subsets of a given set are equal if they have the same elements.\nIf the proof goal is\n§0\nfor two subsets of §1 (i.e., for §2),\nthen §3 converts the proof goal into the equivalence\n§4":
  "给定集合的两个子集相等，当且仅当它们拥有相同的元素。\n如果目标里有\n§0\n表示 §1 的两个子集（也就是 §2），那么 §3 会把目标变成下面这个等价：\n§4",
- "Two mappings with the same range and domain are equal if\nthey take the same values on all elements of the domain.\nA proof goal of the form\n§0\nfor mappings §1 is converted by §2\ninto the equation\n§3.":
+ "Two mappings with the same range and domain are equal if\nthey take the same values on all elements of the domain.\nA proof goal of the form\n§0\nfor mappings §1 is converted by §2\ninto the equation\n§3":
  "两个映射如果陪域和定义域相同，并且在定义域的所有元素上取到的值都一样，那它们就相等。\n一个形如\n§0\n的目标\n对于映射 §1\n可以用 §2 转化为等式\n§3\n。",
  "Try §0. §1 says that §2": "**司南**：这里也许可以用 §0？§1 的陈述是 §2。",
  "Try §0. Write brackets as §1":
@@ -306,7 +304,7 @@
  "Try §0 or again §1": "**司南**：这里你可以用 §0。或者*再次*用 §1……",
  "Try §0 on §1 with §2 to §3e§4rite\ngoal.":
  "**司南**：就像我刚才说的，我觉得你可以直接从 §0 开始，把它用在等号右边的单位矩阵 §1 上。也就是说，你可以用等式 §2 来重写目标，也就是 §3§4。",
- "Try §0 not §1": "**司南**：不，不是 §0，而是 §1。",
+ "Try §0 not §1": "**司南**：不，不是 §1，而是 §0。",
  "Try §0 in form of §1":
  "**你**：然后……\n\n**本尼迪克特**：……你应该先准备一个合适的中间结果。\n\n**司南**：对！再试试 §0 吧。更准确地说：§1！",
  "Try §0 from the other side or §1 beforehand":
@@ -395,7 +393,7 @@
  "策略 §0 引入一个临时定义，比如 §1。\n\n一旦你用 §2 定义了一个 §3，之后就可以用 §4 把这个定义展开来用。",
  "The §0 tactic closes the proof if one of the assumptions corresponds exactly to the proof target.":
  "策略 §0 会在某个假设恰好就是目标时结束证明。",
- "The §0 tactic breaks down an assumption into its individual parts.\n\n| before       | tactic                 | after                                   |\n|:------------------ |:--------------------- - |:------------------------------------------ |\n| §1        | §2 | §3 and §4                      |\n| §5        | §6 | §7 and §8              |\n| §9   | §10      | §11                                    |\n| §12 | §13  | §14 and §15                     |\n| §16        | §17   | a target with §18, a target with §19 |\n\nType the brackets in the first four examples as §20 or §21.\nHere, §22 is the *anonymous constructor*.\nYou can think of it as similar to the tuple notation in\n“an abelian group is a tuple §23 such that ...”.":
+ "The §0 tactic breaks down an assumption into its individual parts.\n\n| before       | tactic                 | after                                   |\n|:------------------ |:----------------------- |:------------------------------------------ |\n| §1        | §2 | §3 and §4                      |\n| §5        | §6 | §7 and §8              |\n| §9   | §10      | §11                                    |\n| §12 | §13  | §14 and §15                     |\n| §16        | §17   | a target with §18, a target with §19 |\n\nType the brackets in the first four examples as §20 or §21.\nHere, §22 is the *anonymous constructor*.\nYou can think of it as similar to the tuple notation in\n“an abelian group is a tuple §23 such that ...”.":
  "策略 §0 会把一个假设拆成它的各个部分。\n\n| 之前               | 策略                   | 之后                                        |\n|:------------------ |:---------------------- |:------------------------------------------ |\n| §1                 | §2                     | §3 和 §4                                  |\n| §5                 | §6                     | §7 和 §8                                  |\n| §9                 | §10                    | §11                                        |\n| §12                | §13                    | §14 和 §15                                |\n| §16                | §17                    | 一个目标是 §18，另一个目标是 §19         |\n\n前四个例子里的括号你要输入成 §20 或者 §21。\n这里的 §22 是*匿名构造子*。\n你可以把它大致想成元组记号，比如“一个阿贝尔群是一个元组 §23，使得 …”。",
  "The §0 tactic breaks down a proof goal into its constituent parts:\n\n| before | after                |\n|:------------ |:----------------------- |\n| §1    | §2 and §3         |\n| §4    | §5 and §6 |\n\n## Friends and relatives\n\n* You can break down an *assumption* into its components using §7.\n* If you want to prove §8, you have to choose one side using §9 or §10.":
  "策略 §0 会把一个目标拆成它的组成部分：\n\n| 之前         | 之后                    |\n|:------------ |:----------------------- |\n| §1           | §2 和 §3               |\n| §4           | §5 和 §6               |\n\n## 相关策略\n\n* 一个*假设*你可以用 §7 把它拆成各个部分。\n* 想证明 §8 的话，你得用 §9 或者 §10 先选一边。",
@@ -852,7 +850,7 @@
  "**司南**：如果你构造出来的 §0 是正确的，就可以用 §1 把它用上，剩下的不等式证明应该很简单。",
  "If §0 alone does not work, try giving §1\nthe definition of §2. Try §3":
  "**司南**：如果 §0 在这里不管用，你可能得把 §2 的定义也一起交给 §1。也就是 §3。",
- "If you have given an equation §0 or an equivalence §1 as an assumption or lemma,\nyou can use §2 to replace all occurrences of §3 in the proof target with §4.\n\n## Variants\n\n* §5 applies §6 backwards, i.e., replaces all §7 with §8.\n* §9 applies §10, §11, and (backwards) §12.\n* §13 performs the replacements in the assumption §14, not in the proof target\n* §15: If §16 has arguments, e.g., §17 in\n§18\n   or in\n§19\n   §20 searches the proof target from left to right for a matching expression,\n   and then replaces *all* occurrences of *the first* expression that the tactic finds.\n   With §21, you can replace all occurrences of the §22th expression instead.\n\n  | before    | tactic       | after        |\n  |:----------------- |:------------- - |:----------------- |\n  | §23 | §24       | §25 |\n  |                   | §26 | §27 |":
+ "If you have given an equation §0 or an equivalence §1 as an assumption or lemma,\nyou can use §2 to replace all occurrences of §3 in the proof target with §4.\n\n## Variants\n\n* §5 applies §6 backwards, i.e., replaces all §7 with §8.\n* §9 applies §10, §11, and (backwards) §12.\n* §13 performs the replacements in the assumption §14, not in the proof target\n* §15: If §16 has arguments, e.g., §17 in\n§18\n   or in\n§19\n   §20 searches the proof target from left to right for a matching expression,\n   and then replaces *all* occurrences of *the first* expression that the tactic finds.\n   With §21, you can replace all occurrences of the §22th expression instead.\n\n  | before    | tactic       | after        |\n  |:----------------- |:--------------- |:----------------- |\n  | §23 | §24       | §25 |\n  |                   | §26 | §27 |":
  "如果你有一个等式 §0 或一个等价 §1 作为假设或引理，那么你可以用 §2 把目标里所有出现的 §3 替换成 §4。\n\n## 变体\n\n* §5 反向应用 §6，也就是把所有 §7 替换成 §8。\n* §9 应用 §10、§11 以及（反向的）§12。\n* §13 在假设 §14 里做替换，而不是在目标里。\n* §15：\n如果 §16 带参数，比如在\n§18\n或在\n§19\n里的 §17，\n那么 §20 会在目标里从左到右找一个匹配的表达式，然后把策略找到的*第一个*表达式的*所有*出现都替换掉。\n你也可以用 §21 来改为替换第 §22 个表达式的所有出现。\n\n| 之前              | 策略           | 之后              |\n|:----------------- |:-------------- |:----------------- |\n| §23               | §24            | §25               |\n|                   | §26            | §27               |\n ",
  "If unsure start with §0": "**司南**：要是你完全不知道怎么继续，最好先从 §0 开始。",
  "If to assumptions contradict each other use §0":

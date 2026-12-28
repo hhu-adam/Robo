@@ -4,7 +4,7 @@
  "§0 was tried but simply §1 works as well. §2 was applied to goal §3 and now\n§4 has to be proven.":
  "**Robo**: Ich sagte §0. Aber einfach nur §1 funktioniert offenbar auch.\n  Jetzt hast du sozusagen §2 auf das Beweisziel §3 angewendet, und musst nur noch §4 beweisen.",
  "§0 was replaced by §1. It is probably necessary to rewrite the second\nappearnace of §2 in the goal. Try §3":
- "**Robo**:  Jetzt hast du im wesentlichen beide Vorkommen von §0 durch §1 ersetzt.\n  Damit drehst du dich im Kreis.  \n  Wahrscheinlich willst du nur das zweite Vorkommen von §0 im Beweisziel umschreiben.  \n  Das machst du mit §3.",
+ "**Robo**:  Jetzt hast du im wesentlichen beide Vorkommen von §0 durch §1 ersetzt.\nDamit drehst du dich im Kreis.\nWahrscheinlich willst du nur das zweite Vorkommen von §0 im Beweisziel umschreiben.\nDas machst du mit §3.",
  "§0 us nonsensical. You want to use the product of\nall those numbers. Write the product sign as §1":
  "**Du**:  Und die nächste Zeile?\n\n§0\n\nIst die auch noch sinnvoll?\n\n**Robo**:  Nein, die ist wieder hochgradiger Schwachsinn. Wie gesagt, du willst jetzt sicherlich das Produkt aller dieser Zahlen benutzen. Das Produktzeichen schreibst du als §1.",
  "§0 stroy":
@@ -97,12 +97,8 @@
  "§0 (“and”) is the statement that both §1 and §2 are true.\n\n## §3 as a proof goal\n\nThe tactic §4 allows you to prove the two sub-statements §5 and §6 individually.\n\n## §7 as an assumption\n\nWith §8, you break down an assumption of the form §9\ninto its components §10 and §11.":
  "§0 („A und B“) ist die Aussage, dass sowohl §1 als auch §2 wahr ist.\n\n## §3 als Beweisziel\n\nDie Taktik §4 erlaubt dir, die beiden Teilaussagen §5 und §6 einzeln zu beweisen.\n\n## §7 als Annahme\n\nMit §8 zerlegst du eine Annahme der Form §9 in ihre Bestandteile §10 und §11.",
  "this should work": "**Du**: Naja. Das wird schon klappen … ",
- "level completed! 🎉": "– Aufgabe gelöst! –",
- "level completed with warnings… 🎭":
- "– Aufgabe gelöst!  Aber nicht ganz so wie gedacht. –",
  "intro Robotswana L07: Introduce new consideration for §0: do not consider §1 with i ≠ j":
  "Gleich neben dem Baum findest du noch eine Notiz, in der groß §0 durchgestrichen ist.\n\n**Du**: Soll wohl heißen: §1 mit i ≠ j interessieren uns nicht.",
- "intermediate goal solved! 🎉": "– Zwischenziel erreicht! –",
  "exploit the surjectivity of §0 somehow. It was already told\nwhich of mapping §1 the preimage has to be considered. One could define §2\nand then observe the preimage of §3.":
  "**Cantor**: Ihr müsst natürlich irgendwie die Surjektivität von §0 ausnutzen.\nAber ich hatte euch ja eben schon verraten, von welcher Abbildung §1 ihr ein Urbild betrachten müsst …\n\n**Robo** *(zu dir)*: Mmm … verstehst du, was er meint? Natürlich könntest du jetzt eine Abbildung definieren mit\n§2\nund dann von dieser Abbildung §3 ein Urbild betrachten.\nAber ich bin gerade etwas verloren.",
  "before using §0, use §1 to replace §2 by §3, because\n§4 does not know otherwise.":
@@ -182,6 +178,7 @@
  "[Hint bpwn] Explain §0 defined as §1. Try §2 | §3":
  "**Robo**: §0 ist per Definition §1. §2 würde dieses Lemma auch kennen, aber mach das hier mal direkt mit §3.",
  "[Game] Title": "Robo",
+ "[Game] Prerequisites": "Lineare Algebra, Analysis, Mengenlehre, Logik",
  "[Game] Introduction":
  "# Game Over oder QED?\n\nBist du neugierig, wie sich computer-unterstützte Beweisführung mit „echter“ Mathematik anfühlt?\nDann bist du hier genau richtig!\nIn diesem Spiel lernst du, mit dem Beweisassistenten Lean 4 und der Beweisbibliothek mathlib zu arbeiten.\nDu wirst unter anderem per Induktion Summenformeln beweisen,\nnachweisen, dass eine Abbildung genau dann surjektiv ist, wenn sie ein Rechtsinverses besitzt,\nzeigen, dass es überabzählbar viele Folgen natürlicher Zahlen gibt,\nund die Spur als Abbildung auf dem Raum der quadratischen Matrizen charakterisieren.\n\nDas Interface ist etwas vereinfacht, aber wenn du den *Editor-Modus* aktivierst, fühlt es sich\nfast genauso an wie in VSCode, der Standard-IDE für Lean.\nAuf einem Smartphone oder Tablet bleibst du besser im voreingestellten *Schreibmaschinen-Modus*,\nund schaltest alle autocompletion/correction-Features deiner Bildschirmtastatur aus\n(z.B. unter „intelligentes Tippen > Texterkennung“ auf Samsung-Tastatur).\n\nKlicke auf den ersten Planeten *Logo* in der Übersicht, um deine Reise zu starten.\n\n## Spielstand\n\nDein Spielstand wird lokal in deinem Browser als *site data* gespeichert.\nSolltest du diese löschen, verlierst du deinen Spielstand!\nViele Browser löschen *site data* und *cookies* zusammen.\nDu kannst den Spielstand aber auch über das Menü herunterladen und manuell speichern.\n\n## Spielregeln\n\nWenn du ernsthaft spielen möchtest, solltest du *Rules: regular* wählen.\nWenn du dich nur ein bisschen umsehen möchtest, wähle *Rules: relaxed*\n  – dann kannst du jedes Level spielen, auch wenn du vorhergehende Levels noch nicht gelöst hast.\n\n## Neuigkeiten\n\n`[2026-05-21]` Im Spiel ist jetzt nur noch eine kleine Teilmenge der `simp`-Lemmas aus `mathlib` zugelassen.  Wenn ein Level, das bis gestern noch als gelöst angezeigt wurde, jetzt auf einmal als ungelöst erscheint, liegt es wahrscheinlich daran, dass du eine `simp`le Abkürzung genommen hattest.\n\n`[2026-03-20]` Robo gibts jetzt auch auf Englisch! Über weitere Übersetzungen würden wir uns [sehr freuen](https://github.com/hhu-adam/Robo/tree/main?tab=readme-ov-file#translations)!\n\nHintergrundinformationen und Credits findest du im Menü unter *Game Info*.",
  "[Game] Info":
@@ -264,7 +261,7 @@
  "Use §0 to actually extract the factot":
  "**Robo**:  Und jetzt verwendest du §0, und den Faktor tatsächlich herauszuziehen.",
  "Use §0 by writing §1 as §2. Remind §3":
- "**Robo**: Wie könnten wir denn hier §0 verwenden?\n\n**Du**: Wie wär’s, wenn wir diesmal §1 als Produkt §2 schreiben?\n\n**Robo**:  Wieso gerade so?\n\n**Du**: Wenn ich in diesem Produkt die Faktoren vertausche, erhalte ich Null!  \n  Hatten wir doch auch schon, §3 oder so etwas.\n    ",
+ "**Robo**: Wie könnten wir denn hier §0 verwenden?\n\n**Du**: Wie wär’s, wenn wir diesmal §1 als Produkt §2 schreiben?\n\n**Robo**:  Wieso gerade so?\n\n**Du**: Wenn ich in diesem Produkt die Faktoren vertausche, erhalte ich Null!\nHatten wir doch auch schon, §3 oder so etwas.",
  "Use §0 as its already proven":
  "**Robo**:  Denk daran, dass wir schon §0 bewiesen hatten.",
  "Use §0 as goal is in assumptions":
@@ -295,7 +292,7 @@
  "Universeller Quantor:\nIst §0 ein Prädikat, so ist §1 die Aussage, dass die Aussage §2 für alle §3 in §4 (genauer:\nfür alle §5 vom Typ §6) wahr sei.\n\n## §7 als Beweisziel\n\nUm eine Aussage der Form §8 zu beweisen, wählst du mit §9 zunächst ein beliebiges Element §10.\n\n## §11 als Annahme\n\nIst §12 eine Annahme und §13 ein konkretes Element, so ist §14 eine Notation für §15.\nDu kannst auch mit §16 die gegebene Annahme über alle möglichen §17 zu einer Annahme §18 über dieses konkrete §19 einschränken.",
  "Two subsets of a given set are equal if they have the same elements.\nIf the proof goal is\n§0\nfor two subsets of §1 (i.e., for §2),\nthen §3 converts the proof goal into the equivalence\n§4":
  "Zwei Teilmengen einer gegebenen Menge sind gleich, wenn sie dieselben Elemente besitzen.\nSteht im Beweisziel\n§0\nfür zwei Teilmengen von §1 (also für §2), so überführt §3 das Beweisziel in die Äquivalenz\n§4",
- "Two mappings with the same range and domain are equal if\nthey take the same values on all elements of the domain.\nA proof goal of the form\n§0\nfor mappings §1 is converted by §2\ninto the equation\n§3.":
+ "Two mappings with the same range and domain are equal if\nthey take the same values on all elements of the domain.\nA proof goal of the form\n§0\nfor mappings §1 is converted by §2\ninto the equation\n§3":
  "Zwei Abbildungen mit demselben Werte- und Definitionsbereich sind gleich, wenn sie auf allen Elementen des Definitionsbereichs dieselben Werte annehmen.\nEin Beweisziel der Form\n§0\nfür Abbildungen §1 wird durch §2 in die Gleichung\n§3\nüberführt.",
  "Try §0. §1 says that §2":
  "**Robo**: Hilft dir vielleicht §0 weiter? Die Aussage von §1 ist §2.",
@@ -369,7 +366,7 @@
  "**Robo**: Hier könntest du §0 verwenden.  Oder *wieder* §1 …",
  "Try §0 on §1 with §2 to §3e§4rite\ngoal.":
  "**Robo**:  Wie gesagt, ich denke, du kannst gleich mit §0 anfangen, angewendet auf die Einheitsmatrix §1 rechts vom Gleichheitszeichen. Du willst also mit der Gleichung §2 das Beweisziel §3e§4riten.",
- "Try §0 not §1": "**Robo**:  Nein, nicht §0, sondern §1.",
+ "Try §0 not §1": "**Robo**:  Nein, nicht §1, sondern §0.",
  "Try §0 in form of §1":
  "**Du**: Und jetzt …\n\n**Benedictus**: … solltest du dir ein passendes Zwischenresultat zurechtlegen.\n\n**Robo**: Ja! Probier mal wieder §0.  Genauer: §1!",
  "Try §0 from the other side or §1 beforehand":
@@ -481,7 +478,7 @@
  "Die Taktik §0 führt eine temporäre Definition ein, zum Beispiel §1.\n\nHast du erst einmal mit §2 ein §3 definiert, kannst du die Definition später mit §4 einsetzen.",
  "The §0 tactic closes the proof if one of the assumptions corresponds exactly to the proof target.":
  "Die Taktik §0 schließt den Beweis, wenn eine der Annahmen genau dem Beweisziel entspricht.",
- "The §0 tactic breaks down an assumption into its individual parts.\n\n| before       | tactic                 | after                                   |\n|:------------------ |:--------------------- - |:------------------------------------------ |\n| §1        | §2 | §3 and §4                      |\n| §5        | §6 | §7 and §8              |\n| §9   | §10      | §11                                    |\n| §12 | §13  | §14 and §15                     |\n| §16        | §17   | a target with §18, a target with §19 |\n\nType the brackets in the first four examples as §20 or §21.\nHere, §22 is the *anonymous constructor*.\nYou can think of it as similar to the tuple notation in\n“an abelian group is a tuple §23 such that ...”.":
+ "The §0 tactic breaks down an assumption into its individual parts.\n\n| before       | tactic                 | after                                   |\n|:------------------ |:----------------------- |:------------------------------------------ |\n| §1        | §2 | §3 and §4                      |\n| §5        | §6 | §7 and §8              |\n| §9   | §10      | §11                                    |\n| §12 | §13  | §14 and §15                     |\n| §16        | §17   | a target with §18, a target with §19 |\n\nType the brackets in the first four examples as §20 or §21.\nHere, §22 is the *anonymous constructor*.\nYou can think of it as similar to the tuple notation in\n“an abelian group is a tuple §23 such that ...”.":
  "Die Taktik §0 teilt eine Annahme in ihre Einzelteile auf.\n\n| vorher             | Taktik                 | nachher                                    |\n|:------------------ |:---------------------- |:------------------------------------------ |\n| §1                 | §2                     | §3 und §4                                  |\n| §5                 | §6                     | §7 und §8                                  |\n| §9                 | §10                    | §11                                        |\n| §12                | §13                    | §14 und §15                                |\n| §16                | §17                    | ein Ziel mit §18, ein Ziel mit §19         |\n\nDie Klammern in den ersten vier Beispielen tippst du als §20 bzw. §21.\nHier ist §22 der *anonyme Konstruktor*.\nDu kannst ihn dir ungefähr so vorstellen wie die Tupel-Notation in „eine abelsche Gruppe ist ein Tupel §23 derart, dass …“.",
  "The §0 tactic breaks down a proof goal into its constituent parts:\n\n| before | after                |\n|:------------ |:----------------------- |\n| §1    | §2 and §3         |\n| §4    | §5 and §6 |\n\n## Friends and relatives\n\n* You can break down an *assumption* into its components using §7.\n* If you want to prove §8, you have to choose one side using §9 or §10.":
  "Die Taktik §0 teilt ein Beweisziel in seine Bestandteile auf:\n\n| vorher       | nachher                 |\n|:------------ |:----------------------- |\n| §1           | §2 und §3               |\n| §4           | §5 und §6               |\n\n## Freunde und Verwandte\n\n* Eine *Annahme* zerlegst du mit §7 in ihre Bestandteile.\n* Möchtest du §8 beweisen, musst du dich mit §9 bzw. §10 für eine Seite entscheiden.",
@@ -692,7 +689,7 @@
  "Only two of three §0 are rewritten. §1 only rewrites only first found occurance i.e. §2.\nAs §3 is considered to be something 'different' the lemma has to be applied again":
  "**Du**: Häh, wieso hat das jetzt 2 von 3 der §0 umgeschrieben?\n\n**Robo**: §1 schreibt nur das erste um, das es findet, also §2. Aber weil dieses mehrmals vorkommt, werden die alle ersetzt …\n\n**Du**: Ah, und §3 ist etwas anderes, also brauche ich das Lemma nochmals.",
  "One option: §0.\nBut in any case, will need §1\n(or §2) at some point,\nso might as well start with it\nand obtain tautology §3.":
- "**Du**: Und jetzt §0?\n\n**Robo**: Ja, das würde zum Ziel führen.\nAber so oder so musst du früher oder später vermutlich §1 (oder §2) benutzen.  \nDu kannst genauso gut damit anfangen, und dann erhältst du mit §3 eine Tautologie.",
+ "**Du**: Und jetzt §0?\n\n**Robo**: Ja, das würde zum Ziel führen.\nAber so oder so musst du früher oder später vermutlich §1 (oder §2) benutzen.\nDu kannst genauso gut damit anfangen, und dann erhältst du mit §3 eine Tautologie.",
  "One could choose left inverse on the previous proven statement §0 by using §1.\nAs proven statement has no name formulate statement again with §2 and prove it again.":
  "**Du**:  Ich sehe gerade nicht, wie ich ein Linksinverses konkret konstruieren kann.\n\n**Robo**:  Erinner dich an die Aussage, die wir eben gerade gezeigt hatten: §0 Wenn du die hier hättest, könntest du vermutlich mit §1 das gesuchte Linksinverse wählen. Nur hat diese Aussage dummerweise keinen Namen. Vielleicht formulierst du sie noch einmal mit §2 selbst aus, und beweist sie auch noch einmal.",
  "Often to prove §0, §1 can be proven as well. Here this is called §2.":
@@ -1021,7 +1018,7 @@
  "**Robo**: Wenn du §0 richtig definiert hast, kannst du dieses mit §1 einsetzen, und die resultierende Ungleichung sollte einfach sein.",
  "If §0 alone does not work, try giving §1\nthe definition of §2. Try §3":
  "**Robo**: Wenn §0 hier nicht funktioniert, musst du §1 vielleicht die Definition von §2 mit auf den Weg geben.  Also §3.",
- "If you have given an equation §0 or an equivalence §1 as an assumption or lemma,\nyou can use §2 to replace all occurrences of §3 in the proof target with §4.\n\n## Variants\n\n* §5 applies §6 backwards, i.e., replaces all §7 with §8.\n* §9 applies §10, §11, and (backwards) §12.\n* §13 performs the replacements in the assumption §14, not in the proof target\n* §15: If §16 has arguments, e.g., §17 in\n§18\n   or in\n§19\n   §20 searches the proof target from left to right for a matching expression,\n   and then replaces *all* occurrences of *the first* expression that the tactic finds.\n   With §21, you can replace all occurrences of the §22th expression instead.\n\n  | before    | tactic       | after        |\n  |:----------------- |:------------- - |:----------------- |\n  | §23 | §24       | §25 |\n  |                   | §26 | §27 |":
+ "If you have given an equation §0 or an equivalence §1 as an assumption or lemma,\nyou can use §2 to replace all occurrences of §3 in the proof target with §4.\n\n## Variants\n\n* §5 applies §6 backwards, i.e., replaces all §7 with §8.\n* §9 applies §10, §11, and (backwards) §12.\n* §13 performs the replacements in the assumption §14, not in the proof target\n* §15: If §16 has arguments, e.g., §17 in\n§18\n   or in\n§19\n   §20 searches the proof target from left to right for a matching expression,\n   and then replaces *all* occurrences of *the first* expression that the tactic finds.\n   With §21, you can replace all occurrences of the §22th expression instead.\n\n  | before    | tactic       | after        |\n  |:----------------- |:--------------- |:----------------- |\n  | §23 | §24       | §25 |\n  |                   | §26 | §27 |":
  "Hast du eine Gleichung §0 oder eine Äquivalenz §1 als Annahme oder als Lemma gegeben, so kannst du mit §2 alle Vorkommen von §3 im Beweisziel durch §4 ersetzen.\n\n## Varianten\n\n* §5 wendet §6 rückwärts an, ersetzt also alle §7 durch §8.\n* §9 wendet §10, §11 und (rückwärts) §12 an.\n* §13 führt die Ersetzungen in der Annahme §14 durch, nicht im Beweisziel\n* §15:\nBesitzt §16 Argumente, z.B. §17 in\n§18\noder in\n§19\nso sucht §20 im Beweisziel von links nach rechts nach einem passenden Ausdruck, und ersetzt dann *alle* Vorkommen *des ersten* Ausdrucks, den die Taktik findet.\nMit §21 kannst du stattdessen alle Vorkommen des §22-ten Ausdrucks ersetzen.\n\n| vorher            | Taktik         | nachher           |\n|:----------------- |:-------------- |:----------------- |\n| §23               | §24            | §25               |\n|                   | §26            | §27               |\n ",
  "If unsure start with §0":
  "**Robo**: Wenn du gar nicht weiter weißt, fang am besten mal mit §0 an.",
@@ -1308,7 +1305,7 @@
  "Diesmal habt ihr die Formalosophinnen offenbar beeindruckt.\nSie nicken anerkennend.\n\nDann geht das Getuschel wieder los.",
  "Conclusion Quantus L04": "Applaus!",
  "Conclusion Quantus L03: Explain that §0 can show True/False for §1, if\n§2 possesses an algorithm for making this decision":
- "**Du**: Was kann §0 denn noch alles?\n\n**Robo**: Die Taktik §0 kennt eine Reihe von ausführbaren Algorithmen, mit denen sich entscheiden lässt, ob gewisse Aussagen wahr oder falsch sind.  \nBei §1 kannst du dir den Algorithmus wahrscheinlich denken.  \nUns werden bestimmt noch andere Beispiele über den Weg laufen.",
+ "**Du**: Was kann §0 denn noch alles?\n\n**Robo**: Die Taktik §0 kennt eine Reihe von ausführbaren Algorithmen, mit denen sich entscheiden lässt, ob gewisse Aussagen wahr oder falsch sind.\nBei §1 kannst du dir den Algorithmus wahrscheinlich denken.\nUns werden bestimmt noch andere Beispiele über den Weg laufen.",
  "Conclusion Quantus L02":
  "Ihr erhaltet einen bescheidenen Applaus.\nDie Formalosophinnen tuscheln untereinander.",
  "Conclusion Quantus L01": "Ihr dreht das Blatt um.",

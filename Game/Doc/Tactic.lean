@@ -368,7 +368,7 @@ TacticDoc push
 The `obtain` tactic breaks down an assumption into its individual parts.
 
 | before       | tactic                 | after                                   |
-|:------------------ |:--------------------- - |:------------------------------------------ |
+|:------------------ |:----------------------- |:------------------------------------------ |
 | `h : A ∧ B`        | `obtain ⟨h₁, h₂⟩ := h` | `h₁ : A` and `h₂ : B`                      |
 | `h : A ↔ B`        | `obtain ⟨h₁, h₂⟩ := h` | `h₁ : A → B` and `h₂ : B → A`              |
 | `h : Nonempty X`   | `obtain ⟨x⟩ := h`      | `x : X`                                    |
@@ -456,7 +456,7 @@ you can use `rw [h]` to replace all occurrences of `X` in the proof target with 
    With `nth_rw k [h]`, you can replace all occurrences of the `k`th expression instead.
 
   | before    | tactic       | after        |
-  |:----------------- |:------------- - |:----------------- |
+  |:----------------- |:--------------- |:----------------- |
   | `2*a + 2*b > 2*a` | `rw [h]`       | `f a + 2*b > f a` |
   |                   | `nth_rw 2 [h]` | `2*a + f b > 2*a` |
 -/
