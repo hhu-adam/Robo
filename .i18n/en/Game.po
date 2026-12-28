@@ -5410,7 +5410,7 @@ msgstr ""
 "\n"
 "**Scribble** *(to you)*: Mmm… do you understand what he means? Of course, you could now define a map with \n"
 "§2\n"
-"and then consider a preimage §3 of this map. But I'm a little lost right now."
+"and then consider a preimage of this map §3. But I'm a little lost right now."
 
 #. §0: `A → Set A`
 #. §1: `Set A`

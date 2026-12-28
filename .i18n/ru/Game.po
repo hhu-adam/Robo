@@ -5523,6 +5523,7 @@ msgstr ""
 #. §2: ``` let c : «{A}» → «{Y}» := fun a ↦ _ ```
 #. §3: `c`
 #: Game/Levels/Cantor/L09_CantorDiag.lean:68
+#, fuzzy
 msgid ""
 "exploit the surjectivity of §0 somehow. It was already told\n"
 "which of mapping §1 the preimage has to be considered. One could define §2\n"
@@ -5533,7 +5534,7 @@ msgstr ""
 "\n"
 "**Знайка** *(тебе)*: Ммм … ты понимаешь, что он имеет в виду? Конечно, ты мог бы сейчас определить отображение\n"
 "§2\n"
-"и потом рассмотреть для этого отображения прообраз §3.\n"
+"и потом рассмотреть прообраз этого отображения §3.\n"
 "Но сейчас я как-то потерялся."
 
 #. §0: `A → Set A`
