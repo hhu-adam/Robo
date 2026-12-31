@@ -4946,8 +4946,8 @@ msgstr ""
 
 #. §0: `simp`
 #. §1: `simp`
-#. §2: `all_primes`
-#. §3: `simp [all_primes]`
+#. §2: `«{all_primes}»`
+#. §3: `simp [«{all_primes}»]`
 #: Game/Levels/Euklid/L03_Finite_toFinset__prod_insert2.lean:86
 msgid "If §0 alone does not work, try giving §1\n"
 "the definition of §2. Try §3"

@@ -84,7 +84,7 @@ Statement (hf : Set.Finite { p : ℕ | Prime p}) : ∃ (a : ℕ), a > 0 ∧ ∀ 
         "
       -/
       Hint (hidden := true) "If `simp` alone does not work, try giving `simp`
-      the definition of `all_primes`. Try `simp [all_primes]`"
+      the definition of `{all_primes}`. Try `simp [{all_primes}]`"
       simp [all_primes]
       assumption
     rw [← insert_erase hp']
