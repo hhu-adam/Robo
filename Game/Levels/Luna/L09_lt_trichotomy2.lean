@@ -13,7 +13,7 @@ Introduction "
 Introduction "Intro Luna L09"
 
 open Finset
-Statement (a c : ℝ) (h : a ≠ c): ∃ b : ℝ, a < b ∧ b < c ∨ c < b ∧ b < a := by
+Statement (a c : ℝ) (h_ne : a ≠ c): ∃ b : ℝ, a < b ∧ b < c ∨ c < b ∧ b < a := by
   /-
   Hint "**Du**:
   Nun, es ist schon ziemlich klar, welches `b` man hier verwenden könnte.
