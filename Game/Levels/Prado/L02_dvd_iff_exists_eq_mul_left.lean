@@ -69,11 +69,10 @@ Statement {a b c : ℕ} (h : a ∣ b) (g : a ∣ c) : a ∣ b + c := by
   ring
 
 /--
-`a ∣ b` bedeutet `∃ k, b = a * k`.
+`a ∣ b` means `∃ k, b = a * k`.
 
-**Warnung**: Die Symbole `∣` (`\\dvd`) und `|` (ASCII vertikaler Strich) sind zwei unterschiedliche
-Zeichen! Das erste wird ausschließlich für „teilt“ verwendet, das andere kommt zum Beispiel in der
-Syntax `obtain h₁ | h₂ := h` vor.
+**Warning**: The symbols `∣` (`\dvd` or `\|`) and `|` (ASCII vertical bar) are two different characters!
+The first is only used for “divides”, the other is used, for example, in the syntax `obtain h₁ | h₂ := h`.
 -/
 DefinitionDoc Dvd.dvd as "· ∣ ·"
 

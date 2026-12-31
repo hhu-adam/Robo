@@ -14,6 +14,8 @@
  "§0 might help here": "**司南**：也许现在 §0 能帮上忙？",
  "§0 means, that §1 has a right inverse.\n\n§2 means, that §3 has left inverse.":
  "§0 表示 §1 有一个右逆。\n\n§2 表示 §3 有一个左逆。",
+ "§0 means §1.\n\n**Warning**: The symbols §2 (§3 or §4) and §5 (ASCII vertical bar) are two different characters!\nThe first is only used for “divides”, the other is used, for example, in the syntax §6.":
+ "§0 表示 §1。\n\n**警告**：符号 §2（§3 或 §4）和 §5（ASCII 竖线）是两个不同的字符！\n第一个只用于表示“整除”，另一个比如会出现在语法 §6 里。",
  "§0 means §1, or more exactly:\n§2, as can be seen with §3.":
  "§0 的意思是 §1，或者更准确地说：§2，你用 §3 很容易就能展开。",
  "§0 means that §1, §2 and §3 are subsets of §4. Therefore, §5\ncan be interpreted as 'subset'. Use §6 to replace a set equation §7 with §8":
@@ -84,8 +86,6 @@
  "§0 here means that §1 belongs to the finite subsets of ℕ.\nLeft it states §2 without §3 and on the right it also says §4 without §5":
  "**你**：那这里的 §0 到底是什么意思？\n\n**司南**：这表示 §1 是 ℕ 的*有限*子集。不过对这个问题其实没区别。左边是没有 §3 的 §2，右边也是没有 §5 的 §4。",
  "§0 can used always": "**司南**：§0 总是可以试试看。",
- "§0 bedeutet §1.\n\n**Warnung**: Die Symbole §2 (§3) und §4 (ASCII vertikaler Strich) sind zwei unterschiedliche\nZeichen! Das erste wird ausschließlich für „teilt“ verwendet, das andere kommt zum Beispiel in der\nSyntax §5 vor.":
- "§0 表示 §1。\n\n**警告**：符号 §2（§3）和 §4（ASCII 竖线）是两个不同的字符！第一个只用于表示“整除”，另一个比如会出现在语法 §5 里。",
  "§0 and §1 alone don't help here. §2 will need some help. Try to untangle\nthe implications via §3":
  "**你**（*对司南*）：这里我用 §0 和 §1 都推不下去。\n\n**司南**：我觉得你只要稍微帮 §2 一把就行。要不按老办法，用 §3 处理掉这两个蕴涵先。",
  "§0 Use linearity": "**你**（*心里想*）：现在用线性性……千万别想水……巴比伦那的水可真不少……我刚才做到哪儿了？",
@@ -168,13 +168,13 @@
  "[Doc.Theorem] StrictMono.injective": "每个严格单调的映射（在合适的定义域和值域之间）都是单射。",
  "[Doc.Theorem] StrictMono.add\nif §0 and §1 strictly monotonous, then also §2 strictly monotonous":
  "如果 §0 和 §1 都严格单调，那么 §2 也严格单调。",
- "[Doc.Definition] Set.Finite.toFinset:\nGiven §0, §1 with §2, §3,\n§4, §5 is the same subset viewed as finite subset.":
- "如果在假设 §2 下给定了一个子集 §1，\n那么 §5 就是同一个子集 §0，\n只是现在明确把它看作一个*有限*子集。",
  "[Doc.Theorem] Odd.strictMono_pow\nfor odd §0, §1 is strictly monotonous\ngiven §2, can write §3 as §4":
  "当 §0 是奇数时，§1 是严格单调的。\n\n如果你已经有假设 §2，那么你也可以不写 §3，而是直接写 §4。",
  "[Doc.Theorem] Nat.even_square": "一个偶数的平方是偶数。",
  "[Doc.Theorem] Matrix.matrix_eq_sum_ebasis\nevery §0 matrix §1 over §2 an be expressed as\n§3\nmore generally, use §4 for §5 matrices over any §6":
  "任意实 §0 矩阵 §2 都可以写成\n§3。\n\n一般维度和系数类型的矩阵，见 §4。",
+ "[Doc.Definition] Set.Finite.toFinset:\nGiven §0, §1 with §2, §3,\n§4, §5 is the same subset viewed as finite subset.":
+ "如果在假设 §2 下给定了一个子集 §1，\n那么 §5 就是同一个子集 §0，\n只是现在明确把它看作一个*有限*子集。",
  "[Doc.Definition] Nonempty\n§0\nfor §1, §2, §3 means T is non-empty\nfor §4, §5, §6 means §7; check this with §8\nAs goal:\ngiven §9, §10, use §11\ngiven §12, §13 such that §14, §15, use §16\nAs assumption:\ngiven §17, use §18 to obtain §19, §20\ngiven §21, use §22 to obtain §23, §24, §25, §26":
  "对一个集合（更准确地说：一个“类型”）§1，§3 的意思是：在 §1（“类型为 §1”）里存在一个元素。\n同样地，对一个子集 §5，表达式 §6 等价于 §7。后者你可以用 §8 很容易地检查。\n\n## §0 作为证明目标\n\n如果你已经给出或构造了一个元素 §10，你可以用 §11 证明 §3。\n同样地，如果你有一个元素 §12 并且有 §14，那么你可以用 §16 证明 §6。\n\n\n## §0 作为假设\n\n对一个集合 §1，你可以用 §18 从假设 §17 中提取出一个 §20。\n对一个子集 §5，你可以用 §22 从假设 §21 中提取出一个 §23，并且满足性质 §26。",
  "[Babylon] Split §0 with §1: §2": "**司南**：现在你可以用 §1 把假设 §0 分成三种情况：§2。",

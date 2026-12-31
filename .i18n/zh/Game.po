@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Game v4.29.1\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-02\n"
+"POT-Creation-Date: 2026-12-31\n"
 "PO-Revision-Date: \n"
 "Last-Translator: Boris Nagaev <https://github.com/starius>\n"
 "Language-Team: Chinese (Simplified)\n"
@@ -135,7 +135,7 @@ msgstr ""
 #. §3: `A B : Set S`
 #. §4: `A ∪ B`
 #. §5: `∪`
-#. §6: `\\\\union`
+#. §6: `\\union`
 #: Game/Doc/Definition.lean:81
 msgid ""
 "For two subsets §0 and §1 of §2 (i.e. §3), §4 is their union.\n"
@@ -151,7 +151,7 @@ msgstr ""
 #. §3: `A B : Set S`
 #. §4: `A ∩ B`
 #. §5: `∩`
-#. §6: `\\\\inter`
+#. §6: `\\inter`
 #: Game/Doc/Definition.lean:87
 msgid ""
 "For two subsets §0 and §1 of §2 (i.e. §3), §4 is their intersection.\n"
@@ -6720,22 +6720,24 @@ msgstr "**司南**：稍微改写一下，肯定就能用上 §0。"
 #. §0: `a ∣ b`
 #. §1: `∃ k, b = a * k`
 #. §2: `∣`
-#. §3: `\\\\dvd`
-#. §4: `|`
-#. §5: `obtain h₁ | h₂ := h`
+#. §3: `\\dvd`
+#. §4: `\\|`
+#. §5: `|`
+#. §6: `obtain h₁ | h₂ := h`
 #: Game/Levels/Prado/L02_dvd_iff_exists_eq_mul_left.lean:71
+#, fuzzy
 msgid ""
-"§0 bedeutet §1.\n"
+"§0 means §1.\n"
 "\n"
-"**Warnung**: Die Symbole §2 (§3) und §4 (ASCII vertikaler Strich) sind zwei unterschiedliche\n"
-"Zeichen! Das erste wird ausschließlich für „teilt“ verwendet, das andere kommt zum Beispiel in der\n"
-"Syntax §5 vor."
+"**Warning**: The symbols §2 (§3 or §4) and §5 (ASCII vertical bar) are two different characters!\n"
+"The first is only used for “divides”, the other is used, for example, in the syntax §6."
 msgstr ""
 "§0 表示 §1。\n"
 "\n"
-"**警告**：符号 §2（§3）和 §4（ASCII 竖线）是两个不同的字符！第一个只用于表示“整除”，另一个比如会出现在语法 §5 里。"
+"**警告**：符号 §2（§3 或 §4）和 §5（ASCII 竖线）是两个不同的字符！\n"
+"第一个只用于表示“整除”，另一个比如会出现在语法 §6 里。"
 
-#: Game/Levels/Prado/L02_dvd_iff_exists_eq_mul_left.lean:99
+#: Game/Levels/Prado/L02_dvd_iff_exists_eq_mul_left.lean:98
 msgid "Conclusion Prado L02"
 msgstr ""
 "**吉诺**：你们在那儿嘀咕什么呢？\n"

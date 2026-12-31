@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Game v4.22.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-02\n"
+"POT-Creation-Date: 2026-12-31\n"
 "PO-Revision-Date: \n"
 "Last-Translator: \n"
 "Language-Team: none\n"
@@ -131,7 +131,7 @@ msgstr ""
 #. §3: `A B : Set S`
 #. §4: `A ∪ B`
 #. §5: `∪`
-#. §6: `\\\\union`
+#. §6: `\\union`
 #: Game/Doc/Definition.lean:81
 msgid ""
 "For two subsets §0 and §1 of §2 (i.e. §3), §4 is their union.\n"
@@ -147,7 +147,7 @@ msgstr ""
 #. §3: `A B : Set S`
 #. §4: `A ∩ B`
 #. §5: `∩`
-#. §6: `\\\\inter`
+#. §6: `\\inter`
 #: Game/Doc/Definition.lean:87
 msgid ""
 "For two subsets §0 and §1 of §2 (i.e. §3), §4 is their intersection.\n"
@@ -6697,22 +6697,23 @@ msgstr "**Robo**: Mit ein bisschen umschreiben kann man sicher §0 verwenden."
 #. §0: `a ∣ b`
 #. §1: `∃ k, b = a * k`
 #. §2: `∣`
-#. §3: `\\\\dvd`
-#. §4: `|`
-#. §5: `obtain h₁ | h₂ := h`
+#. §3: `\\dvd`
+#. §4: `\\|`
+#. §5: `|`
+#. §6: `obtain h₁ | h₂ := h`
 #: Game/Levels/Prado/L02_dvd_iff_exists_eq_mul_left.lean:71
 msgid ""
-"§0 bedeutet §1.\n"
+"§0 means §1.\n"
 "\n"
-"**Warnung**: Die Symbole §2 (§3) und §4 (ASCII vertikaler Strich) sind zwei unterschiedliche\n"
-"Zeichen! Das erste wird ausschließlich für „teilt“ verwendet, das andere kommt zum Beispiel in der\n"
-"Syntax §5 vor."
+"**Warning**: The symbols §2 (§3 or §4) and §5 (ASCII vertical bar) are two different characters!\n"
+"The first is only used for “divides”, the other is used, for example, in the syntax §6."
 msgstr ""
 "§0 bedeutet §1.\n"
 "\n"
-"**Warnung**: Die Symbole §2 (§3) und §4 (ASCII vertikaler Strich) sind zwei unterschiedliche Zeichen! Das erste wird ausschließlich für „teilt“ verwendet, das andere kommt zum Beispiel in der Syntax §5 vor."
+"**Warnung**: Die Symbole §2 (§3 oder §4) und §5 (ASCII vertikaler Strich) sind zwei unterschiedliche Zeichen!\n"
+"Das erste wird ausschließlich für „teilt“ verwendet, das andere kommt zum Beispiel in der Syntax §6 vor."
 
-#: Game/Levels/Prado/L02_dvd_iff_exists_eq_mul_left.lean:99
+#: Game/Levels/Prado/L02_dvd_iff_exists_eq_mul_left.lean:98
 msgid "Conclusion Prado L02"
 msgstr ""
 "**Guino**:  Was flüstert ihr denn da?\n"

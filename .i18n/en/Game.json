@@ -15,6 +15,8 @@
  "§0 might help here": "**Scribble**: Perhaps §0 would be useful now?",
  "§0 means, that §1 has a right inverse.\n\n§2 means, that §3 has left inverse.":
  "§0 means that §1 has a right inverse. \n\n§2 means that §3 has a left inverse.",
+ "§0 means §1.\n\n**Warning**: The symbols §2 (§3 or §4) and §5 (ASCII vertical bar) are two different characters!\nThe first is only used for “divides”, the other is used, for example, in the syntax §6.":
+ "§0 means §1.\n\n**Warning**: The symbols §2 (§3 or §4) and §5 (ASCII vertical bar) are two different characters!\nThe first is used exclusively for “divides”, the other occurs, for example, in the syntax §6.",
  "§0 means §1, or more exactly:\n§2, as can be seen with §3.":
  "§0 means §1, or more precisely: §2, as you can easily see with §3.",
  "§0 means that §1, §2 and §3 are subsets of §4. Therefore, §5\ncan be interpreted as 'subset'. Use §6 to replace a set equation §7 with §8":
@@ -86,8 +88,6 @@
  "§0 here means that §1 belongs to the finite subsets of ℕ.\nLeft it states §2 without §3 and on the right it also says §4 without §5":
  "**You**: What does §0 mean here? \n\n**Scribble**: It means that §1 belongs to the *finite* subsets of ℕ. But that doesn't really make any difference to the question. On the left is §2 without §3, and on the right is §4 without §5.",
  "§0 can used always": "**Scribble**: You can always try §0.",
- "§0 bedeutet §1.\n\n**Warnung**: Die Symbole §2 (§3) und §4 (ASCII vertikaler Strich) sind zwei unterschiedliche\nZeichen! Das erste wird ausschließlich für „teilt“ verwendet, das andere kommt zum Beispiel in der\nSyntax §5 vor.":
- "§0 means §1. \n\n**Warning**: The symbols §2 (§3) and §4 (ASCII vertical bar) are two different characters! The first is used exclusively for “divides”, the other occurs, for example, in the syntax §5.",
  "§0 and §1 alone don't help here. §2 will need some help. Try to untangle\nthe implications via §3":
  "**You** (*to Scribble*): I'm not getting anywhere with §0 or §1 here. \n\n**Scribble**: I think you just need to give §2 a little help. Why don't you approach the two implications in the usual way, with §3?",
  "§0 Use linearity":
@@ -199,13 +199,13 @@
  "Every strictly monotonic map (between suitable domains and ranges) is injective.",
  "[Doc.Theorem] StrictMono.add\nif §0 and §1 strictly monotonous, then also §2 strictly monotonous":
  "If §0 and §1 are both strictly monotonic, then §2 is also strictly monotonic.",
- "[Doc.Definition] Set.Finite.toFinset:\nGiven §0, §1 with §2, §3,\n§4, §5 is the same subset viewed as finite subset.":
- "Given a subset §1 which is finite by some assumption §2,\nthe expression §5 denotes the same subset §0, but now explicitly viewed as a *finite* subset.",
  "[Doc.Theorem] Odd.strictMono_pow\nfor odd §0, §1 is strictly monotonous\ngiven §2, can write §3 as §4":
  "For odd §0, the map §1 is strictly monotonic. \n\n*Note*: Given the assumption §2, you can write §3 as §4.",
  "[Doc.Theorem] Nat.even_square": "The square of an even number is even.",
  "[Doc.Theorem] Matrix.matrix_eq_sum_ebasis\nevery §0 matrix §1 over §2 an be expressed as\n§3\nmore generally, use §4 for §5 matrices over any §6":
  "Every real §0 matrix §2 can be written as\n§3. \n\nSee §4 for more general matrices with more general coefficients.",
+ "[Doc.Definition] Set.Finite.toFinset:\nGiven §0, §1 with §2, §3,\n§4, §5 is the same subset viewed as finite subset.":
+ "Given a subset §1 which is finite by some assumption §2,\nthe expression §5 denotes the same subset §0, but now explicitly viewed as a *finite* subset.",
  "[Doc.Definition] Nonempty\n§0\nfor §1, §2, §3 means T is non-empty\nfor §4, §5, §6 means §7; check this with §8\nAs goal:\ngiven §9, §10, use §11\ngiven §12, §13 such that §14, §15, use §16\nAs assumption:\ngiven §17, use §18 to obtain §19, §20\ngiven §21, use §22 to obtain §23, §24, §25, §26":
  "For a set (or rather: a “type”) §1, the statement §3 means that some element in §1 (“of type §1”) exists. \nSimilarly, for a subset §5, the expression §6 is equivalent to §7. You can easily verify this equivalence using §8.\n\n## §0 as goal\n\nIf you're already given or have constructed some element §10, you can prove §3 using §11. \nSimilarly, if you have an element §12 such that §14, you can prove §6 using §16.\n\n\n## §0 as assumption\n\nFor a set §1, you can extract some §20 from the assumption §17 using §18. \nFor a subset §5, you can extract a §23 with §26 from the assumption §21 using §22.",
  "[Babylon] Split §0 with §1: §2":

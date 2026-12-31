@@ -80,13 +80,13 @@ DefinitionDoc Function.fixedPoints as "fixedPoints" in "Function"
 
 /--
 For two subsets `A` and `B` of `S` (i.e. `A B : Set S`), `A ∪ B` is their union.
-`∪` is written as `\\union`.
+`∪` is written as `\union`.
 -/
 DefinitionDoc Set.union as "∪" in "Set"
 
 /--
 For two subsets `A` and `B` of `S` (i.e. `A B : Set S`), `A ∩ B` is their intersection.
-`∩` is written as `\\inter`.
+`∩` is written as `\inter`.
 -/
 DefinitionDoc Set.inter as "∩" in "Set"
 

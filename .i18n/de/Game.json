@@ -15,6 +15,8 @@
  "§0 might help here": "**Robo**: Vielleicht hilft jetzt §0 weiter?",
  "§0 means, that §1 has a right inverse.\n\n§2 means, that §3 has left inverse.":
  "§0 bedeutet, dass §1 ein Rechtsinverses besitzt.\n\n§2 bedeutet, dass §3 ein Linksinverses besitzt.",
+ "§0 means §1.\n\n**Warning**: The symbols §2 (§3 or §4) and §5 (ASCII vertical bar) are two different characters!\nThe first is only used for “divides”, the other is used, for example, in the syntax §6.":
+ "§0 bedeutet §1.\n\n**Warnung**: Die Symbole §2 (§3 oder §4) und §5 (ASCII vertikaler Strich) sind zwei unterschiedliche Zeichen!\nDas erste wird ausschließlich für „teilt“ verwendet, das andere kommt zum Beispiel in der Syntax §6 vor.",
  "§0 means §1, or more exactly:\n§2, as can be seen with §3.":
  "§0 bedeutet §1, oder genauer: §2, wie du mit §3 leicht siehst.",
  "§0 means that §1, §2 and §3 are subsets of §4. Therefore, §5\ncan be interpreted as 'subset'. Use §6 to replace a set equation §7 with §8":
@@ -86,8 +88,6 @@
  "§0 here means that §1 belongs to the finite subsets of ℕ.\nLeft it states §2 without §3 and on the right it also says §4 without §5":
  "**Du**:  Was bedeutet denn hier jetzt §0?\n\n**Robo**:  Das bedeutet, dass §1 zu den *endlichen* Teilmengen von ℕ gehört. Macht aber für die Frage eigentlich keinen Unterschied. Links steht §2 ohne §3, rechts steht auch §4 ohne §5.",
  "§0 can used always": "**Robo**: §0 kann man immer mal probieren.",
- "§0 bedeutet §1.\n\n**Warnung**: Die Symbole §2 (§3) und §4 (ASCII vertikaler Strich) sind zwei unterschiedliche\nZeichen! Das erste wird ausschließlich für „teilt“ verwendet, das andere kommt zum Beispiel in der\nSyntax §5 vor.":
- "§0 bedeutet §1.\n\n**Warnung**: Die Symbole §2 (§3) und §4 (ASCII vertikaler Strich) sind zwei unterschiedliche Zeichen! Das erste wird ausschließlich für „teilt“ verwendet, das andere kommt zum Beispiel in der Syntax §5 vor.",
  "§0 and §1 alone don't help here. §2 will need some help. Try to untangle\nthe implications via §3":
  "**Du** *(zu Robo)*:  Hier komme ich weder mit §0 noch mit §1 weiter.\n\n**Robo**:  Ich glaube, du musst §2 nur etwas auf die Sprünge helfen. Lös am besten erst einmal ganz kanonisch die beiden Implikationen mit §3 auf.",
  "§0 Use linearity":
@@ -200,13 +200,13 @@
  "Jede strikt monotone Abbildung (zwischen geeigneten Definitions- und Wertebereichen) ist injektiv.",
  "[Doc.Theorem] StrictMono.add\nif §0 and §1 strictly monotonous, then also §2 strictly monotonous":
  "Sind §0 und §1 beide strikt monoton, so ist auch §2 strikt monoton.",
- "[Doc.Definition] Set.Finite.toFinset:\nGiven §0, §1 with §2, §3,\n§4, §5 is the same subset viewed as finite subset.":
- "Ist eine Teilmenge §1 mit der Annahme §2 gegeben, \nso ist §5 dieselbe Teilmenge §0, \naber nun explizit als *endliche* Teilmenge aufgefasst.",
  "[Doc.Theorem] Odd.strictMono_pow\nfor odd §0, §1 is strictly monotonous\ngiven §2, can write §3 as §4":
  "Für ungerades §0 ist §1 strikt monoton.\n\nHast du §2 als Annahme gegeben, so kannst du statt §3 auch einfach §4 schreiben.",
  "[Doc.Theorem] Nat.even_square": "Das Quadrat einer geraden Zahl ist gerade.",
  "[Doc.Theorem] Matrix.matrix_eq_sum_ebasis\nevery §0 matrix §1 over §2 an be expressed as\n§3\nmore generally, use §4 for §5 matrices over any §6":
  "Jede reelle §0-Matrix §2 lässt sich schreiben als\n§3.\n\nSiehe §4 für allgemeinere Matrizen mit allgemeineren Koeffizienten.",
+ "[Doc.Definition] Set.Finite.toFinset:\nGiven §0, §1 with §2, §3,\n§4, §5 is the same subset viewed as finite subset.":
+ "Ist eine Teilmenge §1 mit der Annahme §2 gegeben, \nso ist §5 dieselbe Teilmenge §0, \naber nun explizit als *endliche* Teilmenge aufgefasst.",
  "[Doc.Definition] Nonempty\n§0\nfor §1, §2, §3 means T is non-empty\nfor §4, §5, §6 means §7; check this with §8\nAs goal:\ngiven §9, §10, use §11\ngiven §12, §13 such that §14, §15, use §16\nAs assumption:\ngiven §17, use §18 to obtain §19, §20\ngiven §21, use §22 to obtain §23, §24, §25, §26":
  "Für eine Menge (genauer: einen “Typ”) §1 bedeutet §3, dass ein Element in §1 („vom Typ §1“) existiert.\nGenauso ist für eine Teilmenge §5 der Ausdruck §6 gleichbedeutend mit §7.  Letzteres kannst du leicht mit §8 prüfen.\n\n## §0 als Beweisziel\n\nHast du ein Element §10 bereits gegeben oder konstruiert, kannst du §3 mit §11 beweisen.\nGenauso beweist du, wenn dir ein Element §12 mit §14 vorliegt, §6 mit §16 beweisen.\n\n\n## §0 als Annahme\n\nFür eine Menge §1 extrahierst du aus der Annahme §17 mit §18 ein §20.\nFür eine Teilmenge §5 extrahierst du aus der Annahme §21 mit §22 ein §23 mit der Eigenschaft §26.",
  "[Babylon] Split §0 with §1: §2":
