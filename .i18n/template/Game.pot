@@ -3551,7 +3551,7 @@ msgstr ""
 #. §1: `-«{d}» - 1`
 #. §2: `have`
 #. §3: `ℤ`
-#. §4: ``` have : -1 + (-d : ℤ)  = -d - 1 ```
+#. §4: ```have : -1 + (-«{d}» : ℤ)  = -«{d}» - 1```
 #: Game/Levels/Babylon/L07_Induction2_sum_insert2.lean:50
 msgid "Rewrite §0 to §1. Formulate equation using §2.\n"
 "Also, specify that equation is in §3. Try e.g. §4"
