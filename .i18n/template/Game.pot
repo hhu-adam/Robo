@@ -4477,7 +4477,7 @@ msgstr ""
 #. §1: `«{i}» : Fin «{n}»`
 #. §2: `«{i}»`
 #. §3: `Fin 0`
-#. §4: `simp [«{h}»] at «{i}»`
+#. §4: `rw [«{h}»] at «{i}»`
 #: Game/Levels/Robotswana/L09_EvalOnEBasis.lean:118
 msgid "Put §0 into §1 to show triviality because there is no §2 in §3. Try §4"
 msgstr ""
