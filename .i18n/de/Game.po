@@ -7084,7 +7084,7 @@ msgstr "**Robo**: Wenn §0 hier nicht funktioniert, musst du §1 vielleicht die 
 #. §5: `h.toFinset : Finset T`
 #: Game/Levels/Euklid/L03_Finite_toFinset__prod_insert2.lean:95
 msgid ""
-"[Doc.Theorem] Set.Finite.toFinset:\n"
+"[Doc.Definition] Set.Finite.toFinset:\n"
 "Given §0, §1 with §2, §3,\n"
 "§4, §5 is the same subset viewed as finite subset."
 msgstr ""
@@ -7092,7 +7092,7 @@ msgstr ""
 "so ist §5 dieselbe Teilmenge §0, \n"
 "aber nun explizit als *endliche* Teilmenge aufgefasst."
 
-#: Game/Levels/Euklid/L03_Finite_toFinset__prod_insert2.lean:114
+#: Game/Levels/Euklid/L03_Finite_toFinset__prod_insert2.lean:113
 msgid "Conclusion Euklid L03"
 msgstr ""
 "Ihr schlagt einen Gang ein, in dem gleich mehrere Bücher auf dem Boden liegen. Aber keines ist aufgeschlagen. An der nächsten Kreuzung zweigt wieder ein Gang ab mit mehreren Büchern auf dem Boden.\n"

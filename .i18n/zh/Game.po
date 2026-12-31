@@ -7107,7 +7107,7 @@ msgstr "**司南**：如果 §0 在这里不管用，你可能得把 §2 的定�
 #. §5: `h.toFinset : Finset T`
 #: Game/Levels/Euklid/L03_Finite_toFinset__prod_insert2.lean:95
 msgid ""
-"[Doc.Theorem] Set.Finite.toFinset:\n"
+"[Doc.Definition] Set.Finite.toFinset:\n"
 "Given §0, §1 with §2, §3,\n"
 "§4, §5 is the same subset viewed as finite subset."
 msgstr ""
@@ -7115,7 +7115,7 @@ msgstr ""
 "那么 §5 就是同一个子集 §0，\n"
 "只是现在明确把它看作一个*有限*子集。"
 
-#: Game/Levels/Euklid/L03_Finite_toFinset__prod_insert2.lean:114
+#: Game/Levels/Euklid/L03_Finite_toFinset__prod_insert2.lean:113
 msgid "Conclusion Euklid L03"
 msgstr ""
 "你们拐进一条走廊，地上很快又出现了好几本书。但没有一本是摊开的。到了下一个路口，又有一条走廊岔出去，地上同样散落着好几本书。\n"

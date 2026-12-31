@@ -200,7 +200,7 @@
  "Jede strikt monotone Abbildung (zwischen geeigneten Definitions- und Wertebereichen) ist injektiv.",
  "[Doc.Theorem] StrictMono.add\nif §0 and §1 strictly monotonous, then also §2 strictly monotonous":
  "Sind §0 und §1 beide strikt monoton, so ist auch §2 strikt monoton.",
- "[Doc.Theorem] Set.Finite.toFinset:\nGiven §0, §1 with §2, §3,\n§4, §5 is the same subset viewed as finite subset.":
+ "[Doc.Definition] Set.Finite.toFinset:\nGiven §0, §1 with §2, §3,\n§4, §5 is the same subset viewed as finite subset.":
  "Ist eine Teilmenge §1 mit der Annahme §2 gegeben, \nso ist §5 dieselbe Teilmenge §0, \naber nun explizit als *endliche* Teilmenge aufgefasst.",
  "[Doc.Theorem] Odd.strictMono_pow\nfor odd §0, §1 is strictly monotonous\ngiven §2, can write §3 as §4":
  "Für ungerades §0 ist §1 strikt monoton.\n\nHast du §2 als Annahme gegeben, so kannst du statt §3 auch einfach §4 schreiben.",

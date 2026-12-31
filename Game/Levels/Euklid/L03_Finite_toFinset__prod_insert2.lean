@@ -92,13 +92,12 @@ Statement (hf : Set.Finite { p : ℕ | Prime p}) : ∃ (a : ℕ), a > 0 ∧ ∀ 
     · use ∏ x ∈ all_primes.erase p, x
     · simp
 
-/-- [Doc.Theorem] Set.Finite.toFinset:
+/-- [Doc.Definition] Set.Finite.toFinset:
 Given `A`, `A : Set T` with `h : Set.Finite A`, `Set.Finite A`,
 `h.toFinset`, `h.toFinset : Finset T` is the same subset viewed as finite subset. -/
-TheoremDoc Set.Finite.toFinset as "toFinset" in "Set"
+DefinitionDoc Set.Finite.toFinset as "toFinset" in "Set"
 
-NewTheorem Set.Finite.toFinset
-NewDefinition Set.Finite
+NewDefinition Set.Finite Set.Finite.toFinset
 
 /-
 Conclusion "

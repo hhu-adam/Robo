@@ -6970,14 +6970,14 @@ msgstr "**Scribble**: If §0 doesn't work here, you may need to give §1 the def
 #. §5: `h.toFinset : Finset T`
 #: Game/Levels/Euklid/L03_Finite_toFinset__prod_insert2.lean:95
 msgid ""
-"[Doc.Theorem] Set.Finite.toFinset:\n"
+"[Doc.Definition] Set.Finite.toFinset:\n"
 "Given §0, §1 with §2, §3,\n"
 "§4, §5 is the same subset viewed as finite subset."
 msgstr ""
 "Given a subset §1 which is finite by some assumption §2,\n"
 "the expression §5 denotes the same subset §0, but now explicitly viewed as a *finite* subset."
 
-#: Game/Levels/Euklid/L03_Finite_toFinset__prod_insert2.lean:114
+#: Game/Levels/Euklid/L03_Finite_toFinset__prod_insert2.lean:113
 msgid "Conclusion Euklid L03"
 msgstr ""
 "You walk down a corridor where several books are lying on the floor. But none of them are open. At the next intersection, another corridor branches off with several books scattered on the floor. \n"

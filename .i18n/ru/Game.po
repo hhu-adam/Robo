@@ -7102,7 +7102,7 @@ msgstr "**Знайка**: Если §0 тут не срабатывает, те�
 #. §5: `h.toFinset : Finset T`
 #: Game/Levels/Euklid/L03_Finite_toFinset__prod_insert2.lean:95
 msgid ""
-"[Doc.Theorem] Set.Finite.toFinset:\n"
+"[Doc.Definition] Set.Finite.toFinset:\n"
 "Given §0, §1 with §2, §3,\n"
 "§4, §5 is the same subset viewed as finite subset."
 msgstr ""
@@ -7110,7 +7110,7 @@ msgstr ""
 "то §5 — то же самое подмножество §0, \n"
 "но теперь явно рассматриваемое как *конечное*."
 
-#: Game/Levels/Euklid/L03_Finite_toFinset__prod_insert2.lean:114
+#: Game/Levels/Euklid/L03_Finite_toFinset__prod_insert2.lean:113
 msgid "Conclusion Euklid L03"
 msgstr ""
 "Вы сворачиваете в коридор, где прямо на полу лежит несколько книг. Ни одна не раскрыта. На следующем перекрёстке снова встречается коридор с несколькими книгами на полу.\n"

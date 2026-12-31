@@ -193,7 +193,7 @@
  "Любое строго монотонное отображение (между подходящими областями определения и значений) инъективно.",
  "[Doc.Theorem] StrictMono.add\nif §0 and §1 strictly monotonous, then also §2 strictly monotonous":
  "Если §0 и §1 оба строго монотонны, то и §2 строго монотонно.",
- "[Doc.Theorem] Set.Finite.toFinset:\nGiven §0, §1 with §2, §3,\n§4, §5 is the same subset viewed as finite subset.":
+ "[Doc.Definition] Set.Finite.toFinset:\nGiven §0, §1 with §2, §3,\n§4, §5 is the same subset viewed as finite subset.":
  "Если дано подмножество §1 с предположением §2, \nто §5 — то же самое подмножество §0, \nно теперь явно рассматриваемое как *конечное*.",
  "[Doc.Theorem] Odd.strictMono_pow\nfor odd §0, §1 is strictly monotonous\ngiven §2, can write §3 as §4":
  "Для нечётного §0 отображение §1 строго монотонно.\n\nЕсли §2 дано как предположение, то вместо §3 можно просто написать §4.",

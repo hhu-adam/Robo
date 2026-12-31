@@ -168,7 +168,7 @@
  "[Doc.Theorem] StrictMono.injective": "每个严格单调的映射（在合适的定义域和值域之间）都是单射。",
  "[Doc.Theorem] StrictMono.add\nif §0 and §1 strictly monotonous, then also §2 strictly monotonous":
  "如果 §0 和 §1 都严格单调，那么 §2 也严格单调。",
- "[Doc.Theorem] Set.Finite.toFinset:\nGiven §0, §1 with §2, §3,\n§4, §5 is the same subset viewed as finite subset.":
+ "[Doc.Definition] Set.Finite.toFinset:\nGiven §0, §1 with §2, §3,\n§4, §5 is the same subset viewed as finite subset.":
  "如果在假设 §2 下给定了一个子集 §1，\n那么 §5 就是同一个子集 §0，\n只是现在明确把它看作一个*有限*子集。",
  "[Doc.Theorem] Odd.strictMono_pow\nfor odd §0, §1 is strictly monotonous\ngiven §2, can write §3 as §4":
  "当 §0 是奇数时，§1 是严格单调的。\n\n如果你已经有假设 §2，那么你也可以不写 §3，而是直接写 §4。",

@@ -199,7 +199,7 @@
  "Toda aplicación estrictamente monótona (entre dominios y codominios adecuados) es inyectiva.",
  "[Doc.Theorem] StrictMono.add\nif §0 and §1 strictly monotonous, then also §2 strictly monotonous":
  "Si §0 y §1 son ambas estrictamente monótonas, entonces §2 también es estrictamente monótona.",
- "[Doc.Theorem] Set.Finite.toFinset:\nGiven §0, §1 with §2, §3,\n§4, §5 is the same subset viewed as finite subset.":
+ "[Doc.Definition] Set.Finite.toFinset:\nGiven §0, §1 with §2, §3,\n§4, §5 is the same subset viewed as finite subset.":
  "Dado un subconjunto §1 con la hipótesis §2,\n§5 es el mismo subconjunto §0,\npero ahora considerado explícitamente como subconjunto *finito*.",
  "[Doc.Theorem] Odd.strictMono_pow\nfor odd §0, §1 is strictly monotonous\ngiven §2, can write §3 as §4":
  "Para §0 impar, §1 es estrictamente monótona.\n\nSi tienes §2 como hipótesis, en lugar de §3 puedes escribir simplemente §4.",

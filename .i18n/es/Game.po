@@ -7102,7 +7102,7 @@ msgstr "**Glifo**: Si aquí §0 no funciona, quizá tengas que pasarle a §1 la 
 #. §5: `h.toFinset : Finset T`
 #: Game/Levels/Euklid/L03_Finite_toFinset__prod_insert2.lean:95
 msgid ""
-"[Doc.Theorem] Set.Finite.toFinset:\n"
+"[Doc.Definition] Set.Finite.toFinset:\n"
 "Given §0, §1 with §2, §3,\n"
 "§4, §5 is the same subset viewed as finite subset."
 msgstr ""
@@ -7110,7 +7110,7 @@ msgstr ""
 "§5 es el mismo subconjunto §0,\n"
 "pero ahora considerado explícitamente como subconjunto *finito*."
 
-#: Game/Levels/Euklid/L03_Finite_toFinset__prod_insert2.lean:114
+#: Game/Levels/Euklid/L03_Finite_toFinset__prod_insert2.lean:113
 msgid "Conclusion Euklid L03"
 msgstr ""
 "Enfiláis un pasillo en el que hay varios libros tirados por el suelo. Pero ninguno está abierto. En la siguiente intersección otro pasillo se bifurca, también con varios libros por el suelo.\n"

@@ -199,7 +199,7 @@
  "Every strictly monotonic map (between suitable domains and ranges) is injective.",
  "[Doc.Theorem] StrictMono.add\nif §0 and §1 strictly monotonous, then also §2 strictly monotonous":
  "If §0 and §1 are both strictly monotonic, then §2 is also strictly monotonic.",
- "[Doc.Theorem] Set.Finite.toFinset:\nGiven §0, §1 with §2, §3,\n§4, §5 is the same subset viewed as finite subset.":
+ "[Doc.Definition] Set.Finite.toFinset:\nGiven §0, §1 with §2, §3,\n§4, §5 is the same subset viewed as finite subset.":
  "Given a subset §1 which is finite by some assumption §2,\nthe expression §5 denotes the same subset §0, but now explicitly viewed as a *finite* subset.",
  "[Doc.Theorem] Odd.strictMono_pow\nfor odd §0, §1 is strictly monotonous\ngiven §2, can write §3 as §4":
  "For odd §0, the map §1 is strictly monotonic. \n\n*Note*: Given the assumption §2, you can write §3 as §4.",

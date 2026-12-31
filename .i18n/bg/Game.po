@@ -6531,15 +6531,15 @@ msgstr ""
 #: Game/Levels/Euklid/L03_Finite_toFinset__prod_insert2.lean:95
 #, fuzzy
 msgid ""
-"[Doc.Theorem] Set.Finite.toFinset:\n"
+"[Doc.Definition] Set.Finite.toFinset:\n"
 "Given §0, §1 with §2, §3,\n"
 "§4, §5 is the same subset viewed as finite subset."
 msgstr ""
-"[Doc.Theorem] Set.Finite.toFinset:\n"
+"[Doc.Definition] Set.Finite.toFinset:\n"
 "Дадени §0, §1 с §2, §3,\n"
 "§4, §5 е същото подмножество, разглеждано като крайно подмножество."
 
-#: Game/Levels/Euklid/L03_Finite_toFinset__prod_insert2.lean:114
+#: Game/Levels/Euklid/L03_Finite_toFinset__prod_insert2.lean:113
 #, fuzzy
 msgid "Conclusion Euklid L03"
 msgstr "Заключение Евклид L03"
