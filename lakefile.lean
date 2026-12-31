@@ -84,6 +84,9 @@ off when calling `lake build`. Ideally there would be a better way using `logInf
 an option like `leangame.verbose`.
 -/
 package Game where
+  /- The game does not use Lean's module system, but Mathlib does. Without this option, `lake`
+  prints a warning for each Mathlib import, repeated in all downstream files. -/
+  allowNonModules := true
   /- Used in all cases. -/
   leanOptions := #[
     ⟨`autoImplicit, false⟩,
